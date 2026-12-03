@@ -1,6 +1,112 @@
 [
   {
     "type": "News",
+    "title": "A Code Without Its Language",
+    "author": "May21.org Collective",
+    "date": "2026-12-03",
+    "lang": "EN · TR · РУС · DE · عر · КАБ · АДЫ",
+    "url": "documents/2026-12-khabze-critics.html?lang=en",
+    "description": "Kabardino-Balkaria says Adyghe Khabze is coming to its schools. Circassian activists, teachers and historians answer that the code is entering the classroom just as the language that carries it is being pushed out.",
+    "editions": {
+      "tr": {
+        "type": "Haber",
+        "title": "Dili Olmadan Xabze",
+        "description": "Kabardey-Balkarya, Adığe Xabze'nin okullara girdiğini söylüyor. Çerkes aktivistler, öğretmenler ve tarihçiler ise Xabze'nin sınıfa, onu taşıyan dil sınıftan çıkarılırken girdiğini söylüyor.",
+        "url": "documents/2026-12-khabze-critics.html?lang=tr",
+        "lang": "TR"
+      },
+      "kbd": {
+        "type": "Хъыбар",
+        "title": "Бзэншэ хабзэ",
+        "description": "Къэбэрдей-Балъкъэрым адыгэ хабзэр еджапӀэхэм щрагъэджынуу жеӀэ. Адыгэ активистхэм, егъэджакӀуэхэм, тхыдэджхэм жэуап къатыж: хабзэр еджапӀэм щыхагъахьэм, ар зыхьыж бзэр абы щыхуаху.",
+        "url": "documents/2026-12-khabze-critics.html?lang=kbd",
+        "lang": "КАБ"
+      },
+      "ru": {
+        "type": "Новости",
+        "title": "Хабзэ без языка",
+        "description": "Кабардино-Балкария объявила, что адыгэ хабзэ придет в школы. Черкесские активисты, учителя и историки отвечают: кодекс входит в класс как раз тогда, когда из него вытесняют язык, на котором он живет.",
+        "url": "documents/2026-12-khabze-critics.html?lang=ru",
+        "lang": "РУС"
+      },
+      "de": {
+        "type": "Nachrichten",
+        "title": "Ein Kodex ohne seine Sprache",
+        "description": "Kabardino-Balkarien kündigt Adyghe Khabze für seine Schulen an. Tscherkessische Aktivisten, Lehrerinnen und Historiker halten dagegen: Der Kodex kommt ins Klassenzimmer, während die Sprache, die ihn trägt, hinausgedrängt wird.",
+        "url": "documents/2026-12-khabze-critics.html?lang=de",
+        "lang": "DE"
+      },
+      "ar": {
+        "type": "أخبار",
+        "title": "خابزه بلا لغتها",
+        "description": "تقول قبردينو-بلقاريا إن «أديغه خابزه» قادم إلى مدارسها. ويردّ ناشطون ومعلّمون ومؤرخون شركس بأن الميثاق يدخل الفصل في الوقت الذي تُقصى فيه منه اللغة التي تحمله.",
+        "url": "documents/2026-12-khabze-critics.html?lang=ar",
+        "lang": "عر"
+      },
+      "ady": {
+        "type": "Къэбар",
+        "title": "Бзэнчъэ хабзэ",
+        "description": "Къэбэртэе-Бэлъкъарым адыгэ хабзэр еджапӀэхэм ахэхьащтэу еӀо. Адыгэ активистхэм, кӀэлэегъаджэхэм, тарихъылэжьхэм джэуап къатыжьы: хабзэр еджапӀэм зыщыхагъахьэрэм, ар зыхьырэ бзэр ащ къыщыраф.",
+        "url": "documents/2026-12-khabze-critics.html?lang=ady",
+        "lang": "АДЫ"
+      }
+    }
+  },
+  {
+    "type": "News",
+    "title": "A Science Café on the Exile",
+    "author": "May21.org Collective",
+    "date": "2026-12-03",
+    "lang": "EN · TR · РУС · DE · عر · КАБ · АДЫ",
+    "url": "documents/2026-12-banu-exile-talk.html?lang=en",
+    "description": "A Turkish state university launched its new public-outreach series not on campus but in Bandırma's North Caucasus association, with an evening on the Circassian exile and the survival of language.",
+    "editions": {
+      "tr": {
+        "type": "Haber",
+        "title": "Sürgün Üzerine Bir Bilim Kafe",
+        "description": "Bir devlet üniversitesi, yeni halka açık etkinlik dizisini kampüste değil Bandırma'daki Kuzey Kafkasya derneğinde, Çerkes sürgünü ve dilin yaşatılması üzerine bir akşamla başlattı.",
+        "url": "documents/2026-12-banu-exile-talk.html?lang=tr",
+        "lang": "TR"
+      },
+      "kbd": {
+        "type": "Хъыбар",
+        "title": "Хэкурахуэм теухуа щӀэныгъэ кафе",
+        "description": "Тырку къэрал университетым цӀыхубэм хуэгъэза и Ӏуэху щӀэхэр университетым щимыщӀу, Бандырмэ дэт Ипщэ Кавказ зэгухьэныгъэм щригъэжьащ — адыгэ хэкурахуэмрэ бзэр хъумэнымрэ теухуа пщыхьэщхьэкӀэ.",
+        "url": "documents/2026-12-banu-exile-talk.html?lang=kbd",
+        "lang": "КАБ"
+      },
+      "ru": {
+        "type": "Новости",
+        "title": "Научное кафе об изгнании",
+        "description": "Турецкий государственный университет начал новую просветительскую серию не в кампусе, а в Северокавказском обществе Бандырмы — вечером, посвященным черкесскому изгнанию и сохранению языка.",
+        "url": "documents/2026-12-banu-exile-talk.html?lang=ru",
+        "lang": "РУС"
+      },
+      "de": {
+        "type": "Nachrichten",
+        "title": "Ein Wissenschaftscafé über das Exil",
+        "description": "Eine türkische staatliche Universität startete ihre neue Reihe für die Öffentlichkeit nicht auf dem Campus, sondern im Nordkaukasus-Verein von Bandırma – mit einem Abend über das tscherkessische Exil und das Überleben der Sprache.",
+        "url": "documents/2026-12-banu-exile-talk.html?lang=de",
+        "lang": "DE"
+      },
+      "ar": {
+        "type": "أخبار",
+        "title": "مقهى علمي عن التهجير",
+        "description": "أطلقت جامعة حكومية تركية سلسلتها الجديدة الموجّهة إلى الجمهور لا في حرمها الجامعي، بل في جمعية شمال القوقاز في بانديرما، بأمسية عن التهجير الشركسي وبقاء اللغة.",
+        "url": "documents/2026-12-banu-exile-talk.html?lang=ar",
+        "lang": "عر"
+      },
+      "ady": {
+        "type": "Къэбар",
+        "title": "Хэкум ирафыгъэхэм афэгъэхьыгъэ шӀэныгъэ кафе",
+        "description": "Тыркуем икъэралыгъо университет цӀыфхэм афэгъэхьыгъэ иӀофыгъо кӀэхэр университетым щимышӀэу, Бандырмэ дэт Темыр Кавказ обществэм щыригъэжьагъэх — адыгэхэр хэкум зэрэрафыгъэхэмрэ бзэр къэухъумэгъэнымрэ афэгъэхьыгъэ пчыхьэзэхахьэкӀэ.",
+        "url": "documents/2026-12-banu-exile-talk.html?lang=ady",
+        "lang": "АДЫ"
+      }
+    }
+  },
+  {
+    "type": "News",
     "title": "From Horse Tail to Melody",
     "author": "May21.org Collective",
     "date": "2026-11-27",

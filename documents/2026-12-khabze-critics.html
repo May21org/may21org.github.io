@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Code Without Its Language · May21.org</title>
+  <meta name="description" content="Circassian activists, teachers and historians in Kabardino-Balkaria criticise the plan to teach Adyghe Khabze in schools while native-language lessons shrink. In English, Turkish, Russian, German, Arabic and Circassian (Kabardian and Adyghe dialects)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Arabic:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --black:#0a0a0a; --off-black:#111; --charcoal:#1c1c1c; --dim:#2a2a2a; --mid:#444;
+      --muted:#888; --smoke:#bbb; --white:#f0ede8; --accent:#c8382a; --accent2:#d47c2b;
+      --line:rgba(255,255,255,0.08);
+      --font-display:'Bebas Neue',sans-serif; --font-body:'DM Sans',sans-serif; --font-mono:'DM Mono',monospace;
+      --bg:var(--black); --fg:var(--white); --soft:var(--smoke);
+    }
+    *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--fg); font-family:var(--font-body); font-weight:300; line-height:1.75; }
+    a { color:var(--accent2); }
+    img { display:block; max-width:100%; }
+
+    .top { padding:18px 24px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    .top a { text-decoration:none; color:var(--fg); }
+    .logo { font-family:var(--font-display); font-size:1.5rem; letter-spacing:0.06em; }
+    .logo span { color:var(--accent); }
+    .top-links { display:flex; gap:20px; font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.12em; text-transform:uppercase; }
+    .top-links a { color:var(--muted); }
+    .top-links a:hover { color:var(--accent2); }
+
+    article { max-width:760px; margin:0 auto; padding:64px 24px 96px; }
+    .eyebrow { font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--accent); margin-bottom:16px; }
+    h1 { font-family:var(--font-display); font-weight:400; font-size:clamp(2.6rem,8vw,4.6rem); line-height:0.95; letter-spacing:0.02em; }
+    .dek { margin-top:24px; font-size:1.15rem; color:var(--soft); border-left:2px solid var(--accent); padding-left:18px; }
+    .byline { margin-top:28px; font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+    .divider { width:48px; height:2px; background:var(--accent); margin:40px 0; }
+
+    article h2 { font-family:var(--font-display); font-weight:400; font-size:clamp(1.7rem,4vw,2.3rem); letter-spacing:0.03em; line-height:1.05; margin:56px 0 16px; }
+    article h3.who { font-family:var(--font-body); font-weight:500; font-size:1.1rem; color:var(--fg); margin:32px 0 8px; }
+    article h3.who span { font-family:var(--font-mono); font-weight:400; font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); margin-left:8px; }
+    article p { margin-bottom:20px; font-size:1.05rem; color:var(--soft); }
+    article p strong { color:var(--fg); font-weight:500; }
+    article blockquote { margin:28px 0; padding:4px 0 4px 20px; border-left:2px solid var(--accent2); }
+    article blockquote p { color:var(--fg); font-size:1.05rem; margin-bottom:6px; }
+    article blockquote .ru { font-family:var(--font-mono); font-size:0.78rem; color:var(--muted); }
+    article ul { margin:0 0 24px 20px; color:var(--soft); }
+    article li { margin-bottom:10px; }
+
+    .facts { background:var(--charcoal); border:1px solid var(--dim); padding:24px 26px; margin:32px 0; font-size:0.95rem; }
+    .facts h3 { font-family:var(--font-mono); font-weight:400; font-size:0.7rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--accent); margin-bottom:12px; }
+    .facts dl { display:grid; grid-template-columns:170px 1fr; gap:8px 16px; color:var(--soft); }
+    .facts dt { font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.06em; color:var(--muted); text-transform:uppercase; padding-top:3px; }
+
+    .refs { margin-top:64px; padding-top:24px; border-top:1px solid var(--line); }
+    .refs h2 { margin-top:0; }
+    .refs ol { margin-left:20px; font-size:0.9rem; color:var(--soft); }
+    .refs li { margin-bottom:10px; }
+    sup a { text-decoration:none; font-family:var(--font-mono); font-size:0.7em; }
+
+    footer { padding:32px 24px; border-top:1px solid var(--line); font-family:var(--font-mono); font-size:0.65rem; letter-spacing:0.1em; color:var(--muted); text-align:center; }
+
+    body.reader { --bg:#f7f4ee; --fg:#1a1a1a; --soft:#2b2b2b; --muted:#6b6b6b; --charcoal:#ece7de; --dim:#d9d2c6; --line:rgba(0,0,0,0.1); }
+    body.reader article p, body.reader article li, body.reader .dek { font-family:'Source Serif 4',Georgia,serif; font-size:1.12rem; }
+    body.reader a { color:#9a2a1f; }
+
+    @media (max-width:640px) {
+      article { padding:40px 16px 72px; }
+      .facts dl { grid-template-columns:1fr; gap:2px 0; }
+      .facts dd { margin-bottom:10px; }
+    }
+
+    .top-right { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+    .tabs { display:flex; flex-wrap:wrap; gap:4px; }
+    .tabs button { background:transparent; border:1px solid var(--mid); color:var(--muted); font-family:var(--font-mono); font-size:0.66rem; letter-spacing:0.1em; padding:5px 9px; cursor:pointer; }
+    .tabs button:hover { border-color:var(--soft); color:var(--fg); }
+    .tabs button[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
+    .status { font-family:var(--font-mono); font-size:0.75rem; line-height:1.8; color:var(--soft); background:var(--charcoal); border:1px solid var(--accent2); padding:14px 18px; margin:0 0 32px; }
+    [dir="rtl"] { font-family:'Noto Sans Arabic',var(--font-body); }
+    [dir="rtl"] .dek { border-left:none; border-right:2px solid var(--accent); padding-left:0; padding-right:18px; }
+    [dir="rtl"] article blockquote, article [dir="rtl"] blockquote { border-left:none; border-right:2px solid var(--accent2); padding:4px 20px 4px 0; }
+    [dir="rtl"] ul { margin:0 20px 24px 0; }
+    [dir="rtl"] h3.who span { margin-left:0; margin-right:8px; letter-spacing:0; }
+    [dir="rtl"] .eyebrow, [dir="rtl"] .byline, [dir="rtl"] .facts dt { letter-spacing:0; }
+    [dir="rtl"] h1, [dir="rtl"] h2 { font-family:'Noto Sans Arabic',sans-serif; font-weight:500; letter-spacing:0; line-height:1.3; }
+    [dir="rtl"] h1 { font-size:clamp(2.2rem,6vw,3.4rem); }
+    [dir="rtl"] article p, [dir="rtl"] article li { font-size:1.12rem; line-height:2; }
+    body.reader [dir="rtl"] article p, body.reader [dir="rtl"] p, body.reader [dir="rtl"] li { font-family:'Noto Sans Arabic',sans-serif; }
+    .sched { width:100%; border-collapse:collapse; margin:8px 0 28px; font-size:0.95rem; }
+    .sched th { font-family:var(--font-mono); font-weight:400; font-size:0.7rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); text-align:start; padding:8px 10px; border-bottom:1px solid var(--accent); }
+    .sched td { padding:10px; border-bottom:1px solid var(--line); color:var(--soft); vertical-align:top; }
+    [dir="rtl"] .sched th { letter-spacing:0; }
+  </style>
+  <meta property="og:site_name" content="May21.org" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="A Code Without Its Language" />
+  <meta property="og:description" content="Circassian activists, teachers and historians in Kabardino-Balkaria criticise the plan to teach Adyghe Khabze in schools while native-language lessons shrink. In English, Turkish, Russian, German, Arabic and Circassian (Kabardian and Adyghe dialects)." />
+  <meta property="og:url" content="https://may21.org/documents/2026-12-khabze-critics.html" />
+  <meta property="og:image" content="https://may21.org/img/may21-logo.png" />
+  <meta name="twitter:card" content="summary" />
+</head>
+<body>
+  <header class="top">
+    <a href="../index.html" class="logo">May21<span>.</span>org</a>
+    <div class="top-right">
+      <nav class="tabs" aria-label="Language"><button type="button" data-lang="en" title="English">EN</button><button type="button" data-lang="tr" title="Türkçe">TR</button><button type="button" data-lang="kbd" title="Адыгэбзэ (Къэбэрдей)">КАБ</button><button type="button" data-lang="ru" title="Русский">РУС</button><button type="button" data-lang="de" title="Deutsch">DE</button><button type="button" data-lang="ar" title="العربية">عر</button><button type="button" data-lang="ady" title="Адыгабзэ">АДЫ</button></nav>
+      <nav class="top-links">
+        <a href="../index.html#library" id="lib-link">← Library</a>
+        <a href="?view=reader" id="reader-toggle">Reader view</a>
+      </nav>
+    </div>
+  </header>
+
+  <article>
+<!-- ============================ EN ============================ -->
+    <div class="panel" id="lang-en" lang="en" hidden>
+    <p class="eyebrow">News · Education</p>
+    <h1>A Code Without Its Language</h1>
+    <p class="dek">Kabardino-Balkaria says Adyghe Khabze is coming to its schools. Circassian activists, teachers and historians answer that the code is entering the classroom just as the language that carries it is being pushed out.</p>
+    <p class="byline">May21.org Collective · 3 December 2026</p>
+
+    <div class="divider"></div>
+
+    <p>On 23 November, Kabardino-Balkaria's Ministry of Education and Science announced that pupils would study Adyghe Khabze, the Circassian ethical code, and Tau Adet, its Karachay-Balkar counterpart. As <a href="2026-11-khabze-schools.html?lang=en">we reported</a>, the official texts show both codes being folded into “Spiritual and Moral Culture of Russia” (DNKR). That is a new federal subject built around state values and the biographies of “heroes of the special military operation”.</p>
+    <p>On 3 December, Caucasian Knot published the first reactions from people the earlier reports had left out: a Circassian civic leader, an activist, two teachers and two historians. Their criticism keeps returning to one point. The code is entering the classroom while the language that carries it is being pushed out.</p>
+    <h2>“A substitution of concepts”</h2>
+    <p><strong>Martin Kochesoko</strong>, head of the Circassian civic organisation Khabze, calls the course a substitution of concepts. Young people's interest in Circassian identity is growing from below, he says, and the authorities are trying to put themselves at its head and steer it somewhere else. He describes Adyghe Khabze as resting on personal freedom, self-respect, honour and dignity, respect for other people and for nature, and harmony in society.</p>
+    <p>He calls the initiative hypocritical, because native-language teaching in the republic has been cut to one optional hour a week. Khabze cannot be understood without Circassian, he argues, and he calls for compulsory daily native-language lessons to be restored.</p>
+    <p>A Circassian activist identified only as <strong>Asker</strong> makes the same case. The course cannot be taught in any meaningful way without the language, he says, and officials are replacing living culture with lessons in loyalty to the state.</p>
+    <h2>Teachers: no textbooks, no specialists</h2>
+    <p><strong>Zalina</strong>, a history and social studies teacher in Kabardino-Balkaria, says schools have no one trained in customary law. Tying traditional etiquette to the life stories of soldiers who fought in Ukraine is artificial, she says, and turns a conversation about culture into patriotic propaganda.</p>
+    <p><strong>Madina</strong>, also a history teacher, has no objection to teaching the everyday norms the region's peoples share. Her objections are practical. There are no textbooks and no specialists, and the curriculum swaps in-depth history and native-language study for formulaic talks about “SMO heroes”. Schools cannot artificially revive traditions that are fading, she says. The parents she talks to want more native-language hours and are sceptical of ideological courses on traditional culture.</p>
+    <h2>Historians: teach it as history</h2>
+    <p>Historian <strong>Zaurbek Kozhev</strong> accepts that the codes of the North Caucasus share enough everyday norms to be taught in one subject. But today they survive mostly in ritual and family life, they carry no binding force next to Russian law, and few people are qualified to teach them. He calls the plan an imitation of reviving traditions that school cannot bring back.</p>
+    <p>A second historian, who asked not to be named, warns that Adyghe Khabze and Tau Adet grew out of different histories and social structures, so teaching them together risks oversimplifying both. He would present them only as historical and ethnographic heritage, not as a guide to upbringing, and sees no methodological basis for making them compulsory.</p>
+    <div class="facts"><h3>The plan in brief</h3><dl>
+      <dt>Subject</dt><dd>“Spiritual and Moral Culture of Russia” (DNKR), federal programme, Order No. 808 of 10 Nov 2025</dd>
+      <dt>Grades</dt><dd>5 to 7; grade 5 starts in the second half of 2026/27</dd>
+      <dt>Hours</dt><dd>85 over three years</dd>
+      <dt>Place of Khabze</dt><dd>Called “in tune with” the subject; no module, textbook or author announced</dd>
+      <dt>Native language</dt><dd>One optional hour a week, according to the critics</dd>
+    </dl></div>
+    <h2>Why it matters</h2>
+    <p>This criticism comes from inside the republic, from people who teach Circassian children every day. It matches what residents told Caucasian Knot a week earlier, that native-language teaching is already inadequate. Since Russia amended its federal education law in 2018, studying a native language at school has been voluntary.</p>
+    <p>Khabze is a code of conduct that lives in a language. Teaching its name in Russian, next to soldiers' biographies, while Circassian keeps losing classroom hours, will not keep it alive. The critics' test is simple: give the language back its hours.</p>
+    </div>
+<!-- ============================ TR ============================ -->
+    <div class="panel" id="lang-tr" lang="tr" hidden>
+    <p class="eyebrow">Haber · Eğitim</p>
+    <h1>Dili Olmadan Xabze</h1>
+    <p class="dek">Kabardey-Balkarya, Adığe Xabze'nin okullara girdiğini söylüyor. Çerkes aktivistler, öğretmenler ve tarihçiler ise Xabze'nin sınıfa, onu taşıyan dil sınıftan çıkarılırken girdiğini söylüyor.</p>
+    <p class="byline">May21.org Kolektifi · 3 Aralık 2026</p>
+
+    <div class="divider"></div>
+
+    <p>Kabardey-Balkarya Eğitim ve Bilim Bakanlığı 23 Kasım'da öğrencilerin Çerkes etik kuralı Adığe Xabze'yi ve onun Karaçay-Balkar karşılığı Tau Adet'i öğreneceğini duyurdu. <a href="2026-11-khabze-schools.html?lang=tr">Haberimizde</a> aktardığımız gibi, resmî metinler bu iki kuralın “Rusya'nın Manevi ve Ahlaki Kültürü” (DNKR) dersine katıldığını gösteriyor. Bu ders, devlet değerleri ve “özel askerî harekât kahramanlarının” biyografileri üzerine kurulmuş yeni bir federal ders.</p>
+    <p>Kavkazski Uzel 3 Aralık'ta, önceki haberlerde hiç yer almayan kişilerin ilk tepkilerini yayımladı: bir Çerkes sivil toplum lideri, bir aktivist, iki öğretmen ve iki tarihçi. Eleştirilerin hepsi aynı noktaya dönüyor: Xabze sınıfa girerken onu taşıyan dil sınıftan çıkarılıyor.</p>
+    <h2>“Kavramların yer değiştirmesi”</h2>
+    <p>Çerkes sivil toplum örgütü Xabze'nin başkanı <strong>Martin Koçesoko</strong>, dersi “kavramların yer değiştirmesi” olarak niteliyor. Ona göre gençlerin Çerkes kimliğine ilgisi tabandan yükseliyor; yetkililer de bu hareketin başına geçip onu başka bir yöne çevirmeye çalışıyor. Koçesoko'ya göre Adığe Xabze; kişisel özgürlük, öz saygı, onur ve haysiyet, başkalarına ve doğaya saygı ve toplumsal uyum üzerine kurulu.</p>
+    <p>Cumhuriyette anadil eğitimi haftada bir saatlik seçmeli derse indirildiği için girişimi ikiyüzlü buluyor. Xabze'nin Çerkesce bilmeden anlaşılamayacağını savunuyor ve her gün yapılan zorunlu anadil derslerinin geri getirilmesini istiyor.</p>
+    <p>Yalnızca adıyla tanıtılan Çerkes aktivist <strong>Asker</strong> de aynı görüşte. Ona göre ders, dil olmadan anlamlı biçimde öğretilemez; yetkililer yaşayan kültürü devlete sadakat derslerine dönüştürüyor.</p>
+    <h2>Öğretmenler: ne kitap var ne uzman</h2>
+    <p>Kabardey-Balkarya'da tarih ve sosyal bilgiler öğretmeni olan <strong>Zalina</strong>, okullarda örf hukuku konusunda yetişmiş kimse olmadığını söylüyor. Geleneksel görgü kurallarını Ukrayna'da savaşmış askerlerin hayat hikâyelerine bağlamanın yapay olduğunu, kültür üzerine bir sohbeti vatansever propagandaya çevirdiğini düşünüyor.</p>
+    <p>Bir başka tarih öğretmeni <strong>Madina</strong>, bölge halklarının ortak gündelik normlarının öğretilmesine karşı değil. İtirazları pratik: ders kitabı yok, uzman yok ve müfredat derinlikli tarih ve anadil eğitiminin yerine “ÖAH kahramanları” üzerine kalıp konuşmalar koyuyor. Okulların sönmekte olan gelenekleri yapay biçimde canlandıramayacağını söylüyor. Konuştuğu veliler daha fazla anadil dersi istiyor ve geleneksel kültür üzerine ideolojik derslere şüpheyle bakıyor.</p>
+    <h2>Tarihçiler: tarih olarak öğretilsin</h2>
+    <p>Tarihçi <strong>Zaurbek Kojev</strong>, Kuzey Kafkasya'daki kuralların tek bir derste öğretilecek kadar ortak gündelik norm taşıdığını kabul ediyor. Ancak bugün bu kurallar çoğunlukla ritüellerde ve aile hayatında yaşıyor, Rus hukuku karşısında bağlayıcılıkları yok ve onları öğretebilecek nitelikte çok az kişi var. Planı, okulun geri getiremeyeceği gelenekleri canlandırıyormuş gibi yapmak olarak görüyor.</p>
+    <p>Adının verilmesini istemeyen ikinci bir tarihçi, Adığe Xabze ile Tau Adet'in farklı tarihlerden ve toplumsal yapılardan doğduğunu, birlikte öğretilmelerinin ikisini de basitleştirme riski taşıdığını hatırlatıyor. Ona göre bu kurallar yetiştirme rehberi olarak değil, yalnızca tarihî ve etnografik miras olarak anlatılmalı; zorunlu ders yapılmaları için yöntemsel bir dayanak yok.</p>
+    <div class="facts"><h3>Kısaca plan</h3><dl>
+      <dt>Ders</dt><dd>“Rusya'nın Manevi ve Ahlaki Kültürü” (DNKR), federal program, 10 Kasım 2025 tarihli 808 sayılı karar</dd>
+      <dt>Sınıflar</dt><dd>5–7; 5. sınıfta 2026/27'nin ikinci yarısında başlıyor</dd>
+      <dt>Saat</dt><dd>Üç yılda 85</dd>
+      <dt>Xabze'nin yeri</dt><dd>Dersle “uyumlu” olarak anılıyor; modül, kitap ya da yazar açıklanmadı</dd>
+      <dt>Anadil</dt><dd>Eleştirmenlere göre haftada bir saat, seçmeli</dd>
+    </dl></div>
+    <h2>Neden önemli</h2>
+    <p>Bu eleştiriler cumhuriyetin içinden, her gün Çerkes çocuklara ders veren insanlardan geliyor. Bir hafta önce Kavkazski Uzel'e konuşan sakinlerin söyledikleriyle de örtüşüyor: anadil eğitimi zaten yetersiz. Rusya'da federal eğitim yasasının 2018'de değiştirilmesinden bu yana okulda anadil öğrenmek isteğe bağlı.</p>
+    <p>Xabze, bir dilin içinde yaşayan bir davranış kuralıdır. Çerkesce ders saati kaybetmeye devam ederken onun adını Rusça olarak, asker biyografilerinin yanında öğretmek Xabze'yi yaşatmaz. Eleştirmenlerin ölçütü basit: dile saatlerini geri verin.</p>
+    </div>
+<!-- ============================ KBD ============================ -->
+    <div class="panel" id="lang-kbd" lang="kbd" hidden>
+    <p class="eyebrow">Хъыбар · Егъэджэныгъэ</p>
+    <h1>Бзэншэ хабзэ</h1>
+    <p class="dek">Къэбэрдей-Балъкъэрым адыгэ хабзэр еджапӀэхэм щрагъэджынуу жеӀэ. Адыгэ активистхэм, егъэджакӀуэхэм, тхыдэджхэм жэуап къатыж: хабзэр еджапӀэм щыхагъахьэм, ар зыхьыж бзэр абы щыхуаху.</p>
+    <p class="byline">May21.org · 2026 гъэм дыгъэгъазэм и 3</p>
+
+    <div class="divider"></div>
+
+    <p>ЩэкӀуэгъуэм и 23-м Къэбэрдей-Балъкъэрым и ЕгъэджэныгъэмкӀэ икӀи ЩӀэныгъэмкӀэ министерствэм жиӀащ еджакӀуэхэм адыгэ хабзэри къэрэшей-балъкъэрхэм я тау адетри ирагъэджынуу. <a href="2026-11-khabze-schools.html?lang=kbd">Дэ зэрыдгъэлъэгъуауэ</a>, тхылъ официальнэхэм къызэрагъэлъагъуэмкӀэ, а хабзитӀыр «Урысейм и духовнэ-нравственнэ культурэ» (ДНКР) федеральнэ предмет щӀэм хагъахьэ. Абы и лъабжьэр къэралым и лъапӀэныгъэхэмрэ «дзэ операцэ хэхам и лӀыхъужьхэм» я биографиехэмрэщ.</p>
+    <p>Дыгъэгъазэм и 3-м «Кавказский узел»-м япэ дыдэу къытридзащ хъыбархэм къыхэмыхуа цӀыхухэм я еплъыкӀэр: адыгэ жылагъуэ лэжьакӀуэ, активист, егъэджакӀуитӀ, тхыдэджитӀ. Я гупсысэр зы Ӏуэхум къытоувыӀэж: хабзэр еджапӀэм щыхагъахьэм, ар зыхьыж бзэр абы щыхуаху.</p>
+    <h2>«Гупсысэхэм я зэхъуэкӀын»</h2>
+    <p>«Хабзэ» адыгэ жылагъуэ зэгухьэныгъэм и унафэщӀ <strong>Кочесоко Мартин</strong> курсым «гупсысэхэм я зэхъуэкӀын» жеӀэ. ЩӀалэгъуалэм адыгэ лъэпкъыгъэм хуаӀэ гугъэр щӀагъымкӀэ къокӀуэ, жеӀэ абы, къулыкъущӀэхэри а зэщӀэхъееныгъэм и пашэ хъуну, нэгъуэщӀ гъуэгу трагъэувэну хэтщ. Абы зэрыжиӀэмкӀэ, адыгэ хабзэм и лъабжьэр цӀыхум и щхьэхуитыныгъэр, и щхьэ пщӀэ хуищӀыжыныр, напэр, пщӀэр, нэгъуэщӀхэми щӀыуэпсми пщӀэ яхуэщӀыныр, жылагъуэм и зэгурыӀуэныгъэрщ.</p>
+    <p>Республикэм анэдэлъхубзэр тхьэмахуэм сыхьэт закъуэ, хэзыхыжыфынуу, щрагъаджэ, ар къыхэкӀыу, Ӏуэхур щӀыгъурылъу елъытэ. Адыгэбзэ умыщӀэу хабзэр къыбгурыӀуэнукъым, жеӀэ абы, икӀи анэдэлъхубзэ дерсхэр махуэ къэс, Ӏэмал имыӀэу ящӀыжыну къегъэув.</p>
+    <p>Адыгэ активист <strong>Аскэр</strong> и еплъыкӀэри аращ: бзэ хэмылъу курсыр мыхьэнэ иӀэу егъэджэфынукъым, къулыкъущӀэхэм псэ зыӀут щэнхабзэр къэралым щӀэпхъаджэ хуэщӀыным теухуа дерсхэмкӀэ зэрахъуэкӀ.</p>
+    <h2>ЕгъэджакӀуэхэр: тхылъи щӀэныгъэлӀи щыӀэкъым</h2>
+    <p>Къэбэрдей-Балъкъэрым тхыдэмкӀэ икӀи обществознаниемкӀэ щезыгъаджэ <strong>Залинэ</strong> жеӀэ еджапӀэхэм адыгэ хабзэжь хабзэр (адат) зыщӀэ щӀэныгъэлӀ зэрыщымыӀэр. ГъэсэныгъэфӀ хабзэхэр Украинэм щызэуа дзэлӀхэм я гъащӀэм епхыныр гъэпцӀагъэщ, жеӀэ абы, щэнхабзэм теухуа псалъэмакъыр хэкупсэ пропагандэ ещӀ.</p>
+    <p>ТхыдэмкӀэ егъэджакӀуэ <strong>Мадинэ</strong> щӀыналъэм и лъэпкъхэм яку дэлъ гъащӀэ хабзэ зэхуэдэхэр егъэджэным пэщӀэтыркъым. И Ӏуэхур нэгъуэщӀщ: тхылъхэр щыӀэкъым, щӀэныгъэлӀхэр щыӀэкъым, программэми тхыдэ куумрэ анэдэлъхубзэмрэ и пӀэкӀэ «ДОХ-м и лӀыхъужьхэм» теухуа псалъэмакъ щапхъэхэр игъэувыж. ЕджапӀэм кӀуэдыж хабзэхэр щӀыпӀэ зыгъэпсэужыфынукъым, жеӀэ абы. Абы зэпсэлъылӀэ адэ-анэхэм анэдэлъхубзэ сыхьэтхэр нэхъыбэ хъуну яфӀэфӀщ, идеологие зыхэлъ курсхэм шэч яхуащӀ.</p>
+    <h2>Тхыдэджхэр: тхыдэу ирагъэдж</h2>
+    <p>Тхыдэдж <strong>Кожев Заурбэч</strong> зэрыжиӀэмкӀэ, Ипщэ Кавказым и хабзэхэр гъащӀэ хабзэкӀэ зэхуэдэ хъуу зы предметым хэту егъэджэфынущ. Ауэ иджыпсту ахэр нэхъыбэу хъуэхъуэхэмрэ унагъуэ гъащӀэмрэщ зыщыпсэур, Урысей хабзэм и гъусэу ахэр Ӏэмал имыӀэу гъэзэщӀэн хуейкъым, ахэр езыгъэджыфхэри мащӀэщ. Мы планыр еджапӀэм къигъэзэжыфынукъым хабзэхэр зыгъэпсэужыным и щхьэщытхъущ, жеӀэ абы.</p>
+    <p>И цӀэр къримыӀуэну зыщӀэлъэӀуа нэгъуэщӀ тхыдэдж зэрыжиӀэмкӀэ, адыгэ хабзэмрэ тау адетымрэ тхыдэ зэмыщхьхэм, жылагъуэ зэхэлъыкӀэ зэмыщхьхэм къахэкӀащ, зэгъусэу ирагъаджэмэ, тӀуми я мыхьэнэр нэхъ цӀыкӀу ящӀынкӀэ хъунущ. Абы и еплъыкӀэмкӀэ, ахэр тхыдэ икӀи этнографие кӀэну ирагъэджын хуейщ, гъэсэныгъэм и гъуазэу аракъым; Ӏэмал имыӀэу ирагъэджыну методикэ лъабжьэ иӀэкъым.</p>
+    <div class="facts"><h3>Планыр кӀэщӀу</h3><dl>
+      <dt>Предметыр</dt><dd>«Урысейм и духовнэ-нравственнэ культурэ» (ДНКР), федеральнэ программэ, 2025 гъэм щэкӀуэгъуэм и 10-м и № 808 унафэ</dd>
+      <dt>Классхэр</dt><dd>5–7; етхуанэ классым 2026/27 гъэм и етӀуанэ ныкъуэм щегъэжьауэ</dd>
+      <dt>Сыхьэтхэр</dt><dd>Гъэ щым сыхьэт 85</dd>
+      <dt>Хабзэм и пӀэр</dt><dd>Предметым «декӀуу» къыхагъэщ; модули, тхылъи, зытхари къраӀуакъым</dd>
+      <dt>Анэдэлъхубзэр</dt><dd>Тхьэмахуэм сыхьэт закъуэ, хэзыхыжыфынуу (критикхэм зэрыжаӀэмкӀэ)</dd>
+    </dl></div>
+    <h2>Сыт щхьэкӀэ мыр мыхьэнэшхуэ зиӀэр</h2>
+    <p>Мы гупсысэхэр республикэм и кӀуэцӀым, махуэ къэс адыгэ сабийхэр езыгъаджэ цӀыхухэм къыбгъэдокӀ. Тхьэмахуэ ипэкӀэ «Кавказский узел»-м жраӀа щыпсэухэм я псалъэхэми йохуэ: анэдэлъхубзэ егъэджэныгъэр иджыпстуи мащӀэщ. 2018 гъэм Урысейм егъэджэныгъэм теухуа и федеральнэ хабзэр зэрахъуэкӀа лъандэрэ, еджапӀэм анэдэлъхубзэ щыджыныр цӀыхум и фӀэфӀым елъытащ.</p>
+    <p>Хабзэр бзэм хэлъ гъэсэныгъэ хабзэщ. Адыгэбзэм сыхьэтхэр фӀэкӀуэдыурэ, хабзэм и цӀэр урысыбзэкӀэ, дзэлӀхэм я биографиехэм я гъусэу егъэджэныр абы и псэужыныгъэкъым. Критикхэм я лъэӀур тынщщ: бзэм и сыхьэтхэр иратыж.</p>
+    </div>
+<!-- ============================ RU ============================ -->
+    <div class="panel" id="lang-ru" lang="ru" hidden>
+    <p class="eyebrow">Новости · Образование</p>
+    <h1>Хабзэ без языка</h1>
+    <p class="dek">Кабардино-Балкария объявила, что адыгэ хабзэ придет в школы. Черкесские активисты, учителя и историки отвечают: кодекс входит в класс как раз тогда, когда из него вытесняют язык, на котором он живет.</p>
+    <p class="byline">Коллектив May21.org · 3 декабря 2026</p>
+
+    <div class="divider"></div>
+
+    <p>23 ноября Министерство просвещения и науки Кабардино-Балкарии объявило, что школьники будут изучать адыгэ хабзэ, черкесский этический кодекс, и его карачаево-балкарский аналог тау адет. Как <a href="2026-11-khabze-schools.html?lang=ru">мы писали</a>, официальные тексты показывают, что оба кодекса встраиваются в «Духовно-нравственную культуру России» (ДНКР). Это новый федеральный предмет, построенный на государственных ценностях и биографиях «героев специальной военной операции».</p>
+    <p>3 декабря «Кавказский узел» опубликовал первые отклики тех, кого прежние сообщения обошли: черкесского общественного деятеля, активиста, двух учителей и двух историков. Их критика раз за разом возвращается к одному: кодекс входит в класс, а язык, на котором он живет, из класса вытесняют.</p>
+    <h2>«Подмена понятий»</h2>
+    <p><strong>Мартин Кочесоко</strong>, руководитель черкесской общественной организации «Хабзэ», называет курс подменой понятий. По его словам, интерес молодежи к черкесской идентичности растет снизу, а власти пытаются возглавить это движение и направить его в другое русло. Он описывает адыгэ хабзэ как систему, основанную на личной свободе, самоуважении, чести и достоинстве, уважении к людям и к природе и гармонии в обществе.</p>
+    <p>Инициативу он считает лицемерной, поскольку изучение родного языка в республике сокращено до одного факультативного часа в неделю. Без черкесского языка хабзэ не понять, утверждает он, и призывает вернуть обязательные ежедневные уроки родного языка.</p>
+    <p>Черкесский активист <strong>Аскер</strong> говорит о том же: без языка курс невозможно преподавать осмысленно, а чиновники подменяют живую культуру уроками лояльности государству.</p>
+    <h2>Учителя: нет учебников, нет специалистов</h2>
+    <p><strong>Залина</strong>, учитель истории и обществознания из Кабардино-Балкарии, говорит, что в школах нет специалистов по обычному праву. Связывать традиционный этикет с биографиями участников СВО искусственно, считает она: разговор о культуре превращается в патриотическую пропаганду.</p>
+    <p><strong>Мадина</strong>, тоже учитель истории, не возражает против изучения общих бытовых норм народов региона. Ее возражения практические: нет учебников, нет специалистов, а программа заменяет глубокое изучение истории и родного языка шаблонными беседами о «героях СВО». Школа не может искусственно возродить уходящие традиции, говорит она. Родители, с которыми она общается, хотят больше часов родного языка и скептически относятся к идеологизированным курсам о традиционной культуре.</p>
+    <h2>Историки: преподавать как историю</h2>
+    <p>Историк <strong>Заурбек Кожев</strong> согласен, что у кодексов народов Северного Кавказа достаточно общих бытовых норм, чтобы изучать их в рамках одного предмета. Но сегодня они живут в основном в обрядах и семейной жизни, не имеют обязательной силы наряду с российским законом, а квалифицированных преподавателей мало. Он называет план имитацией возрождения традиций, которые школа вернуть не может.</p>
+    <p>Другой историк, попросивший не называть его имени, предупреждает, что адыгэ хабзэ и тау адет сложились в разных исторических и социальных условиях, поэтому их объединение грозит упрощением обоих. Он предлагает преподавать их только как историко-этнографическое наследие, а не как руководство по воспитанию, и не видит методической основы для обязательного изучения.</p>
+    <div class="facts"><h3>План вкратце</h3><dl>
+      <dt>Предмет</dt><dd>«Духовно-нравственная культура России» (ДНКР), федеральная программа, приказ № 808 от 10 ноября 2025 г.</dd>
+      <dt>Классы</dt><dd>5–7; в 5-м классе со второго полугодия 2026/27</dd>
+      <dt>Часы</dt><dd>85 за три года</dd>
+      <dt>Место хабзэ</dt><dd>Названо «созвучным» предмету; модуль, учебник и авторы не объявлены</dd>
+      <dt>Родной язык</dt><dd>Один факультативный час в неделю, по словам критиков</dd>
+    </dl></div>
+    <h2>Почему это важно</h2>
+    <p>Эта критика звучит изнутри республики, от людей, которые каждый день учат черкесских детей. Она совпадает с тем, что жители сказали «Кавказскому узлу» неделей раньше: преподавание родного языка и так недостаточно. С 2018 года, после поправок в федеральный закон об образовании, изучение родного языка в школе в России добровольное.</p>
+    <p>Хабзэ — это кодекс поведения, который живет в языке. Преподавать его название по-русски, рядом с биографиями военных, пока черкесский язык продолжает терять учебные часы, не значит его сохранять. Критерий критиков прост: верните языку его часы.</p>
+    </div>
+<!-- ============================ DE ============================ -->
+    <div class="panel" id="lang-de" lang="de" hidden>
+    <p class="eyebrow">Nachrichten · Bildung</p>
+    <h1>Ein Kodex ohne seine Sprache</h1>
+    <p class="dek">Kabardino-Balkarien kündigt Adyghe Khabze für seine Schulen an. Tscherkessische Aktivisten, Lehrerinnen und Historiker halten dagegen: Der Kodex kommt ins Klassenzimmer, während die Sprache, die ihn trägt, hinausgedrängt wird.</p>
+    <p class="byline">May21.org-Kollektiv · 3. Dezember 2026</p>
+
+    <div class="divider"></div>
+
+    <p>Am 23. November gab das Ministerium für Bildung und Wissenschaft Kabardino-Balkariens bekannt, dass Schülerinnen und Schüler Adyghe Khabze, den tscherkessischen Ethikkodex, und sein karatschai-balkarisches Gegenstück Tau Adet lernen sollen. Wie <a href="2026-11-khabze-schools.html?lang=de">wir berichtet haben</a>, zeigen die offiziellen Texte, dass beide Kodizes in „Geistig-moralische Kultur Russlands“ (DNKR) eingebettet werden. Das ist ein neues föderales Fach, das auf staatlichen Werten und den Biografien von „Helden der speziellen Militäroperation“ aufbaut.</p>
+    <p>Am 3. Dezember veröffentlichte Kawkasski Usel die ersten Stimmen derer, die in den bisherigen Berichten fehlten: ein tscherkessischer Bürgerrechtler, ein Aktivist, zwei Lehrerinnen und zwei Historiker. Ihre Kritik kommt immer wieder auf einen Punkt zurück. Der Kodex kommt ins Klassenzimmer, während die Sprache, die ihn trägt, hinausgedrängt wird.</p>
+    <h2>„Eine Begriffsvertauschung“</h2>
+    <p><strong>Martin Kotschesoko</strong>, Vorsitzender der tscherkessischen Bürgerorganisation Khabze, nennt den Kurs eine Begriffsvertauschung. Das Interesse junger Menschen an tscherkessischer Identität wachse von unten, sagt er, und die Behörden versuchten, sich an die Spitze dieser Bewegung zu stellen und sie umzulenken. Adyghe Khabze beruhe auf persönlicher Freiheit, Selbstachtung, Ehre und Würde, Achtung vor anderen Menschen und vor der Natur sowie gesellschaftlicher Harmonie.</p>
+    <p>Er hält die Initiative für heuchlerisch, weil der Muttersprachunterricht in der Republik auf eine freiwillige Stunde pro Woche gekürzt wurde. Ohne Tscherkessisch sei Khabze nicht zu verstehen, argumentiert er, und fordert, den täglichen Pflichtunterricht in der Muttersprache wieder einzuführen.</p>
+    <p>Der tscherkessische Aktivist <strong>Asker</strong> argumentiert genauso: Ohne die Sprache lasse sich der Kurs nicht sinnvoll unterrichten, und die Behörden ersetzten lebendige Kultur durch Lektionen in Staatstreue.</p>
+    <h2>Lehrerinnen: keine Lehrbücher, keine Fachleute</h2>
+    <p><strong>Salina</strong>, Lehrerin für Geschichte und Sozialkunde in Kabardino-Balkarien, sagt, an den Schulen gebe es niemanden, der im Gewohnheitsrecht ausgebildet sei. Traditionelle Etikette mit den Lebensläufen von Soldaten zu verknüpfen, die in der Ukraine gekämpft haben, sei künstlich und mache aus einem Gespräch über Kultur patriotische Propaganda.</p>
+    <p><strong>Madina</strong>, ebenfalls Geschichtslehrerin, hat nichts dagegen, die gemeinsamen Alltagsnormen der Völker der Region zu unterrichten. Ihre Einwände sind praktischer Art: Es gibt keine Lehrbücher und keine Fachleute, und der Lehrplan ersetzt vertiefte Geschichte und Muttersprache durch schablonenhafte Gespräche über „SMO-Helden“. Schulen könnten verblassende Traditionen nicht künstlich wiederbeleben, sagt sie. Die Eltern, mit denen sie spricht, wünschen sich mehr Muttersprachstunden und sehen ideologisierte Kurse über traditionelle Kultur skeptisch.</p>
+    <h2>Historiker: als Geschichte unterrichten</h2>
+    <p>Der Historiker <strong>Saurbek Koschew</strong> räumt ein, dass die Kodizes des Nordkaukasus genug gemeinsame Alltagsnormen haben, um in einem Fach unterrichtet zu werden. Heute lebten sie aber vor allem in Ritualen und im Familienleben fort, hätten neben russischem Recht keine bindende Kraft, und es gebe kaum qualifizierte Lehrkräfte. Er nennt den Plan eine Imitation der Wiederbelebung von Traditionen, die die Schule nicht zurückbringen kann.</p>
+    <p>Ein zweiter Historiker, der nicht genannt werden wollte, warnt, dass Adyghe Khabze und Tau Adet aus unterschiedlichen Geschichten und Gesellschaftsstrukturen hervorgegangen sind; sie zusammen zu unterrichten, drohe beide zu vereinfachen. Er würde sie nur als historisch-ethnografisches Erbe vermitteln, nicht als Erziehungsleitfaden, und sieht keine methodische Grundlage für ein Pflichtfach.</p>
+    <div class="facts"><h3>Der Plan in Kürze</h3><dl>
+      <dt>Fach</dt><dd>„Geistig-moralische Kultur Russlands“ (DNKR), föderales Programm, Erlass Nr. 808 vom 10. Nov. 2025</dd>
+      <dt>Klassen</dt><dd>5 bis 7; Klasse 5 ab dem zweiten Halbjahr 2026/27</dd>
+      <dt>Stunden</dt><dd>85 in drei Jahren</dd>
+      <dt>Rolle von Khabze</dt><dd>Als „im Einklang“ mit dem Fach bezeichnet; kein Modul, Lehrbuch oder Autor bekannt</dd>
+      <dt>Muttersprache</dt><dd>Laut den Kritikern eine freiwillige Stunde pro Woche</dd>
+    </dl></div>
+    <h2>Warum das wichtig ist</h2>
+    <p>Diese Kritik kommt aus der Republik selbst, von Menschen, die jeden Tag tscherkessische Kinder unterrichten. Sie deckt sich mit dem, was Einwohner Kawkasski Usel eine Woche zuvor sagten: Der Muttersprachunterricht reiche schon jetzt nicht aus. Seit einer Änderung des föderalen Bildungsgesetzes 2018 ist das Erlernen der Muttersprache an russischen Schulen freiwillig.</p>
+    <p>Khabze ist ein Verhaltenskodex, der in einer Sprache lebt. Seinen Namen auf Russisch neben Soldatenbiografien zu unterrichten, während Tscherkessisch weiter Unterrichtsstunden verliert, hält ihn nicht am Leben. Der Maßstab der Kritiker ist einfach: Gebt der Sprache ihre Stunden zurück.</p>
+    </div>
+<!-- ============================ AR ============================ -->
+    <div class="panel" id="lang-ar" lang="ar" dir="rtl" hidden>
+    <p class="eyebrow">أخبار · تعليم</p>
+    <h1>خابزه بلا لغتها</h1>
+    <p class="dek">تقول قبردينو-بلقاريا إن «أديغه خابزه» قادم إلى مدارسها. ويردّ ناشطون ومعلّمون ومؤرخون شركس بأن الميثاق يدخل الفصل في الوقت الذي تُقصى فيه منه اللغة التي تحمله.</p>
+    <p class="byline">مجموعة May21.org · 3 كانون الأول/ديسمبر 2026</p>
+
+    <div class="divider"></div>
+
+    <p>في 23 تشرين الثاني/نوفمبر أعلنت وزارة التعليم والعلوم في قبردينو-بلقاريا أن التلاميذ سيدرسون «أديغه خابزه»، الميثاق الأخلاقي الشركسي، ونظيره القراتشاي-البلقاري «تاو أديت». وكما <a href="2026-11-khabze-schools.html?lang=ar">نشرنا سابقًا</a>، تُظهر النصوص الرسمية أن الميثاقين يُدمَجان في مادة «الثقافة الروحية والأخلاقية لروسيا»، وهي مادة فيدرالية جديدة مبنية على قيم الدولة وسِيَر «أبطال العملية العسكرية الخاصة».</p>
+    <p>وفي 3 كانون الأول/ديسمبر نشر موقع «كافكازسكي أوزيل» أولى ردود الفعل ممن غابوا عن التقارير السابقة: ناشط مدني شركسي، وناشط آخر، ومعلّمتان، ومؤرخان. وتعود انتقاداتهم مرارًا إلى نقطة واحدة: الميثاق يدخل الفصل بينما تُقصى منه اللغة التي تحمله.</p>
+    <h2>«استبدال للمفاهيم»</h2>
+    <p>يصف <strong>مارتين كوتشيسوكو</strong>، رئيس المنظمة المدنية الشركسية «خابزه»، المقرر بأنه استبدال للمفاهيم. ويقول إن اهتمام الشباب بالهوية الشركسية ينمو من القاعدة، وإن السلطات تحاول أن تتصدّر هذه الحركة وتحرف مسارها. ويرى أن «أديغه خابزه» يقوم على الحرية الشخصية واحترام الذات والشرف والكرامة واحترام الآخرين والطبيعة والانسجام في المجتمع.</p>
+    <p>ويعدّ المبادرة نفاقًا، لأن تعليم اللغة الأم في الجمهورية قُلِّص إلى ساعة اختيارية واحدة في الأسبوع. ويقول إن الخابزه لا يُفهم من دون اللغة الشركسية، ويطالب بإعادة دروس اللغة الأم اليومية الإلزامية.</p>
+    <p>ويقول الناشط الشركسي <strong>أسكر</strong> الشيء نفسه: لا يمكن تدريس المقرر تدريسًا ذا معنى من دون اللغة، والمسؤولون يستبدلون بالثقافة الحيّة دروسًا في الولاء للدولة.</p>
+    <h2>المعلّمون: لا كتب ولا متخصّصون</h2>
+    <p>تقول <strong>زالينا</strong>، معلّمة التاريخ والدراسات الاجتماعية في قبردينو-بلقاريا، إن المدارس تخلو من متخصّصين في القانون العرفي. وترى أن ربط آداب السلوك التقليدية بسِيَر جنود قاتلوا في أوكرانيا أمر مصطنع يحوّل الحديث عن الثقافة إلى دعاية وطنية.</p>
+    <p>أما <strong>مدينة</strong>، وهي معلّمة تاريخ أيضًا، فلا تعترض على تدريس الأعراف اليومية المشتركة بين شعوب المنطقة. اعتراضاتها عملية: لا كتب ولا متخصّصون، والمنهج يستبدل بالتاريخ المعمّق ودراسة اللغة الأم أحاديث نمطية عن «أبطال العملية العسكرية». وتقول إن المدرسة لا تستطيع أن تُحيي اصطناعيًا تقاليد آخذة في الاندثار. والأهالي الذين تتحدث إليهم يريدون ساعات أكثر للغة الأم ويتشككون في المقررات المؤدلجة عن الثقافة التقليدية.</p>
+    <h2>المؤرخون: علِّموه تاريخًا</h2>
+    <p>يقرّ المؤرخ <strong>زاوربيك كوجيف</strong> بأن مواثيق شمال القوقاز تشترك في ما يكفي من الأعراف اليومية لتُدرَّس في مادة واحدة. لكنها اليوم تعيش في الغالب في الطقوس والحياة العائلية، ولا قوة مُلزِمة لها إلى جانب القانون الروسي، والمؤهَّلون لتدريسها قلّة. ويصف الخطة بأنها محاكاة لإحياء تقاليد لا تستطيع المدرسة إعادتها.</p>
+    <p>ويحذّر مؤرخ ثانٍ طلب عدم ذكر اسمه من أن «أديغه خابزه» و«تاو أديت» نشآ في ظروف تاريخية واجتماعية مختلفة، وأن جمعهما في مادة واحدة قد يبسّطهما كليهما. ويقترح تقديمهما تراثًا تاريخيًا وإثنوغرافيًا فقط، لا دليلًا للتربية، ولا يرى أساسًا منهجيًا لجعلهما إلزاميين.</p>
+    <div class="facts"><h3>الخطة باختصار</h3><dl>
+      <dt>المادة</dt><dd>«الثقافة الروحية والأخلاقية لروسيا»، برنامج فيدرالي، القرار رقم 808 بتاريخ 10 تشرين الثاني/نوفمبر 2025</dd>
+      <dt>الصفوف</dt><dd>من الخامس إلى السابع؛ تبدأ في الصف الخامس في النصف الثاني من 2026/27</dd>
+      <dt>الساعات</dt><dd>85 ساعة على ثلاث سنوات</dd>
+      <dt>موقع الخابزه</dt><dd>وُصف بأنه «متناغم» مع المادة؛ لم يُعلَن عن وحدة أو كتاب أو مؤلف</dd>
+      <dt>اللغة الأم</dt><dd>ساعة اختيارية واحدة أسبوعيًا، بحسب المنتقدين</dd>
+    </dl></div>
+    <h2>لماذا يهمّ ذلك</h2>
+    <p>تأتي هذه الانتقادات من داخل الجمهورية، من أناس يعلّمون الأطفال الشركس كل يوم. وهي تتفق مع ما قاله سكان لـ«كافكازسكي أوزيل» قبل أسبوع: تعليم اللغة الأم غير كافٍ أصلًا. ومنذ تعديل قانون التعليم الفيدرالي الروسي عام 2018 صار تعلّم اللغة الأم في المدرسة اختياريًا.</p>
+    <p>الخابزه ميثاق سلوك يعيش داخل لغة. وتدريس اسمه بالروسية إلى جانب سِيَر الجنود، بينما تواصل الشركسية خسارة ساعاتها الدراسية، لا يحفظه. ومعيار المنتقدين بسيط: أعيدوا إلى اللغة ساعاتها.</p>
+    </div>
+<!-- ============================ ADY ============================ -->
+    <div class="panel" id="lang-ady" lang="ady" hidden>
+    <p class="eyebrow">Къэбар · Гъэсэныгъэ</p>
+    <h1>Бзэнчъэ хабзэ</h1>
+    <p class="dek">Къэбэртэе-Бэлъкъарым адыгэ хабзэр еджапӀэхэм ахэхьащтэу еӀо. Адыгэ активистхэм, кӀэлэегъаджэхэм, тарихъылэжьхэм джэуап къатыжьы: хабзэр еджапӀэм зыщыхагъахьэрэм, ар зыхьырэ бзэр ащ къыщыраф.</p>
+    <p class="byline">May21.org · 2026-рэ илъэсым тыгъэгъазэм и 3</p>
+
+    <div class="divider"></div>
+
+    <p>ШэкӀогъум и 23-м Къэбэртэе-Бэлъкъарым ГъэсэныгъэмкӀэ ыкӀи ШӀэныгъэмкӀэ и министерствэ къыӀуагъ кӀэлэеджакӀохэм адыгэ хабзэри къэрэщэе-бэлъкъархэм ятау адетри зэрарагъэшӀэщтхэр. <a href="2026-11-khabze-schools.html?lang=ady">Тэ зэрэдгъэлъэгъуагъэу</a>, тхылъ официальнэхэм къызэрагъэлъагъорэмкӀэ, а хабзитӀур «Урысыем идуховнэ-нравственнэ культурэ» (ДНКР) зыфиӀорэ федеральнэ предмет кӀэм хагъахьэ. Ащ ылъапсэр къэралыгъом илъапӀэныгъэхэмрэ «дзэ операцие гъэнэфагъэм илӀыхъужъхэм» ябиографиехэмрэ ары.</p>
+    <p>Тыгъэгъазэм и 3-м «Кавказский узел»-м апэрэу къыхиутыгъ къэбархэм къахэмыфэгъэ цӀыфхэм яеплъыкӀэхэр: адыгэ общественнэ ӀофышӀэ, активист, кӀэлэегъэджитӀу, тарихъылэжьитӀу. ЯеплъыкӀэхэр зы Ӏофым къытэуцох: хабзэр еджапӀэм зыщыхагъахьэрэм, ар зыхьырэ бзэр ащ къыщыраф.</p>
+    <h2>«Гупшысэхэм язэблэхъун»</h2>
+    <p>«Хабзэ» адыгэ общественнэ организацием ипащэу <strong>Кочесоко Мартин</strong> курсым «гупшысэхэм язэблэхъун» еӀо. НыбжьыкӀэхэм адыгэ лъэпкъыгъэм фыряӀэ гукъэтэджыныгъэр чӀыгум къыщегъажьэ, еӀо ащ, хэбзэ къулыкъухэри а зэщӀэхъыеныгъэм ипэ уцохэу нэмыкӀ гъогу техьэнэу фаех. Ащ зэриӀорэмкӀэ, адыгэ хабзэм ылъапсэр цӀыфым ишъхьафитыныгъ, ежь ышъхьэ лъытэныр, напэр, щытхъур, нэмыкӀхэмрэ чӀыопсымрэ шъхьэкӀафэ афэшӀыныр, обществэм изэгурыӀоныгъ ары.</p>
+    <p>Республикэм ныдэлъфыбзэр тхьамафэм сыхьат закъоу, ежь ифэшъуашэкӀэ, щарагъашӀэ, ащ къыхэкӀэу Ӏофыр гукӀыхьагъэу елъытэ. АдыгабзэкӀэ умыгущыӀэмэ хабзэр къыбгурыӀощтэп, еӀо ащ, ыкӀи ныдэлъфыбзэ урокхэр мафэ къэс, шъыпкъэу зэхащэжьынхэу къегъэуцу.</p>
+    <p>Адыгэ активистэу <strong>Аскэр</strong> иеплъыкӀи ащ фэд: бзэ хэмылъэу курсыр мэхьанэ иӀэу арагъэшӀэшъущтэп, ӀэшъхьэтетхэмкӀэ псэ зыпыт культурэр къэралыгъом шъыпкъэныгъэ фыряӀэным фэгъэхьыгъэ урокхэмкӀэ зэблахъу.</p>
+    <h2>КӀэлэегъаджэхэр: тхылъи специалисти щыӀэп</h2>
+    <p>Къэбэртэе-Бэлъкъарым тарихъымкӀэ ыкӀи обществознаниемкӀэ щезыгъаджэрэ <strong>Залинэ</strong> еӀо еджапӀэхэм адат (хабзэжъ хэбзэгъэуцугъэ) зышӀэрэ специалист зэращымыӀэр. Гъэсэныгъэ хабзэхэр Украинэм щызэуагъэ дзэкӀолӀхэм ягъашӀэ епхыгъэныр гъэпцӀагъэу, культурэм фэгъэхьыгъэ гущыӀэр хэгъэгу пропагандэ ешӀы, еӀо ащ.</p>
+    <p>ТарихъымкӀэ кӀэлэегъаджэу <strong>Мадинэ</strong> шъолъырым илъэпкъхэм азфагу дэлъ гъашӀэ хабзэ зэфэдэхэр арагъэшӀэным пэуцужьырэп. ИӀофыгъор нэмыкӀ: тхылъхэр щыӀэхэп, специалистхэр щыӀэхэп, программэми тарихъ куумрэ ныдэлъфыбзэмрэ ачӀыпӀэкӀэ «СВО-м илӀыхъужъхэм» афэгъэхьыгъэ гущыӀэгъу шапхъэхэр егъэуцух. ЕджапӀэм кӀодыжьырэ хабзэхэр гъэпцӀагъэкӀэ къыгъэпсэужьышъущтхэп, еӀо ащ. Ащ дэгущыӀэрэ ны-тыхэм ныдэлъфыбзэ сыхьатхэр нахьыбэ хъунхэу фаех, идеологие зыхэлъ курсхэм цыхьэ афашӀырэп.</p>
+    <h2>Тарихъылэжьхэр: тарихъэу арагъашӀэ</h2>
+    <p>Тарихъылэжьэу <strong>Кожев Заурбэч</strong> зэриӀорэмкӀэ, Темыр Кавказым ихабзэхэр гъашӀэ шапхъэхэмкӀэ зэфэдэх, зы предметым хэтэу арагъэшӀэн алъэкӀыщт. Ау джы ахэр нахьыбэрэмкӀэ хабзэ-шӀыкӀэхэмрэ унэгъо гъашӀэмрэ арых зыщыпсэухэрэр, Урысые хабзэм игъусэу ахэр шъыпкъэу гъэцэкӀэгъэн фаехэп, ахэр зыгъэшӀэшъущтхэри макӀэх. Мы планыр еджапӀэм къыгъэзэжьышъущтэп хабзэхэр къэзгъэпсэужьыным ишъхьэшэкӀ, еӀо ащ.</p>
+    <p>ЫцӀэ къамыӀонэу зыкъэзгъэлъэӀугъэ нэмыкӀ тарихъылэжьым зэриӀорэмкӀэ, адыгэ хабзэмрэ тау адетымрэ тарихъ зэфэмыдэхэм, общественнэ зэхэтыкӀэ зэфэмыдэхэм къахэкӀыгъэх, зэдарагъашӀэмэ тӀуми ямэхьанэ нахь цӀыкӀу ашӀын алъэкӀыщт. Ащ иеплъыкӀэкӀэ, ахэр тарихъ ыкӀи этнографие кӀэнэу арагъэшӀэн фае, гъэсэныгъэм игъэпсыкӀэу арэп; шъыпкъэу арагъэшӀэнымкӀэ методикэ лъапсэ иӀэп.</p>
+    <div class="facts"><h3>Планыр кӀэкӀэу</h3><dl>
+      <dt>Предметыр</dt><dd>«Урысыем идуховнэ-нравственнэ культурэ» (ДНКР), федеральнэ программэ, 2025-рэ илъэсым шэкӀогъум и 10-м иунашъоу № 808</dd>
+      <dt>Классхэр</dt><dd>5–7; ятфэнэрэ классым 2026/27 илъэсым ятӀонэрэ ныкъом къыщегъэжьагъэу</dd>
+      <dt>Сыхьатхэр</dt><dd>Илъэсищым сыхьат 85</dd>
+      <dt>Хабзэм ичӀыпӀ</dt><dd>Предметым «декӀоу» къаӀо; модули, тхылъи, зытхыгъэри къаӀуагъэп</dd>
+      <dt>Ныдэлъфыбзэр</dt><dd>Тхьамафэм сыхьат закъоу, ежь ифэшъуашэкӀэ (критикхэм зэраӀорэмкӀэ)</dd>
+    </dl></div>
+    <h2>Сыда мыщ мэхьанэшхо зыкӀиӀэр</h2>
+    <p>Мы еплъыкӀэхэр республикэм икӀоцӀ, мафэ къэс адыгэ сабыйхэр езыгъаджэхэрэ цӀыфхэм къафэкӀых. Тхьамафэ ыпэкӀэ «Кавказский узел»-м щыпсэухэрэм раӀуагъэм ахэр дештэх: ныдэлъфыбзэ егъэджэныр джыдэдэми макӀ. 2018-рэ илъэсым Урысыем гъэсэныгъэм фэгъэхьыгъэ ифедеральнэ хэбзэгъэуцугъэ зызэблахъугъэм къыщегъэжьагъэу, еджапӀэм ныдэлъфыбзэр щызэгъэшӀэныр цӀыфым ежь ифэшъуашэ.</p>
+    <p>Хабзэр бзэм хэлъ гъэсэныгъэ шапхъ. Адыгабзэм исыхьатхэр щыкӀэхэ зыхъукӀэ, хабзэм ыцӀэ урысыбзэкӀэ, дзэкӀолӀхэм ябиографиехэм игъусэу егъэджэныр ащ ипсэукӀэп. Критикхэм ялъэӀу къызэрыкӀу: бзэм исыхьатхэр ратыжьых.</p>
+    </div>
+
+    <section class="refs">
+      <h2 id="refs-title">Sources</h2>
+      <ol>
+        <li>Caucasian Knot (Roman Kuzhev), «Активисты указали на слабые места плана изучения традиционных кодексов в школах Кабардино-Балкарии», 3 Dec 2026. <a href="https://www.kavkaz-uzel.eu/articles/428853" target="_blank" rel="noopener">kavkaz-uzel.eu</a> · English (automatic translation): <a href="https://www.eng.kavkaz-uzel.eu/articles/80661" target="_blank" rel="noopener">eng.kavkaz-uzel.eu</a>. Russian authorities list Caucasian Knot's publisher as a “foreign agent”.</li>
+        <li>May21.org, «Khabze in the Classroom — on Moscow's Terms», 25 Nov 2026. <a href="2026-11-khabze-schools.html">may21.org/documents/2026-11-khabze-schools.html</a>.</li>
+      </ol>
+    </section>
+  </article>
+
+  <footer id="foot">© 2026 May21.org · Quotations from Russian and Turkish sources are translated by May21.org.</footer>
+
+  <script>
+    var LANGS = ["en", "tr", "kbd", "ru", "de", "ar", "ady"];
+    var UI = {"en": ["← Library", "Reader view", "Standard view", "Sources", "© 2026 May21.org · Quotations from Russian and Turkish sources are translated by May21.org."], "tr": ["← Kütüphane", "Okuma görünümü", "Standart görünüm", "Kaynaklar", "© 2026 May21.org · Rusça ve Türkçe kaynaklardan yapılan alıntılar May21.org tarafından çevrilmiştir."], "kbd": ["← Тхылъхэр", "Еджэн", "Хабзэм тету", "Тхылъхэр", "© 2026 May21.org"], "ru": ["← Библиотека", "Режим чтения", "Обычный вид", "Источники", "© 2026 May21.org"], "de": ["← Bibliothek", "Leseansicht", "Standardansicht", "Quellen", "© 2026 May21.org · Zitate aus russischen und türkischen Quellen wurden von May21.org übersetzt."], "ar": ["→ المكتبة", "وضع القراءة", "العرض العادي", "المصادر", "© 2026 May21.org · ترجم موقع May21.org الاقتباسات من المصادر الروسية والتركية."], "ady": ["← Тхылъхэр", "Еджэн", "Шапхъэм тетэу", "Тхылъхэр", "© 2026 May21.org"]};
+    var TITLE = {"en": "A Code Without Its Language", "tr": "Dili Olmadan Xabze", "kbd": "Бзэншэ хабзэ", "ru": "Хабзэ без языка", "de": "Ein Kodex ohne seine Sprache", "ar": "خابزه بلا لغتها", "ady": "Бзэнчъэ хабзэ"};
+    var params = new URLSearchParams(location.search);
+    var reader = params.get('view') === 'reader';
+    if (reader) document.body.classList.add('reader');
+    var current = 'en';
+    function link(lang, readerOn) {
+      var q = '?lang=' + lang + (readerOn ? '&view=reader' : '');
+      return location.pathname + q;
+    }
+    function show(lang) {
+      if (LANGS.indexOf(lang) < 0) lang = 'en';
+      current = lang;
+      document.querySelectorAll('.panel').forEach(function (p) { p.hidden = p.id !== 'lang-' + lang; });
+      document.querySelectorAll('.tabs button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.lang === lang); });
+      document.documentElement.lang = lang;
+      var u = UI[lang];
+      document.getElementById('lib-link').textContent = u[0];
+      var t = document.getElementById('reader-toggle');
+      t.textContent = reader ? u[2] : u[1];
+      t.href = link(lang, !reader);
+      document.getElementById('refs-title').textContent = u[3];
+      document.getElementById('foot').textContent = u[4];
+      document.title = TITLE[lang] + ' · May21.org';
+      try { history.replaceState(null, '', link(lang, reader) + location.hash); } catch (e) {}
+    }
+    document.querySelectorAll('.tabs button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        show(b.dataset.lang);
+        try { localStorage.setItem('may21_lang', b.dataset.lang); } catch (e) {}
+      });
+    });
+    (function () {
+      var q = params.get('lang');
+      if (q) return show(q);
+      var saved = null;
+      try { saved = localStorage.getItem('may21_lang'); } catch (e) {}
+      if (saved && LANGS.indexOf(saved) >= 0) return show(saved);
+      var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+      for (var i = 0; i < prefs.length; i++) {
+        var c = String(prefs[i]).toLowerCase().split('-')[0];
+        if (LANGS.indexOf(c) >= 0) return show(c);
+      }
+      show('en');
+    })();
+  </script>
+  <script data-goatcounter="https://may21.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="../assets/share.js" defer></script>
+</body>
+</html>

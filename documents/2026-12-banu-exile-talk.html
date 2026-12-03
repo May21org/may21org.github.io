@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Science Café on the Exile · May21.org</title>
+  <meta name="description" content="Bandırma Onyedi Eylül University opened its &#x27;Science Everywhere&#x27; outreach series with a science café on the Circassian exile at the Bandırma North Caucasus Culture Association. In English, Turkish, Russian, German, Arabic and Circassian (Kabardian and Adyghe dialects)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Arabic:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --black:#0a0a0a; --off-black:#111; --charcoal:#1c1c1c; --dim:#2a2a2a; --mid:#444;
+      --muted:#888; --smoke:#bbb; --white:#f0ede8; --accent:#c8382a; --accent2:#d47c2b;
+      --line:rgba(255,255,255,0.08);
+      --font-display:'Bebas Neue',sans-serif; --font-body:'DM Sans',sans-serif; --font-mono:'DM Mono',monospace;
+      --bg:var(--black); --fg:var(--white); --soft:var(--smoke);
+    }
+    *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--fg); font-family:var(--font-body); font-weight:300; line-height:1.75; }
+    a { color:var(--accent2); }
+    img { display:block; max-width:100%; }
+
+    .top { padding:18px 24px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    .top a { text-decoration:none; color:var(--fg); }
+    .logo { font-family:var(--font-display); font-size:1.5rem; letter-spacing:0.06em; }
+    .logo span { color:var(--accent); }
+    .top-links { display:flex; gap:20px; font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.12em; text-transform:uppercase; }
+    .top-links a { color:var(--muted); }
+    .top-links a:hover { color:var(--accent2); }
+
+    article { max-width:760px; margin:0 auto; padding:64px 24px 96px; }
+    .eyebrow { font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--accent); margin-bottom:16px; }
+    h1 { font-family:var(--font-display); font-weight:400; font-size:clamp(2.6rem,8vw,4.6rem); line-height:0.95; letter-spacing:0.02em; }
+    .dek { margin-top:24px; font-size:1.15rem; color:var(--soft); border-left:2px solid var(--accent); padding-left:18px; }
+    .byline { margin-top:28px; font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+    .divider { width:48px; height:2px; background:var(--accent); margin:40px 0; }
+
+    article h2 { font-family:var(--font-display); font-weight:400; font-size:clamp(1.7rem,4vw,2.3rem); letter-spacing:0.03em; line-height:1.05; margin:56px 0 16px; }
+    article h3.who { font-family:var(--font-body); font-weight:500; font-size:1.1rem; color:var(--fg); margin:32px 0 8px; }
+    article h3.who span { font-family:var(--font-mono); font-weight:400; font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); margin-left:8px; }
+    article p { margin-bottom:20px; font-size:1.05rem; color:var(--soft); }
+    article p strong { color:var(--fg); font-weight:500; }
+    article blockquote { margin:28px 0; padding:4px 0 4px 20px; border-left:2px solid var(--accent2); }
+    article blockquote p { color:var(--fg); font-size:1.05rem; margin-bottom:6px; }
+    article blockquote .ru { font-family:var(--font-mono); font-size:0.78rem; color:var(--muted); }
+    article ul { margin:0 0 24px 20px; color:var(--soft); }
+    article li { margin-bottom:10px; }
+
+    .facts { background:var(--charcoal); border:1px solid var(--dim); padding:24px 26px; margin:32px 0; font-size:0.95rem; }
+    .facts h3 { font-family:var(--font-mono); font-weight:400; font-size:0.7rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--accent); margin-bottom:12px; }
+    .facts dl { display:grid; grid-template-columns:170px 1fr; gap:8px 16px; color:var(--soft); }
+    .facts dt { font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.06em; color:var(--muted); text-transform:uppercase; padding-top:3px; }
+
+    .refs { margin-top:64px; padding-top:24px; border-top:1px solid var(--line); }
+    .refs h2 { margin-top:0; }
+    .refs ol { margin-left:20px; font-size:0.9rem; color:var(--soft); }
+    .refs li { margin-bottom:10px; }
+    sup a { text-decoration:none; font-family:var(--font-mono); font-size:0.7em; }
+
+    footer { padding:32px 24px; border-top:1px solid var(--line); font-family:var(--font-mono); font-size:0.65rem; letter-spacing:0.1em; color:var(--muted); text-align:center; }
+
+    body.reader { --bg:#f7f4ee; --fg:#1a1a1a; --soft:#2b2b2b; --muted:#6b6b6b; --charcoal:#ece7de; --dim:#d9d2c6; --line:rgba(0,0,0,0.1); }
+    body.reader article p, body.reader article li, body.reader .dek { font-family:'Source Serif 4',Georgia,serif; font-size:1.12rem; }
+    body.reader a { color:#9a2a1f; }
+
+    @media (max-width:640px) {
+      article { padding:40px 16px 72px; }
+      .facts dl { grid-template-columns:1fr; gap:2px 0; }
+      .facts dd { margin-bottom:10px; }
+    }
+
+    .top-right { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+    .tabs { display:flex; flex-wrap:wrap; gap:4px; }
+    .tabs button { background:transparent; border:1px solid var(--mid); color:var(--muted); font-family:var(--font-mono); font-size:0.66rem; letter-spacing:0.1em; padding:5px 9px; cursor:pointer; }
+    .tabs button:hover { border-color:var(--soft); color:var(--fg); }
+    .tabs button[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
+    .status { font-family:var(--font-mono); font-size:0.75rem; line-height:1.8; color:var(--soft); background:var(--charcoal); border:1px solid var(--accent2); padding:14px 18px; margin:0 0 32px; }
+    [dir="rtl"] { font-family:'Noto Sans Arabic',var(--font-body); }
+    [dir="rtl"] .dek { border-left:none; border-right:2px solid var(--accent); padding-left:0; padding-right:18px; }
+    [dir="rtl"] article blockquote, article [dir="rtl"] blockquote { border-left:none; border-right:2px solid var(--accent2); padding:4px 20px 4px 0; }
+    [dir="rtl"] ul { margin:0 20px 24px 0; }
+    [dir="rtl"] h3.who span { margin-left:0; margin-right:8px; letter-spacing:0; }
+    [dir="rtl"] .eyebrow, [dir="rtl"] .byline, [dir="rtl"] .facts dt { letter-spacing:0; }
+    [dir="rtl"] h1, [dir="rtl"] h2 { font-family:'Noto Sans Arabic',sans-serif; font-weight:500; letter-spacing:0; line-height:1.3; }
+    [dir="rtl"] h1 { font-size:clamp(2.2rem,6vw,3.4rem); }
+    [dir="rtl"] article p, [dir="rtl"] article li { font-size:1.12rem; line-height:2; }
+    body.reader [dir="rtl"] article p, body.reader [dir="rtl"] p, body.reader [dir="rtl"] li { font-family:'Noto Sans Arabic',sans-serif; }
+    .sched { width:100%; border-collapse:collapse; margin:8px 0 28px; font-size:0.95rem; }
+    .sched th { font-family:var(--font-mono); font-weight:400; font-size:0.7rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); text-align:start; padding:8px 10px; border-bottom:1px solid var(--accent); }
+    .sched td { padding:10px; border-bottom:1px solid var(--line); color:var(--soft); vertical-align:top; }
+    [dir="rtl"] .sched th { letter-spacing:0; }
+  </style>
+  <meta property="og:site_name" content="May21.org" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="A Science Café on the Exile" />
+  <meta property="og:description" content="Bandırma Onyedi Eylül University opened its &#x27;Science Everywhere&#x27; outreach series with a science café on the Circassian exile at the Bandırma North Caucasus Culture Association. In English, Turkish, Russian, German, Arabic and Circassian (Kabardian and Adyghe dialects)." />
+  <meta property="og:url" content="https://may21.org/documents/2026-12-banu-exile-talk.html" />
+  <meta property="og:image" content="https://may21.org/img/may21-logo.png" />
+  <meta name="twitter:card" content="summary" />
+</head>
+<body>
+  <header class="top">
+    <a href="../index.html" class="logo">May21<span>.</span>org</a>
+    <div class="top-right">
+      <nav class="tabs" aria-label="Language"><button type="button" data-lang="en" title="English">EN</button><button type="button" data-lang="tr" title="Türkçe">TR</button><button type="button" data-lang="kbd" title="Адыгэбзэ (Къэбэрдей)">КАБ</button><button type="button" data-lang="ru" title="Русский">РУС</button><button type="button" data-lang="de" title="Deutsch">DE</button><button type="button" data-lang="ar" title="العربية">عر</button><button type="button" data-lang="ady" title="Адыгабзэ">АДЫ</button></nav>
+      <nav class="top-links">
+        <a href="../index.html#library" id="lib-link">← Library</a>
+        <a href="?view=reader" id="reader-toggle">Reader view</a>
+      </nav>
+    </div>
+  </header>
+
+  <article>
+<!-- ============================ EN ============================ -->
+    <div class="panel" id="lang-en" lang="en" hidden>
+    <p class="eyebrow">News · Events</p>
+    <h1>A Science Café on the Exile</h1>
+    <p class="dek">A Turkish state university launched its new public-outreach series not on campus but in Bandırma's North Caucasus association, with an evening on the Circassian exile and the survival of language.</p>
+    <p class="byline">May21.org Collective · 3 December 2026</p>
+
+    <div class="divider"></div>
+
+    <p>On 11 November 2026, Bandırma Onyedi Eylül University (BANÜ) held the first event of its new project “BANÜ Bilim Her Yerde” (“Science Everywhere”). It did not take place on campus. The university's Science Communication Office brought it to the Bandırma North Caucasus Culture Association under the title “Circassian Exile and Cultural Heritage”.</p>
+    <p>The format was a “science café”: short talks followed by an open conversation, with members of the community putting their questions directly to the speakers and to the university's rector.</p>
+    <h2>Who spoke</h2>
+    <ul>
+      <li><strong>Assoc. Prof. Ömer Karataş</strong> and <strong>Asst. Prof. Yusuf Kılıçaslan</strong>, both of the History Department in BANÜ's Faculty of Humanities and Social Sciences, covered the historical background of the exile and its effects on cultural heritage.</li>
+      <li><strong>Prof. Ümit Akın</strong>, of the Department of Turkish Language and Literature, spoke about the languages of the Circassians and other communities in the region, and about the role of language in keeping cultural identity alive and passing it on.</li>
+      <li><strong>Rector Prof. İsmail Boz</strong> attended and joined the discussion.</li>
+    </ul>
+    <p>Local press described a warm exchange on history, culture and collective memory. The reports give no attendance figures and do not quote the speakers directly.</p>
+    <div class="facts"><h3>The event</h3><dl>
+      <dt>Title</dt><dd>“Çerkes Sürgünü ve Kültürel Miras” (Circassian Exile and Cultural Heritage)</dd>
+      <dt>Date</dt><dd>11 November 2026</dd>
+      <dt>Venue</dt><dd>Bandırma Kuzey Kafkasya Kültür Derneği, Bandırma (Balıkesir)</dd>
+      <dt>Organiser</dt><dd>BANÜ Science Communication Office, project “BANÜ Bilim Her Yerde”</dd>
+      <dt>Format</dt><dd>Science café: talks and open discussion</dd>
+    </dl></div>
+    <h2>Why it matters</h2>
+    <p>Balıkesir province, which includes Bandırma, Manyas and Gönen, is home to many villages founded by Circassians who arrived after the exile of the 1860s. For many families there, the exile is family history. A state university taking its first outreach event into the community's own association, and choosing the exile as its subject, is a welcome signal.</p>
+    <p>Two things are worth watching as the series continues. First, the coverage speaks of “exile” (<em>sürgün</em>), the usual term in Turkish public debate, and nothing reported suggests the question of genocide or its recognition came up. Second, the talk on language was given by a specialist in Turkish. Circassian in Turkey is in serious decline. A future session with speakers and teachers of Adyghe and Kabardian, on how endangered the language is today and what it would take to save it, would add a great deal.</p>
+    <p>BANÜ says the project will continue with meetings in villages, rural neighbourhoods and civic organisations across Bandırma and nearby districts. No further dates have been announced.</p>
+    </div>
+<!-- ============================ TR ============================ -->
+    <div class="panel" id="lang-tr" lang="tr" hidden>
+    <p class="eyebrow">Haber · Etkinlik</p>
+    <h1>Sürgün Üzerine Bir Bilim Kafe</h1>
+    <p class="dek">Bir devlet üniversitesi, yeni halka açık etkinlik dizisini kampüste değil Bandırma'daki Kuzey Kafkasya derneğinde, Çerkes sürgünü ve dilin yaşatılması üzerine bir akşamla başlattı.</p>
+    <p class="byline">May21.org Kolektifi · 3 Aralık 2026</p>
+
+    <div class="divider"></div>
+
+    <p>Bandırma Onyedi Eylül Üniversitesi (BANÜ), yeni projesi “BANÜ Bilim Her Yerde”nin ilk etkinliğini 11 Kasım 2026'da düzenledi. Etkinlik kampüste yapılmadı. Üniversitenin Bilim İletişimi Ofisi, “Çerkes Sürgünü ve Kültürel Miras” başlıklı buluşmayı Bandırma Kuzey Kafkasya Kültür Derneği'ne taşıdı.</p>
+    <p>Biçim bir “bilim kafe” idi: kısa konuşmaların ardından açık bir sohbet; topluluk üyeleri sorularını doğrudan konuşmacılara ve üniversitenin rektörüne yöneltti.</p>
+    <h2>Konuşmacılar</h2>
+    <ul>
+      <li>BANÜ İnsan ve Toplum Bilimleri Fakültesi Tarih Bölümü'nden <strong>Doç. Dr. Ömer Karataş</strong> ve <strong>Dr. Öğr. Üyesi Yusuf Kılıçaslan</strong>, sürgünün tarihsel arka planını ve kültürel miras üzerindeki etkilerini anlattı.</li>
+      <li>Türk Dili ve Edebiyatı Bölümü'nden <strong>Prof. Dr. Ümit Akın</strong>, Çerkeslerin ve bölgedeki diğer toplulukların dilleri hakkında bilgi verdi; dilin kültürel kimliği yaşatmadaki ve kuşaktan kuşağa aktarmadaki rolünü vurguladı.</li>
+      <li><strong>Rektör Prof. Dr. İsmail Boz</strong> etkinliğe katıldı ve sohbete dahil oldu.</li>
+    </ul>
+    <p>Yerel basın tarih, kültür ve toplumsal bellek üzerine samimi bir sohbetten söz etti. Haberler katılımcı sayısı vermiyor ve konuşmacılardan doğrudan alıntı yapmıyor.</p>
+    <div class="facts"><h3>Etkinlik</h3><dl>
+      <dt>Başlık</dt><dd>“Çerkes Sürgünü ve Kültürel Miras”</dd>
+      <dt>Tarih</dt><dd>11 Kasım 2026</dd>
+      <dt>Yer</dt><dd>Bandırma Kuzey Kafkasya Kültür Derneği, Bandırma (Balıkesir)</dd>
+      <dt>Düzenleyen</dt><dd>BANÜ Bilim İletişimi Ofisi, “BANÜ Bilim Her Yerde” projesi</dd>
+      <dt>Biçim</dt><dd>Bilim kafe: konuşmalar ve açık sohbet</dd>
+    </dl></div>
+    <h2>Neden önemli</h2>
+    <p>Bandırma, Manyas ve Gönen'i de kapsayan Balıkesir ilinde, 1860'lardaki sürgünün ardından gelen Çerkeslerin kurduğu çok sayıda köy var. Oradaki pek çok aile için sürgün, aile tarihidir. Bir devlet üniversitesinin ilk halka açık etkinliğini topluluğun kendi derneğine taşıması ve konu olarak sürgünü seçmesi sevindirici bir işaret.</p>
+    <p>Dizi sürerken dikkat edilmesi gereken iki nokta var. Birincisi, haberler “sürgün” kavramını kullanıyor; bu, Türkiye'deki kamusal tartışmada yaygın olan terim. Aktarılanlarda soykırım ya da tanınması meselesinin gündeme geldiğine dair bir işaret yok. İkincisi, dil üzerine konuşmayı bir Türkçe uzmanı yaptı. Türkiye'de Çerkesce ciddi biçimde geriliyor. Adığece ve Kabardeyce konuşan ve öğreten kişilerin, dilin bugün ne kadar tehlikede olduğunu ve onu kurtarmak için nelerin gerektiğini anlatacağı bir oturum diziye çok şey katar.</p>
+    <p>BANÜ, projenin Bandırma ve çevre ilçelerdeki köylerde, kırsal mahallelerde ve sivil toplum kuruluşlarında yapılacak buluşmalarla süreceğini söylüyor. Yeni tarihler henüz açıklanmadı.</p>
+    </div>
+<!-- ============================ KBD ============================ -->
+    <div class="panel" id="lang-kbd" lang="kbd" hidden>
+    <p class="eyebrow">Хъыбар · ӀуэхугъуэщӀхэр</p>
+    <h1>Хэкурахуэм теухуа щӀэныгъэ кафе</h1>
+    <p class="dek">Тырку къэрал университетым цӀыхубэм хуэгъэза и Ӏуэху щӀэхэр университетым щимыщӀу, Бандырмэ дэт Ипщэ Кавказ зэгухьэныгъэм щригъэжьащ — адыгэ хэкурахуэмрэ бзэр хъумэнымрэ теухуа пщыхьэщхьэкӀэ.</p>
+    <p class="byline">May21.org · 2026 гъэм дыгъэгъазэм и 3</p>
+
+    <div class="divider"></div>
+
+    <p>2026 гъэм щэкӀуэгъуэм и 11-м Бандырмэ Онйеди Эйлюл университетым (BANÜ) и проект щӀэу «BANÜ Bilim Her Yerde» («ЩӀэныгъэр дэнэ щыӀэми») и япэ Ӏуэхур ирегъэкӀуэкӀ. Ар университетым щекӀуэкӀакъым. Университетым и ЩӀэныгъэ хъыбархэмкӀэ и офисым ар Бандырмэ дэт Ипщэ Кавказым и щэнхабзэ зэгухьэныгъэм иригъэкӀуэкӀащ, «Адыгэ хэкурахуэмрэ щэнхабзэ кӀэнымрэ» цӀэр иӀэу.</p>
+    <p>ЗэрекӀуэкӀар «щӀэныгъэ кафе» шыкӀэщ: псалъэ кӀэщӀхэм иужькӀэ псалъэмакъ зэӀухауэ; жылагъуэм щыщхэм я упщӀэхэр псалъэ зыщӀахэми университетым и ректорми хуагъэзащ.</p>
+    <h2>Псалъэ зыщӀахэр</h2>
+    <ul>
+      <li>BANÜ-м и цӀыхубэ щӀэныгъэхэмкӀэ факультетым и тхыдэмкӀэ кафедрэм щыщ <strong>доцент Ömer Karataş</strong>-рэ <strong>Yusuf Kılıçaslan</strong>-рэ хэкурахуэм и тхыдэ лъабжьэмрэ ар щэнхабзэ кӀэным зэрыхуэзамрэ ятеухуауэ псэлъащ.</li>
+      <li>Тыркубзэмрэ литературэмрэкӀэ кафедрэм щыщ <strong>профессор Ümit Akın</strong> адыгэхэм, щӀыналъэм щыпсэу нэгъуэщӀ лъэпкъхэм я бзэхэм теухуауэ псэлъащ, лъэпкъ щэнхабзэр хъумэнымкӀэ, щӀэблэм ӀэрыгъэхьэнымкӀэ бзэм и мыхьэнэр къыхигъэщащ.</li>
+      <li><strong>Ректор, профессор İsmail Boz</strong> Ӏуэхум хэтащ, псалъэмакъми хыхьащ.</li>
+    </ul>
+    <p>Щыпсэу прессэм тхыдэм, щэнхабзэм, жылагъуэ гукъэкӀыжым теухуа псалъэмакъ гуапэ зэрыщыӀар итхащ. Хъыбархэм къекӀуэлӀахэм я бжыгъэри псалъэ зыщӀахэм я псалъэхэри итхакъым.</p>
+    <div class="facts"><h3>Ӏуэхур</h3><dl>
+      <dt>ЦӀэр</dt><dd>«Çerkes Sürgünü ve Kültürel Miras» (Адыгэ хэкурахуэмрэ щэнхабзэ кӀэнымрэ)</dd>
+      <dt>Махуэр</dt><dd>2026 гъэм щэкӀуэгъуэм и 11</dd>
+      <dt>Щыпсэр</dt><dd>Bandırma Kuzey Kafkasya Kültür Derneği, Бандырмэ (Балыкесир)</dd>
+      <dt>ЗэхэзыщэтӀар</dt><dd>BANÜ-м и ЩӀэныгъэ хъыбархэмкӀэ офис, «BANÜ Bilim Her Yerde» проект</dd>
+      <dt>ШыкӀэр</dt><dd>ЩӀэныгъэ кафе: псалъэхэмрэ псалъэмакъ зэӀухамрэ</dd>
+    </dl></div>
+    <h2>Сыт щхьэкӀэ мыр мыхьэнэшхуэ зиӀэр</h2>
+    <p>Бандырмэ, Маниас, Гонен зыхыхьэ Балыкесир щӀыналъэм 1860 гъэхэм хэкурахуэм иужькӀэ къэкӀуа адыгэхэм къызэрагъэпэща къуажэ куэд щыӀэщ. Абы щыпсэу унагъуэ куэдым папщӀэ хэкурахуэр я унагъуэ тхыдэщ. Къэрал университетым и япэ Ӏуэху цӀыхубэм хуэгъэзар жылагъуэм езым и зэгухьэныгъэм щригъэкӀуэкӀыныр, темэу хэкурахуэр къыхихыныр нэщэнэфӀщ.</p>
+    <p>Ӏуэхум пищэ зэрыхъукӀэ, гу зылъытапхъэ тӀу щыӀэщ. Япэрауэ, хъыбархэм «хэкурахуэ» (<em>sürgün</em>) псалъэр къагъэсэбэп — Тыркум и жылагъуэ псалъэмакъым щызекӀуэ псалъэрщ; лъэпкъгъэкӀуэдыр е ар къалъытэныр Ӏуэхум къыщаӀэтауэ хъыбархэм къагъэлъагъуэркъым. ЕтӀуанэрауэ, бзэм теухуауэ псэлъар тыркубзэмкӀэ щӀэныгъэлӀщ. АдыгэбзэкӀэ (адыгейрэ къэбэрдейрэ) псалъэу, ар езыгъаджэхэр къыщыпсэлъэну, Тыркум адыгэбзэр иджыпсту кӀуэдыным зэрыхуэкӀуэмрэ ар къегъэлынымкӀэ хуейхэмрэ теухуа зэӀущӀэ Ӏуэхум хэлъхьэныгъэшхуэ хуэхъунущ.</p>
+    <p>BANÜ-м зэрыжиӀэмкӀэ, проектым Бандырмэ, абы и гъунэгъу щӀыналъэхэм я къуажэхэм, жылагъуэ зэгухьэныгъэхэм щызэхуэсхэмкӀэ пищэнущ. Махуэ щӀэхэр иджыри къраӀуакъым.</p>
+    </div>
+<!-- ============================ RU ============================ -->
+    <div class="panel" id="lang-ru" lang="ru" hidden>
+    <p class="eyebrow">Новости · События</p>
+    <h1>Научное кафе об изгнании</h1>
+    <p class="dek">Турецкий государственный университет начал новую просветительскую серию не в кампусе, а в Северокавказском обществе Бандырмы — вечером, посвященным черкесскому изгнанию и сохранению языка.</p>
+    <p class="byline">Коллектив May21.org · 3 декабря 2026</p>
+
+    <div class="divider"></div>
+
+    <p>11 ноября 2026 года Университет Бандырма Онйеди Эйлюль (BANÜ) провел первое мероприятие своего нового проекта «BANÜ Bilim Her Yerde» («Наука везде»). Оно прошло не в кампусе: Офис научной коммуникации университета провел встречу «Черкесское изгнание и культурное наследие» в Культурном обществе Северного Кавказа Бандырмы.</p>
+    <p>Формат — «научное кафе»: короткие выступления и затем открытый разговор, в котором члены общины задавали вопросы напрямую выступающим и ректору университета.</p>
+    <h2>Кто выступал</h2>
+    <ul>
+      <li><strong>Доцент Омер Караташ</strong> и <strong>старший преподаватель Юсуф Кылычаслан</strong> с кафедры истории факультета гуманитарных и социальных наук BANÜ рассказали об исторической подоплеке изгнания и его последствиях для культурного наследия.</li>
+      <li><strong>Профессор Юмит Акын</strong> с кафедры турецкого языка и литературы говорил о языках черкесов и других народов региона и о роли языка в сохранении культурной идентичности и ее передаче следующим поколениям.</li>
+      <li><strong>Ректор, профессор Исмаил Боз</strong> присутствовал и участвовал в обсуждении.</li>
+    </ul>
+    <p>Местная пресса описала теплый разговор об истории, культуре и коллективной памяти. Число участников в публикациях не указано, прямых цитат выступающих нет.</p>
+    <div class="facts"><h3>Мероприятие</h3><dl>
+      <dt>Название</dt><dd>«Çerkes Sürgünü ve Kültürel Miras» («Черкесское изгнание и культурное наследие»)</dd>
+      <dt>Дата</dt><dd>11 ноября 2026</dd>
+      <dt>Место</dt><dd>Bandırma Kuzey Kafkasya Kültür Derneği, Бандырма (ил Балыкесир)</dd>
+      <dt>Организатор</dt><dd>Офис научной коммуникации BANÜ, проект «BANÜ Bilim Her Yerde»</dd>
+      <dt>Формат</dt><dd>Научное кафе: выступления и открытая дискуссия</dd>
+    </dl></div>
+    <h2>Почему это важно</h2>
+    <p>В иле Балыкесир, куда входят Бандырма, Маньяс и Гёнен, много сел, основанных черкесами, прибывшими после изгнания 1860-х годов. Для многих семей там изгнание — это семейная история. То, что государственный университет провел свое первое открытое мероприятие в собственном обществе общины и выбрал темой изгнание, — хороший знак.</p>
+    <p>По мере продолжения серии стоит следить за двумя вещами. Во-первых, в публикациях говорится об «изгнании» (<em>sürgün</em>) — обычном термине турецкой публичной дискуссии; ничто в сообщениях не указывает, что поднимался вопрос о геноциде или его признании. Во-вторых, о языке говорил специалист по турецкому языку. Черкесский язык в Турции переживает серьезный упадок. Встреча с носителями и преподавателями адыгейского и кабардинского о том, насколько он сегодня под угрозой и что нужно, чтобы его спасти, многое добавила бы серии.</p>
+    <p>BANÜ сообщает, что проект продолжится встречами в селах, сельских кварталах и общественных организациях Бандырмы и соседних районов. Новые даты пока не объявлены.</p>
+    </div>
+<!-- ============================ DE ============================ -->
+    <div class="panel" id="lang-de" lang="de" hidden>
+    <p class="eyebrow">Nachrichten · Veranstaltungen</p>
+    <h1>Ein Wissenschaftscafé über das Exil</h1>
+    <p class="dek">Eine türkische staatliche Universität startete ihre neue Reihe für die Öffentlichkeit nicht auf dem Campus, sondern im Nordkaukasus-Verein von Bandırma – mit einem Abend über das tscherkessische Exil und das Überleben der Sprache.</p>
+    <p class="byline">May21.org-Kollektiv · 3. Dezember 2026</p>
+
+    <div class="divider"></div>
+
+    <p>Am 11. November 2026 veranstaltete die Bandırma-Onyedi-Eylül-Universität (BANÜ) den Auftakt ihres neuen Projekts „BANÜ Bilim Her Yerde“ („Wissenschaft überall“). Er fand nicht auf dem Campus statt: Das Büro für Wissenschaftskommunikation der Universität brachte die Veranstaltung „Tscherkessisches Exil und kulturelles Erbe“ in den Nordkaukasischen Kulturverein von Bandırma.</p>
+    <p>Das Format war ein „Wissenschaftscafé“: kurze Vorträge und danach ein offenes Gespräch, in dem Mitglieder der Gemeinschaft ihre Fragen direkt an die Vortragenden und an den Rektor der Universität richteten.</p>
+    <h2>Wer sprach</h2>
+    <ul>
+      <li><strong>Doz. Dr. Ömer Karataş</strong> und <strong>Dr. Yusuf Kılıçaslan</strong> vom Institut für Geschichte der Fakultät für Geistes- und Sozialwissenschaften der BANÜ sprachen über den historischen Hintergrund des Exils und seine Folgen für das kulturelle Erbe.</li>
+      <li><strong>Prof. Dr. Ümit Akın</strong> vom Institut für Türkische Sprache und Literatur sprach über die Sprachen der Tscherkessen und anderer Gemeinschaften der Region und über die Rolle der Sprache dabei, kulturelle Identität zu bewahren und weiterzugeben.</li>
+      <li><strong>Rektor Prof. Dr. İsmail Boz</strong> war anwesend und beteiligte sich an der Diskussion.</li>
+    </ul>
+    <p>Die Lokalpresse beschrieb einen herzlichen Austausch über Geschichte, Kultur und kollektives Gedächtnis. Teilnehmerzahlen und direkte Zitate der Vortragenden nennen die Berichte nicht.</p>
+    <div class="facts"><h3>Die Veranstaltung</h3><dl>
+      <dt>Titel</dt><dd>„Çerkes Sürgünü ve Kültürel Miras“ (Tscherkessisches Exil und kulturelles Erbe)</dd>
+      <dt>Datum</dt><dd>11. November 2026</dd>
+      <dt>Ort</dt><dd>Bandırma Kuzey Kafkasya Kültür Derneği, Bandırma (Provinz Balıkesir)</dd>
+      <dt>Veranstalter</dt><dd>Büro für Wissenschaftskommunikation der BANÜ, Projekt „BANÜ Bilim Her Yerde“</dd>
+      <dt>Format</dt><dd>Wissenschaftscafé: Vorträge und offene Diskussion</dd>
+    </dl></div>
+    <h2>Warum das wichtig ist</h2>
+    <p>In der Provinz Balıkesir, zu der Bandırma, Manyas und Gönen gehören, liegen viele Dörfer, die von Tscherkessen gegründet wurden, die nach dem Exil der 1860er-Jahre ankamen. Für viele Familien dort ist das Exil Familiengeschichte. Dass eine staatliche Universität ihre erste öffentliche Veranstaltung in den eigenen Verein der Gemeinschaft bringt und das Exil zum Thema macht, ist ein erfreuliches Zeichen.</p>
+    <p>Zwei Dinge sind im weiteren Verlauf der Reihe zu beobachten. Erstens sprechen die Berichte von „Exil“ (<em>sürgün</em>), dem in der türkischen Öffentlichkeit üblichen Begriff; nichts in der Berichterstattung deutet darauf hin, dass die Frage des Genozids oder seiner Anerkennung zur Sprache kam. Zweitens hielt den Vortrag über Sprache ein Turkologe. Das Tscherkessische ist in der Türkei stark im Rückgang. Eine Folgeveranstaltung mit Sprecherinnen und Lehrern des Adygeischen und Kabardinischen darüber, wie bedroht die Sprache heute ist und was nötig wäre, um sie zu retten, würde der Reihe viel geben.</p>
+    <p>Laut BANÜ wird das Projekt mit Treffen in Dörfern, ländlichen Ortsteilen und zivilgesellschaftlichen Organisationen in Bandırma und den umliegenden Kreisen fortgesetzt. Weitere Termine wurden noch nicht bekannt gegeben.</p>
+    </div>
+<!-- ============================ AR ============================ -->
+    <div class="panel" id="lang-ar" lang="ar" dir="rtl" hidden>
+    <p class="eyebrow">أخبار · فعاليات</p>
+    <h1>مقهى علمي عن التهجير</h1>
+    <p class="dek">أطلقت جامعة حكومية تركية سلسلتها الجديدة الموجّهة إلى الجمهور لا في حرمها الجامعي، بل في جمعية شمال القوقاز في بانديرما، بأمسية عن التهجير الشركسي وبقاء اللغة.</p>
+    <p class="byline">مجموعة May21.org · 3 كانون الأول/ديسمبر 2026</p>
+
+    <div class="divider"></div>
+
+    <p>في 11 تشرين الثاني/نوفمبر 2026 نظّمت جامعة بانديرما أونيدي أيلول (BANÜ) الفعالية الأولى لمشروعها الجديد «BANÜ Bilim Her Yerde» («العلم في كل مكان»). ولم تُعقَد الفعالية في الحرم الجامعي، إذ نقلها مكتب التواصل العلمي في الجامعة إلى جمعية شمال القوقاز الثقافية في بانديرما تحت عنوان «التهجير الشركسي والتراث الثقافي».</p>
+    <p>جاءت الفعالية بصيغة «مقهى علمي»: كلمات قصيرة يليها حوار مفتوح، طرح فيه أبناء الجالية أسئلتهم مباشرة على المتحدثين وعلى رئيس الجامعة.</p>
+    <h2>المتحدثون</h2>
+    <ul>
+      <li>تناول <strong>الأستاذ المشارك عمر قاراطاش</strong> و<strong>الأستاذ المساعد يوسف قِلِيچ أصلان</strong> من قسم التاريخ في كلية العلوم الإنسانية والاجتماعية الخلفيةَ التاريخية للتهجير وآثاره على التراث الثقافي.</li>
+      <li>وتحدّث <strong>الأستاذ الدكتور أوميت آكِن</strong> من قسم اللغة التركية وآدابها عن لغات الشركس وغيرهم من جماعات المنطقة، وعن دور اللغة في صون الهوية الثقافية ونقلها إلى الأجيال اللاحقة.</li>
+      <li>وحضر <strong>رئيس الجامعة الأستاذ الدكتور إسماعيل بوز</strong> وشارك في النقاش.</li>
+    </ul>
+    <p>ووصفت الصحافة المحلية حوارًا وديًّا عن التاريخ والثقافة والذاكرة الجماعية. ولا تذكر التقارير عدد الحضور ولا تنقل عن المتحدثين اقتباسات مباشرة.</p>
+    <div class="facts"><h3>الفعالية</h3><dl>
+      <dt>العنوان</dt><dd>«Çerkes Sürgünü ve Kültürel Miras» (التهجير الشركسي والتراث الثقافي)</dd>
+      <dt>التاريخ</dt><dd>11 تشرين الثاني/نوفمبر 2026</dd>
+      <dt>المكان</dt><dd>جمعية شمال القوقاز الثقافية، بانديرما (ولاية باليكسير)</dd>
+      <dt>المنظِّم</dt><dd>مكتب التواصل العلمي في BANÜ، مشروع «العلم في كل مكان»</dd>
+      <dt>الصيغة</dt><dd>مقهى علمي: كلمات ونقاش مفتوح</dd>
+    </dl></div>
+    <h2>لماذا يهمّ ذلك</h2>
+    <p>في ولاية باليكسير، التي تضم بانديرما ومانياس وغونين، قرى كثيرة أسّسها شركس وصلوا بعد تهجير ستينيات القرن التاسع عشر. وبالنسبة لعائلات كثيرة هناك، التهجير تاريخ عائلي. وأن تنقل جامعة حكومية أولى فعالياتها العامة إلى جمعية الجالية نفسها، وأن تختار التهجير موضوعًا لها، إشارة مُرحَّب بها.</p>
+    <p>ومع استمرار السلسلة، ثمة أمران يستحقان المتابعة. الأول أن التغطية تتحدث عن «التهجير» (<em>sürgün</em>)، وهو المصطلح الشائع في النقاش العام التركي، ولا شيء في ما نُشر يشير إلى أن مسألة الإبادة الجماعية أو الاعتراف بها طُرحت. والثاني أن كلمة اللغة ألقاها متخصص في اللغة التركية. فاللغة الشركسية في تركيا تشهد تراجعًا خطيرًا، ولو خُصّصت جلسة لاحقة لمتحدثين بالأديغية والقبردية ومعلّميهما، عن مدى الخطر الذي يتهدّدها اليوم وما يلزم لإنقاذها، لأضافت الكثير.</p>
+    <p>وتقول الجامعة إن المشروع سيتواصل بلقاءات في القرى والأحياء الريفية ومنظمات المجتمع المدني في بانديرما والأقضية المجاورة. ولم تُعلَن مواعيد جديدة بعد.</p>
+    </div>
+<!-- ============================ ADY ============================ -->
+    <div class="panel" id="lang-ady" lang="ady" hidden>
+    <p class="eyebrow">Къэбар · Зэхахьэхэр</p>
+    <h1>Хэкум ирафыгъэхэм афэгъэхьыгъэ шӀэныгъэ кафе</h1>
+    <p class="dek">Тыркуем икъэралыгъо университет цӀыфхэм афэгъэхьыгъэ иӀофыгъо кӀэхэр университетым щимышӀэу, Бандырмэ дэт Темыр Кавказ обществэм щыригъэжьагъэх — адыгэхэр хэкум зэрэрафыгъэхэмрэ бзэр къэухъумэгъэнымрэ афэгъэхьыгъэ пчыхьэзэхахьэкӀэ.</p>
+    <p class="byline">May21.org · 2026-рэ илъэсым тыгъэгъазэм и 3</p>
+
+    <div class="divider"></div>
+
+    <p>2026-рэ илъэсым шэкӀогъум и 11-м Бандырмэ Онйеди Эйлюл университетым (BANÜ) ипроект кӀэу «BANÜ Bilim Her Yerde» («ШӀэныгъэр тыдэкӀи») иапэрэ зэхахьэ зэхищагъ. Ар университетым щыкӀуагъэп. Университетым ишӀэныгъэ къэбархэмкӀэ иофис ар Бандырмэ дэт Темыр Кавказым икультурэ общество щызэхищагъ, «Адыгэхэр хэкум зэрэрафыгъэхэмрэ культурэ кӀэнымрэ» ыцӀэу.</p>
+    <p>ЗэрэкӀуагъэр «шӀэныгъэ кафе» шӀыкӀэр ары: гущыӀэ кӀэкӀхэм ауж гущыӀэгъу зэӀухыгъэ; общественностым щыщхэм яупчӀэхэр къэгущыӀагъэхэми университетым иректори афагъэзагъэх.</p>
+    <h2>КъэзгущыӀагъэхэр</h2>
+    <ul>
+      <li>BANÜ-м гуманитар ыкӀи социальнэ шӀэныгъэхэмкӀэ ифакультет итарихъ кафедрэ щыщхэу <strong>доцентэу Ömer Karataş</strong>-рэ <strong>Yusuf Kılıçaslan</strong>-рэ хэкум ирафыгъэхэм итарихъ лъапсэрэ ар культурэ кӀэным зэрэхэлъэдагъэмрэ афэгъэхьыгъэу къэгущыӀагъэх.</li>
+      <li>Тыркубзэмрэ литературэмрэкӀэ кафедрэм щыщэу <strong>профессорэу Ümit Akın</strong> адыгэхэм, шъолъырым щыпсэурэ нэмыкӀ лъэпкъхэм ябзэхэм афэгъэхьыгъэу къэгущыӀагъ, лъэпкъ культурэр къэухъумэгъэнымкӀэ, лӀэужхэм анэгъэсыгъэнымкӀэ бзэм имэхьанэ къыхигъэщыгъ.</li>
+      <li><strong>Ректорэу, профессорэу İsmail Boz</strong> зэхахьэм хэлэжьагъ, гущыӀэгъуми хэхьагъ.</li>
+    </ul>
+    <p>ЧӀыпӀэ прессэм тарихъым, культурэм, обществэм ыгу илъым афэгъэхьыгъэ гущыӀэгъу фабэ зэрэщыӀагъэр къытхыгъ. Къэбархэм къекӀолӀагъэхэм япчъагъи къэгущыӀагъэхэм агущыӀэхэри къахьыгъэхэп.</p>
+    <div class="facts"><h3>Зэхахьэр</h3><dl>
+      <dt>ЫцӀэр</dt><dd>«Çerkes Sürgünü ve Kültürel Miras» (Адыгэхэр хэкум зэрэрафыгъэхэмрэ культурэ кӀэнымрэ)</dd>
+      <dt>Мафэр</dt><dd>2026-рэ илъэсым шэкӀогъум и 11</dd>
+      <dt>ЧӀыпӀэр</dt><dd>Bandırma Kuzey Kafkasya Kültür Derneği, Бандырмэ (Балыкесир)</dd>
+      <dt>Зэхэзыщагъэр</dt><dd>BANÜ-м ишӀэныгъэ къэбархэмкӀэ иофис, «BANÜ Bilim Her Yerde» проектыр</dd>
+      <dt>ШӀыкӀэр</dt><dd>ШӀэныгъэ кафе: гущыӀэхэр ыкӀи гущыӀэгъу зэӀухыгъэ</dd>
+    </dl></div>
+    <h2>Сыда мыщ мэхьанэшхо зыкӀиӀэр</h2>
+    <p>Бандырмэ, Маниас, Гонен зыхахьэрэ Балыкесир шъолъырым 1860-рэ илъэсхэм хэкум ирафыгъэхэу къэкӀогъэ адыгэхэм агъэпсыгъэ къуаджэхэр бэу щыӀэх. Ащ щыпсэурэ унагъо пчъагъэмэ апае хэкум зэрэрафыгъэхэр яунэгъо тарихъ. Къэралыгъо университетым иапэрэ зэхахьэ цӀыфхэм афэгъэхьыгъэр общественностым ежь иобщество щызэхищэныр, темэу хэкум зэрэрафыгъэхэр къыхихыныр гъэтхъэгъонэу щыт.</p>
+    <p>Ӏофым лъагъэкӀотэ зыхъукӀэ, анаӀэ тырадзэн фэе тӀу щыӀ. Апэрэр, къэбархэм «хэкум рафын» (<em>sürgün</em>) гущыӀэр къагъэфедэ — Тыркуем иобщественнэ гущыӀэгъухэм ащызекӀорэ гущыӀэр ары; лъэпкъгъэкӀодыр е ар алъытэныр зэхахьэм къыщаӀэтыгъэу къэбархэм къагъэлъагъорэп. ЯтӀонэрэр, бзэм фэгъэхьыгъэу къэгущыӀагъэр тыркубзэмкӀэ шӀэныгъэлэжь. АдыгабзэкӀэ (адыгейрэ къэбэртайрэ) гущыӀэхэрэр, ар зыгъэшӀэхэрэр къыщыгущыӀэнхэу, Тыркуем адыгабзэр джы кӀодыным зэрэфэкӀорэмрэ ар къэгъэнэжьыным пае ищыкӀагъэхэмрэ афэгъэхьыгъэ зэӀукӀэ Ӏофым бэ хилъхьащт.</p>
+    <p>BANÜ-м зэриӀорэмкӀэ, проектым Бандырмэ, ащ игъунэгъу районхэм якъуаджэхэм, общественнэ организациехэм ащызэхащэрэ зэӀукӀэхэмкӀэ лъагъэкӀотэщт. Мафэ кӀэхэр джыри къаӀуагъэхэп.</p>
+    </div>
+
+    <section class="refs">
+      <h2 id="refs-title">Sources</h2>
+      <ol>
+        <li>Marmara Yaşam (Mihriban Nur Uysun), «BANÜ'nün “Bilim Her Yerde” projesi Çerkes tarihi buluşmasıyla başladı», 14 Nov 2026. <a href="https://www.marmarayasam.com/gundem/banu-nun-bilim-her-yerde-projesi-cerkes-tarihi-bulusmasiyla-basladi-611156" target="_blank" rel="noopener">marmarayasam.com</a>.</li>
+        <li>Banses Gazetesi, «Çerkes tarihi ve kültürel mirası BANÜ'nün bilim buluşmasında ele alındı», 16 Nov 2026. <a href="https://www.bansesgazetesi.com/bandirma/cerkes-tarihi-ve-kulturel-mirasi-banunun-bilim-bulusmasinda-ele-alindi/" target="_blank" rel="noopener">bansesgazetesi.com</a>.</li>
+        <li>Haber S Balıkesir, «BANÜ'den Yeni Proje! Bilim Artık Her Yerde», 12 Nov 2026. <a href="https://www.habersbalikesir.com/banuden-yeni-proje-bilim-artik-her-yerde/108840" target="_blank" rel="noopener">habersbalikesir.com</a>.</li>
+        <li>Jineps Gazetesi, «Sürgün ve kültürel miras», no. 247, 2 Dec 2026. <a href="https://jinepsgazetesi.com/tr/haber-arsivi/s%C3%BCrg%C3%BCn-ve-k%C3%BClt%C3%BCrel-miras/" target="_blank" rel="noopener">jinepsgazetesi.com</a>.</li>
+      </ol>
+    </section>
+  </article>
+
+  <footer id="foot">© 2026 May21.org · Quotations from Russian and Turkish sources are translated by May21.org.</footer>
+
+  <script>
+    var LANGS = ["en", "tr", "kbd", "ru", "de", "ar", "ady"];
+    var UI = {"en": ["← Library", "Reader view", "Standard view", "Sources", "© 2026 May21.org · Quotations from Russian and Turkish sources are translated by May21.org."], "tr": ["← Kütüphane", "Okuma görünümü", "Standart görünüm", "Kaynaklar", "© 2026 May21.org · Rusça ve Türkçe kaynaklardan yapılan alıntılar May21.org tarafından çevrilmiştir."], "kbd": ["← Тхылъхэр", "Еджэн", "Хабзэм тету", "Тхылъхэр", "© 2026 May21.org"], "ru": ["← Библиотека", "Режим чтения", "Обычный вид", "Источники", "© 2026 May21.org"], "de": ["← Bibliothek", "Leseansicht", "Standardansicht", "Quellen", "© 2026 May21.org · Zitate aus russischen und türkischen Quellen wurden von May21.org übersetzt."], "ar": ["→ المكتبة", "وضع القراءة", "العرض العادي", "المصادر", "© 2026 May21.org · ترجم موقع May21.org الاقتباسات من المصادر الروسية والتركية."], "ady": ["← Тхылъхэр", "Еджэн", "Шапхъэм тетэу", "Тхылъхэр", "© 2026 May21.org"]};
+    var TITLE = {"en": "A Science Café on the Exile", "tr": "Sürgün Üzerine Bir Bilim Kafe", "kbd": "Хэкурахуэм теухуа щӀэныгъэ кафе", "ru": "Научное кафе об изгнании", "de": "Ein Wissenschaftscafé über das Exil", "ar": "مقهى علمي عن التهجير", "ady": "Хэкум ирафыгъэхэм афэгъэхьыгъэ шӀэныгъэ кафе"};
+    var params = new URLSearchParams(location.search);
+    var reader = params.get('view') === 'reader';
+    if (reader) document.body.classList.add('reader');
+    var current = 'en';
+    function link(lang, readerOn) {
+      var q = '?lang=' + lang + (readerOn ? '&view=reader' : '');
+      return location.pathname + q;
+    }
+    function show(lang) {
+      if (LANGS.indexOf(lang) < 0) lang = 'en';
+      current = lang;
+      document.querySelectorAll('.panel').forEach(function (p) { p.hidden = p.id !== 'lang-' + lang; });
+      document.querySelectorAll('.tabs button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.lang === lang); });
+      document.documentElement.lang = lang;
+      var u = UI[lang];
+      document.getElementById('lib-link').textContent = u[0];
+      var t = document.getElementById('reader-toggle');
+      t.textContent = reader ? u[2] : u[1];
+      t.href = link(lang, !reader);
+      document.getElementById('refs-title').textContent = u[3];
+      document.getElementById('foot').textContent = u[4];
+      document.title = TITLE[lang] + ' · May21.org';
+      try { history.replaceState(null, '', link(lang, reader) + location.hash); } catch (e) {}
+    }
+    document.querySelectorAll('.tabs button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        show(b.dataset.lang);
+        try { localStorage.setItem('may21_lang', b.dataset.lang); } catch (e) {}
+      });
+    });
+    (function () {
+      var q = params.get('lang');
+      if (q) return show(q);
+      var saved = null;
+      try { saved = localStorage.getItem('may21_lang'); } catch (e) {}
+      if (saved && LANGS.indexOf(saved) >= 0) return show(saved);
+      var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+      for (var i = 0; i < prefs.length; i++) {
+        var c = String(prefs[i]).toLowerCase().split('-')[0];
+        if (LANGS.indexOf(c) >= 0) return show(c);
+      }
+      show('en');
+    })();
+  </script>
+  <script data-goatcounter="https://may21.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="../assets/share.js" defer></script>
+</body>
+</html>
