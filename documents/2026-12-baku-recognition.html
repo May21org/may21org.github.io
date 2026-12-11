@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Genocide Named in Baku · May21.org</title>
+  <meta name="description" content="A Baku conference called on Russia to recognise the Circassian genocide; Moscow summoned Azerbaijan's ambassador and Baku disowned the event. In English, Turkish, Russian, German, Arabic and Circassian (Kabardian and Adyghe dialects)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Arabic:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* VOICE: sober news report from an activist collective
+       IDEA: the May21.org Library article template, unchanged
+       PICTURE: type-led headline and facts box, as in the series
+       COLOUR and TYPE: house black, off-white, red accent; Bebas Neue + DM Sans
+       LAYOUT: single 760px reading column, language tabs in the header */
+    :root {
+      --black:#0a0a0a; --off-black:#111; --charcoal:#1c1c1c; --dim:#2a2a2a; --mid:#444;
+      --muted:#888; --smoke:#bbb; --white:#f0ede8; --accent:#c8382a; --accent2:#d47c2b;
+      --line:rgba(255,255,255,0.08);
+      --font-display:'Bebas Neue',sans-serif; --font-body:'DM Sans',sans-serif; --font-mono:'DM Mono',monospace;
+      --bg:var(--black); --fg:var(--white); --soft:var(--smoke);
+    }
+    *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--fg); font-family:var(--font-body); font-weight:300; line-height:1.75; }
+    a { color:var(--accent2); }
+    img { display:block; max-width:100%; }
+
+    .top { padding:18px 24px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    .top a { text-decoration:none; color:var(--fg); }
+    .logo { font-family:var(--font-display); font-size:1.5rem; letter-spacing:0.06em; }
+    .logo span { color:var(--accent); }
+    .top-links { display:flex; gap:20px; font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.12em; text-transform:uppercase; }
+    .top-links a { color:var(--muted); }
+    .top-links a:hover { color:var(--accent2); }
+
+    article { max-width:760px; margin:0 auto; padding:64px 24px 96px; }
+    .eyebrow { font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--accent); margin-bottom:16px; }
+    h1 { font-family:var(--font-display); font-weight:400; font-size:clamp(2.6rem,8vw,4.6rem); line-height:0.95; letter-spacing:0.02em; }
+    .dek { margin-top:24px; font-size:1.15rem; color:var(--soft); border-left:2px solid var(--accent); padding-left:18px; }
+    .byline { margin-top:28px; font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+    .divider { width:48px; height:2px; background:var(--accent); margin:40px 0; }
+
+    article h2 { font-family:var(--font-display); font-weight:400; font-size:clamp(1.7rem,4vw,2.3rem); letter-spacing:0.03em; line-height:1.05; margin:56px 0 16px; }
+    article p { margin-bottom:20px; font-size:1.05rem; color:var(--soft); }
+    article p strong { color:var(--fg); font-weight:500; }
+    article ul { margin:0 0 24px 20px; color:var(--soft); }
+    article li { margin-bottom:10px; }
+
+    .facts { background:var(--charcoal); border:1px solid var(--dim); padding:24px 26px; margin:32px 0; font-size:0.95rem; }
+    .facts h3 { font-family:var(--font-mono); font-weight:400; font-size:0.7rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--accent); margin-bottom:12px; }
+    .facts dl { display:grid; grid-template-columns:170px 1fr; gap:8px 16px; color:var(--soft); }
+    .facts dt { font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.06em; color:var(--muted); text-transform:uppercase; padding-top:3px; }
+
+    .refs { margin-top:64px; padding-top:24px; border-top:1px solid var(--line); }
+    .refs h2 { margin-top:0; }
+    .refs ol { margin-left:20px; font-size:0.9rem; color:var(--soft); }
+    .refs li { margin-bottom:10px; }
+
+    footer { padding:32px 24px; border-top:1px solid var(--line); font-family:var(--font-mono); font-size:0.65rem; letter-spacing:0.1em; color:var(--muted); text-align:center; }
+
+    body.reader { --bg:#f7f4ee; --fg:#1a1a1a; --soft:#2b2b2b; --muted:#6b6b6b; --charcoal:#ece7de; --dim:#d9d2c6; --line:rgba(0,0,0,0.1); }
+    body.reader article p, body.reader article li, body.reader .dek { font-family:'Source Serif 4',Georgia,serif; font-size:1.12rem; }
+    body.reader a { color:#9a2a1f; }
+
+    @media (max-width:640px) {
+      article { padding:40px 16px 72px; }
+      .facts dl { grid-template-columns:1fr; gap:2px 0; }
+      .facts dd { margin-bottom:10px; }
+    }
+
+    .top-right { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+    .tabs { display:flex; flex-wrap:wrap; gap:4px; }
+    .tabs button { background:transparent; border:1px solid var(--mid); color:var(--muted); font-family:var(--font-mono); font-size:0.66rem; letter-spacing:0.1em; padding:5px 9px; cursor:pointer; min-height:32px; }
+    .tabs button:hover { border-color:var(--soft); color:var(--fg); }
+    .tabs button:focus-visible { outline:2px solid var(--accent2); outline-offset:2px; }
+    .tabs button[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
+    [dir="rtl"] { font-family:'Noto Sans Arabic',var(--font-body); }
+    [dir="rtl"] .dek { border-left:none; border-right:2px solid var(--accent); padding-left:0; padding-right:18px; }
+    [dir="rtl"] ul { margin:0 20px 24px 0; }
+    [dir="rtl"] .eyebrow, [dir="rtl"] .byline, [dir="rtl"] .facts dt { letter-spacing:0; }
+    [dir="rtl"] h1, [dir="rtl"] h2 { font-family:'Noto Sans Arabic',sans-serif; font-weight:500; letter-spacing:0; line-height:1.3; }
+    [dir="rtl"] h1 { font-size:clamp(2.2rem,6vw,3.4rem); }
+    [dir="rtl"] article p, [dir="rtl"] article li { font-size:1.12rem; line-height:2; }
+    body.reader [dir="rtl"] article p, body.reader [dir="rtl"] p, body.reader [dir="rtl"] li { font-family:'Noto Sans Arabic',sans-serif; }
+  </style>
+  <meta property="og:site_name" content="May21.org" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="A Genocide Named in Baku" />
+  <meta property="og:description" content="A Baku conference called on Russia to recognise the Circassian genocide; Moscow summoned Azerbaijan's ambassador and Baku disowned the event. In English, Turkish, Russian, German, Arabic and Circassian (Kabardian and Adyghe dialects)." />
+  <meta property="og:url" content="https://may21.org/documents/2026-12-baku-recognition.html" />
+  <meta property="og:image" content="https://may21.org/img/may21-logo.png" />
+  <meta name="twitter:card" content="summary" />
+</head>
+<body>
+  <header class="top">
+    <a href="../index.html" class="logo">May21<span>.</span>org</a>
+    <div class="top-right">
+      <nav class="tabs" aria-label="Language"><button type="button" data-lang="en" title="English">EN</button><button type="button" data-lang="tr" title="Türkçe">TR</button><button type="button" data-lang="kbd" title="Адыгэбзэ (Къэбэрдей)">КАБ</button><button type="button" data-lang="ru" title="Русский">РУС</button><button type="button" data-lang="de" title="Deutsch">DE</button><button type="button" data-lang="ar" title="العربية">عر</button><button type="button" data-lang="ady" title="Адыгабзэ">АДЫ</button></nav>
+      <nav class="top-links">
+        <a href="../index.html#library" id="lib-link">← Library</a>
+        <a href="?view=reader" id="reader-toggle">Reader view</a>
+      </nav>
+    </div>
+  </header>
+
+  <article>
+<!-- ============================ EN ============================ -->
+    <div class="panel" id="lang-en" lang="en" hidden>
+    <p class="eyebrow">News · Recognition</p>
+    <h1>A Genocide Named in Baku</h1>
+    <p class="dek">A conference in Azerbaijan's capital called on Russia to recognise the Circassian genocide. Moscow summoned Azerbaijan's ambassador. Baku answered that the event was not its own.</p>
+    <p class="byline">May21.org Collective · 11 December 2026</p>
+
+    <div class="divider"></div>
+
+    <p>On 9 December, civil-society representatives from 12 countries met in Baku for a conference titled “In Search of Historical Justice: The Fates of Peoples and Human Rights”. Two Azerbaijani NGOs organised it: the Silk Road Cultural and Historical Research Public Union, headed by <strong>Aida Eyvazli</strong>, and the Centre for Cultural and Ethnic Diversity, chaired by <strong>Seyfeddin Huseynli</strong>. Eyvazli said it was the third joint Azerbaijani–Circassian NGO event in six months.</p>
+
+    <h2>What the declaration says</h2>
+    <p>The participants adopted a joint declaration. It calls on Russia to:</p>
+    <ul>
+      <li>recognise the 19th-century Circassian genocide and the 1940s deportations of Chechens, Ingush and other peoples;</li>
+      <li>open the archives and stop glorifying those responsible;</li>
+      <li>stop forcing Circassians, Bashkirs, Chechens, Lezgins, Avars, Tatars, Kumyks, Sakha, Buryats and other non-Russian peoples to fight in Ukraine;</li>
+      <li>stop treating a people's ethnic or religious identity as a crime or as grounds for collective punishment.</li>
+    </ul>
+    <p>The text also invokes the right of peoples to self-determination and reaffirms a declaration adopted at an earlier conference in Shusha on 6 July 2026.</p>
+
+    <h2>Circassian voices</h2>
+    <p><strong>Fatimat Kardanova-Ianonene</strong>, chair of the World Circassian Council, said Russia's policy of assimilating and silencing the Circassian people continues to this day. She asked Azerbaijan to support the Circassians more strongly and noted that Georgia recognised the genocide in 2011 and that Ukraine has since followed. <strong>Ibragim Yaganov</strong>, a board member of the Council speaking by video from France, said only about a tenth of the Circassian population remained in the homeland after the conquest. <strong>Adas Jakubauskas</strong> of the World Circassian Agency criticised Russification and limits on national languages.</p>
+    <p><strong>Merab Chukhua</strong>, head of the Institute of Caucasus Studies at Tbilisi State University, described one Kremlin strategy for the whole Caucasus. <strong>Avraham Shmulevich</strong>, of Israel's Bead Artzeinu movement, said about 5,000 Circassians live in Israel and have kept their language and institutions.</p>
+
+    <h2>Moscow protests, Baku steps back</h2>
+    <p>On 10 December, Russia's Foreign Ministry summoned Azerbaijan's ambassador, <strong>Rahman Mustafayev</strong>. According to TASS, as cited by Caucasian Knot, the ministry protested what it called direct calls for separatism. It said it expects official explanations from Baku and effective steps to prevent similar events.</p>
+    <p>On 11 December, Azerbaijan's Foreign Ministry spokesperson <strong>Aykhan Hajizada</strong> told Caucasian Knot the ministry was surprised by the protest. NGOs had organised the conference, he said, and it does not reflect Baku's official position. He pointed to a forum in Moscow on 15–16 November at which a former Armenian deputy speaker questioned Azerbaijan's territorial integrity, and asked Moscow to avoid double standards.</p>
+
+    <div class="facts"><h3>At a glance</h3><dl>
+      <dt>Conference</dt><dd>“In Search of Historical Justice: The Fates of Peoples and Human Rights”</dd>
+      <dt>Date and place</dt><dd>9 December 2026, Baku</dd>
+      <dt>Organisers</dt><dd>Silk Road Cultural and Historical Research Public Union; Centre for Cultural and Ethnic Diversity</dd>
+      <dt>Participants</dt><dd>Civil-society representatives from 12 countries; no government officials are known to have attended</dd>
+      <dt>Russia</dt><dd>Ambassador summoned on 10 December over “calls for separatism”</dd>
+      <dt>Azerbaijan</dt><dd>Foreign Ministry, 11 December: an NGO event, not the state's position</dd>
+    </dl></div>
+
+    <h2>Why it matters</h2>
+    <p>For two days, the Circassian genocide was the subject of a formal exchange between two governments. Moscow did not answer the substance. It treated a call to recognise the events of 1864 as a threat to Russia's territorial integrity. That matches how it treats Circassians at home. Organisations calling for recognition have been declared extremist or terrorist, and activists have been prosecuted over May 21 commemorations.</p>
+    <p>The context also calls for honesty. Relations between Baku and Moscow have been tense since the Azerbaijan Airlines crash of December 2024. Since then, pro-government Azerbaijani media have taken up the Circassian cause. State-aligned outlets covered the conference at length, and the government disowned it as soon as Moscow protested. Support that rises and falls with a quarrel between two states is fragile. Recognition that lasts has to rest on the historical record, not on who is at odds with Moscow this year.</p>
+    </div>
+<!-- ============================ TR ============================ -->
+    <div class="panel" id="lang-tr" lang="tr" hidden>
+    <p class="eyebrow">Haber · Tanınma</p>
+    <h1>Bakü'de Adı Konan Soykırım</h1>
+    <p class="dek">Azerbaycan'ın başkentinde düzenlenen bir konferans, Rusya'yı Çerkes Soykırımı'nı tanımaya çağırdı. Moskova, Azerbaycan'ın büyükelçisini bakanlığa çağırdı. Bakü ise etkinliğin kendisine ait olmadığını söyledi.</p>
+    <p class="byline">May21.org Kolektifi · 11 Aralık 2026</p>
+
+    <div class="divider"></div>
+
+    <p>9 Aralık'ta 12 ülkeden sivil toplum temsilcileri, “Tarihsel Adalet Arayışında: Halkların Kaderi ve İnsan Hakları” başlıklı konferans için Bakü'de bir araya geldi. Konferansı iki Azerbaycanlı STK düzenledi: <strong>Aida Eyvazlı</strong>'nın başkanlığını yaptığı İpek Yolu Kültürel ve Tarihsel Araştırmalar Kamu Birliği ile <strong>Seyfeddin Hüseynli</strong>'nin başkanlığını yaptığı Kültürel ve Etnik Çeşitlilik Merkezi. Eyvazlı'ya göre bu, altı ay içinde Azerbaycanlı ve Çerkes STK'ların birlikte düzenlediği üçüncü etkinlik.</p>
+
+    <h2>Bildiri ne diyor</h2>
+    <p>Katılımcılar ortak bir bildiri kabul etti. Bildiri Rusya'ya şu çağrılarda bulunuyor:</p>
+    <ul>
+      <li>19. yüzyıldaki Çerkes Soykırımı'nı ve 1940'larda Çeçenlerin, İnguşların ve diğer halkların sürgününü tanıması;</li>
+      <li>arşivleri açması ve sorumluları yüceltmekten vazgeçmesi;</li>
+      <li>Çerkesleri, Başkurtları, Çeçenleri, Lezgileri, Avarları, Tatarları, Kumukları, Sahaları, Buryatları ve diğer Rus olmayan halkları Ukrayna'da savaşmaya zorlamaya son vermesi;</li>
+      <li>bir halkın etnik ya da dinî kimliğini suç ya da toplu cezalandırma gerekçesi saymaktan vazgeçmesi.</li>
+    </ul>
+    <p>Metin, halkların kendi kaderini tayin hakkına da atıf yapıyor ve 6 Temmuz 2026'da Şuşa'da yapılan bir önceki konferansta kabul edilen bildiriyi yeniden teyit ediyor.</p>
+
+    <h2>Çerkes sesleri</h2>
+    <p>Dünya Çerkes Konseyi Başkanı <strong>Fatimat Kardanova-Ianonene</strong>, Rusya'nın Çerkes halkını asimile etme ve susturma politikasının bugün de sürdüğünü söyledi. Azerbaycan'dan Çerkeslere daha güçlü destek vermesini istedi; Gürcistan'ın soykırımı 2011'de tanıdığını, Ukrayna'nın da ardından aynı adımı attığını hatırlattı. Konsey yönetim kurulu üyesi <strong>İbrahim Yağan</strong>, Fransa'dan video bağlantısıyla katıldı ve fetihten sonra Çerkes nüfusunun ancak onda birinin anayurtta kaldığını söyledi. Dünya Çerkes Ajansı'ndan <strong>Adas Jakubauskas</strong> Ruslaştırmayı ve ulusal dillere getirilen kısıtlamaları eleştirdi.</p>
+    <p>Tiflis Devlet Üniversitesi Kafkasya Araştırmaları Enstitüsü Başkanı <strong>Merab Çuhua</strong>, Kremlin'in tüm Kafkasya için tek bir strateji izlediğini anlattı. İsrail'deki Bead Artzeinu hareketinden <strong>Avraham Şmulevich</strong>, İsrail'de yaklaşık 5.000 Çerkesin yaşadığını, dillerini ve kurumlarını koruduklarını söyledi.</p>
+
+    <h2>Moskova itiraz etti, Bakü geri çekildi</h2>
+    <p>Rusya Dışişleri Bakanlığı 10 Aralık'ta Azerbaycan Büyükelçisi <strong>Rahman Mustafayev</strong>'i bakanlığa çağırdı. Kavkazski Uzel'in aktardığı TASS haberine göre bakanlık, “doğrudan ayrılıkçılık çağrıları” olarak nitelediği açıklamaları protesto etti; Bakü'den resmî açıklama ve benzer etkinlikleri önleyecek etkili adımlar beklediğini bildirdi.</p>
+    <p>Azerbaycan Dışişleri Bakanlığı Sözcüsü <strong>Ayhan Hacızade</strong> 11 Aralık'ta Kavkazski Uzel'e, bakanlığın bu protestoya şaşırdığını söyledi. Konferansı STK'ların düzenlediğini ve Bakü'nün resmî tutumunu yansıtmadığını belirtti. Moskova'da 15–16 Kasım'da yapılan ve eski bir Ermeni meclis başkan yardımcısının Azerbaycan'ın toprak bütünlüğünü sorguladığı bir foruma dikkat çekti ve Moskova'dan çifte standarttan kaçınmasını istedi.</p>
+
+    <div class="facts"><h3>Bir bakışta</h3><dl>
+      <dt>Konferans</dt><dd>“Tarihsel Adalet Arayışında: Halkların Kaderi ve İnsan Hakları”</dd>
+      <dt>Tarih ve yer</dt><dd>9 Aralık 2026, Bakü</dd>
+      <dt>Düzenleyenler</dt><dd>İpek Yolu Kültürel ve Tarihsel Araştırmalar Kamu Birliği; Kültürel ve Etnik Çeşitlilik Merkezi</dd>
+      <dt>Katılımcılar</dt><dd>12 ülkeden sivil toplum temsilcileri; bilinen bir hükûmet yetkilisi katılmadı</dd>
+      <dt>Rusya</dt><dd>10 Aralık'ta büyükelçi “ayrılıkçılık çağrıları” gerekçesiyle bakanlığa çağrıldı</dd>
+      <dt>Azerbaycan</dt><dd>Dışişleri Bakanlığı, 11 Aralık: STK etkinliği, devletin tutumu değil</dd>
+    </dl></div>
+
+    <h2>Neden önemli</h2>
+    <p>İki gün boyunca Çerkes Soykırımı iki hükûmet arasında resmî bir yazışmanın konusu oldu. Moskova özüne cevap vermedi; 1864 olaylarını tanıma çağrısını Rusya'nın toprak bütünlüğüne yönelik bir tehdit olarak ele aldı. Bu, Rusya'nın kendi topraklarındaki Çerkeslere davranışıyla örtüşüyor: tanınma çağrısı yapan örgütler aşırıcı ya da terörist ilan edildi, aktivistler 21 Mayıs anmaları nedeniyle yargılandı.</p>
+    <p>Bağlam da dürüst bir bakış gerektiriyor. Bakü ile Moskova arasındaki ilişkiler, Aralık 2024'teki Azerbaycan Hava Yolları kazasından beri gergin. O zamandan bu yana hükûmete yakın Azerbaycan medyası Çerkes davasını sahiplendi. Devlete yakın yayın organları konferansı geniş biçimde haberleştirdi; hükûmet ise Moskova itiraz eder etmez etkinlikle arasına mesafe koydu. İki devlet arasındaki bir anlaşmazlıkla yükselip alçalan destek kırılgandır. Kalıcı tanınma, o yıl kimin Moskova ile arasının bozuk olduğuna değil, tarihsel kayda dayanmalıdır.</p>
+    </div>
+<!-- ============================ KBD ============================ -->
+    <div class="panel" id="lang-kbd" lang="kbd" hidden>
+    <p class="eyebrow">Хъыбар · Къэлъытэныгъэ</p>
+    <h1>Адыгэ геноцидыр Бакуи щаӀэтащ</h1>
+    <p class="dek">Азербайджаным и къалащхьэм щекӀуэкӀа конференцым Урысейм ириджащ адыгэ геноцидыр къилъытэну. Москва Азербайджаным и посолыр къриджащ. Баку жэуап къитыжащ: а Ӏуэхур къэралым ейкъым, жиӀэри.</p>
+    <p class="byline">May21.org · 2026 гъэм дыгъэгъазэм и 11</p>
+
+    <div class="divider"></div>
+
+    <p>Дыгъэгъазэм и 9-м къэрал 12-м къикӀа жылагъуэ лэжьакӀуэхэр Баку щызэхуэсащ «Тхыдэ пэжыгъэм и лъыхъуэу: лъэпкъхэм я къекӀуэкӀыкӀэмрэ цӀыхум и хуитыныгъэхэмрэ» зыфӀаща конференцым. Ар къызэрагъэпэщащ азербайджан жылагъуэ зэгухьэныгъитӀым: <strong>Эйвазли Аидэ</strong> зи унафэщӀ «Шелковый путь» зэгухьэныгъэмрэ <strong>Гусейнли Сейфеддин</strong> зи тхьэмадэ ЩэнхабзэмкӀэ икӀи лъэпкъ зэмыщхьыныгъэмкӀэ центрымрэ. Эйвазли зэрыжиӀамкӀэ, мазитхум къриубыдэу азербайджанхэмрэ адыгэхэмрэ зэгъусэу ящӀа щанэ Ӏуэхущ ар.</p>
+
+    <h2>Декларацэм итыр</h2>
+    <p>Конференцым хэтахэм зэгъусэ декларацэ къащтащ. Абы Урысейм къыхуреджэ:</p>
+    <ul>
+      <li>ХIХ лӀэщӀыгъуэм къэхъуа адыгэ геноцидымрэ 1940 гъэхэм шэшэнхэмрэ ингушхэмрэ нэгъуэщӀ лъэпкъхэмрэ ирагъэкӀуэтауэ щытамрэ къилъытэну;</li>
+      <li>архивхэр зэӀуихыну, ахэр зыщӀахэр игъэлъэпӀэныр игъэувыӀэну;</li>
+      <li>адыгэхэр, башкирхэр, шэшэнхэр, лезгинхэр, авархэр, тэтэрхэр, къумыкъухэр, сахахэр, бурятхэр, нэгъуэщӀ урыс мыхъу лъэпкъхэри Украинэм зауэ щригъэщӀыныр игъэувыӀэну;</li>
+      <li>лъэпкъым и лъэпкъыгъэр е и диныр бзаджагъэу е лъэпкъ псом къызэрыщӀагъэкъуэн щхьэусыгъуэу имылъытэну.</li>
+    </ul>
+    <p>Декларацэм лъэпкъхэм я щхьэ и Ӏуэху езыхэм зэрахуэфащэри къыщыхэгъэщащ, 2026 гъэм бадзэуэгъуэм и 6-м Шушэ щекӀуэкӀа конференцым и декларацэри щыдагъэкӀуэтащ.</p>
+
+    <h2>Адыгэхэм я макъ</h2>
+    <p>Дунейпсо Адыгэ Советым и тхьэмадэ <strong>Карданова-Ианонене Фатимэ</strong> жиӀащ адыгэ лъэпкъыр зэхэгъэкӀыным, ар гъэщыным Урысейм и политикэр нобэми зэрыпащэр. Азербайджаным адыгэхэм нэхъ лъэщу дэӀэпыкъуну къелъэӀуащ, Къартым геноцидыр 2011 гъэм къызэрилъытар, Украинэри абы иужькӀэ зэрыкӀэлъыкӀуар игу къигъэкӀыжащ. Советым и унафэщӀхэм ящыщ <strong>Ягъэн Ибрэхьим</strong> Франджым видеокӀэ къыщыпсэлъащ: зэрапхъуа иужькӀэ адыгэхэм я ипщӀанэ закъуэрщ хэкум къинар, жиӀащ. Дунейпсо Адыгэ Агентствэм щыщ <strong>Якубаускас Адас</strong> урысыфэ щӀыныр, лъэпкъыбзэхэр гъэмэщӀэныр зэрыпэжымыр къыхигъэщащ.</p>
+    <p>Тбилиси къэрал университетым и Кавказ щӀэныгъэмкӀэ институтым и унафэщӀ <strong>Чухуа Мераб</strong> жиӀащ Кремлым Кавказ псом и щхьэкӀэ зы стратегие зэриӀэр. Израилым и «Беад Арцейну» зэщӀэхъееныгъэм щыщ <strong>Шмулевич Авраам</strong> жиӀащ Израилым адыгэ мин 5-м нэс зэрыщыпсэур, я бзэри я зэгухьэныгъэхэри хъумауэ.</p>
+
+    <h2>Москва пэщӀэтащ, Баку ӀукӀуэтащ</h2>
+    <p>Дыгъэгъазэм и 10-м Урысейм и ХамэщӀ ӀуэхухэмкӀэ министерствэм Азербайджаным и посол <strong>Мустафаев Рахьман</strong> къриджащ. ТАСС-м, «Кавказский узел»-м къызэрыхьымкӀэ, министерствэм «сепаратизмым хуеджэу» зэрыщытар къыпэщӀэуващ, Баку жэуап пэж къитыну, апхуэдэ Ӏуэхухэр къэмыхъуну Ӏэмал зэрихьэну пэплъэу жиӀащ.</p>
+    <p>Дыгъэгъазэм и 11-м Азербайджаным и ХамэщӀ ӀуэхухэмкӀэ министерствэм и псалъэмакъыщӀэ <strong>Гаджизадэ Айхъан</strong> «Кавказский узел»-м жриӀащ а пэщӀэтыныгъэм министерствэр щӀэупщӀа зэрыхъуар. Конференцыр жылагъуэ зэгухьэныгъэхэм къызэрагъэпэщащ, Баку и Ӏуэху еплъыкӀэ официальнэр абы къигъэлъагъуэркъым, жиӀащ. Москва щӀэкӀуэкӀа форумым (щэкӀуэгъуэм и 15–16) Эрмэлым и парламентым и унафэщӀ къуэдзэу щытам Азербайджаным и щӀыр зэрызэхэмылъым шэч къызэрытрихьар игу къигъэкӀыжри, Москва «гъуэгу тӀу» имыхьэну къелъэӀуащ.</p>
+
+    <div class="facts"><h3>КӀэщӀу</h3><dl>
+      <dt>Конференцыр</dt><dd>«Тхыдэ пэжыгъэм и лъыхъуэу: лъэпкъхэм я къекӀуэкӀыкӀэмрэ цӀыхум и хуитыныгъэхэмрэ»</dd>
+      <dt>Махуэмрэ щӀыпӀэмрэ</dt><dd>2026 гъэм дыгъэгъазэм и 9, Баку</dd>
+      <dt>Къызэзыгъэпэщахэр</dt><dd>«Шелковый путь» зэгухьэныгъэ; ЩэнхабзэмкӀэ икӀи лъэпкъ зэмыщхьыныгъэмкӀэ центр</dd>
+      <dt>Хэтахэр</dt><dd>Къэрал 12-м къикӀа жылагъуэ лэжьакӀуэхэр; къэрал къулыкъущӀэ зэрыхэтар ящӀэркъым</dd>
+      <dt>Урысейр</dt><dd>Дыгъэгъазэм и 10-м посолыр «сепаратизмым хуеджэ» щхьэкӀэ къраджащ</dd>
+      <dt>Азербайджаныр</dt><dd>ХамэщӀ ӀуэхухэмкӀэ министерствэр, дыгъэгъазэм и 11: жылагъуэ Ӏуэхущ, къэралым и еплъыкӀэкъым</dd>
+    </dl></div>
+
+    <h2>Сыт щхьэкӀэ мыр мыхьэнэшхуэ зиӀэр</h2>
+    <p>МахуитӀкӀэ адыгэ геноцидыр къэрал тӀум я зэпсэлъэныгъэ официальнэм и Ӏуэху нэхъыщхьэ хъуащ. Москва и щӀэлъыр къыфӀэмыӀуэхуу, 1864 гъэм къэхъуахэр къэлъытэным теухуа лъэӀур Урысейм и щӀым и зэхэлъыныгъэм щынагъуэ къыхуихьу илъытащ. Ар къэралым и кӀуэцӀкӀэ адыгэхэм зэрахущытым йохуэ: геноцидыр къалъытэну къэзыгъэув зэгухьэныгъэхэр экстремистыу е террористыу къалъытащ, накъыгъэм и 21-м ящӀа гукъэкӀыж Ӏуэхухэм щхьэкӀэ активистхэр хьэкумым хуашащ.</p>
+    <p>Ауэ Ӏуэхум и щытыкӀэри пэжу къэӀуэтэн хуейщ. Баку и Москва и зэхуаку 2024 гъэм и дыгъэгъазэм Азербайджан кхъухьлъатэр зэрыхэкӀуэда лъандэрэ гугъущ. Абы лъандэрэ правительствэм и гъусэ азербайджан хъыбарегъащӀэхэм адыгэ Ӏуэхур къаӀэтащ. Къэралым и гъусэ хъыбарегъащӀэхэм конференцыр куууэ къагъэлъэгъуащ, правительствэр Москва къызэрыпэщӀэтыу Ӏуэхум ӀукӀуэтащ. Къэрал тӀум я зэныкъуэкъуныгъэм елъытауэ дэкӀуейрэ ехырэ дэӀэпыкъуныгъэр быдэкъым. Къэлъытэныгъэ быдэр тхыдэ пэжым тетын хуейщ, а илъэсым Москва зэныкъуэкъуэгъуэ зыхуэхъуам елъытауэ аракъым.</p>
+    </div>
+<!-- ============================ RU ============================ -->
+    <div class="panel" id="lang-ru" lang="ru" hidden>
+    <p class="eyebrow">Новости · Признание</p>
+    <h1>Геноцид, названный в Баку</h1>
+    <p class="dek">Конференция в столице Азербайджана призвала Россию признать геноцид черкесов. Москва вызвала посла Азербайджана. Баку ответил, что мероприятие было не его.</p>
+    <p class="byline">Коллектив May21.org · 11 декабря 2026</p>
+
+    <div class="divider"></div>
+
+    <p>9 декабря представители гражданского общества из 12 стран собрались в Баку на конференцию «В поисках исторической справедливости: судьбы народов и права человека». Ее организовали две азербайджанские НКО: общественное объединение культурно-исторических исследований «Шелковый путь» во главе с <strong>Аидой Эйвазлы</strong> и Центр культурного и этнического многообразия, который возглавляет <strong>Сейфеддин Гусейнли</strong>. По словам Эйвазлы, это уже третье совместное мероприятие азербайджанских и черкесских НКО за полгода.</p>
+
+    <h2>Что говорится в декларации</h2>
+    <p>Участники приняли совместную декларацию. Она призывает Россию:</p>
+    <ul>
+      <li>признать геноцид черкесов XIX века и депортации чеченцев, ингушей и других народов в 1940-х годах;</li>
+      <li>открыть архивы и прекратить прославление виновных;</li>
+      <li>перестать принуждать черкесов, башкир, чеченцев, лезгин, аварцев, татар, кумыков, саха, бурят и другие нерусские народы воевать в Украине;</li>
+      <li>перестать считать этническую или религиозную принадлежность народа преступлением или основанием для коллективного наказания.</li>
+    </ul>
+    <p>В тексте также упоминается право народов на самоопределение и подтверждается декларация, принятая на предыдущей конференции в Шуше 6 июля 2026 года.</p>
+
+    <h2>Черкесские голоса</h2>
+    <p><strong>Фатимат Карданова-Ианонене</strong>, председатель Всемирного черкесского совета, заявила, что политика России по ассимиляции черкесского народа и заглушению его голоса продолжается до сих пор. Она призвала Азербайджан сильнее поддержать черкесов и напомнила, что Грузия признала геноцид в 2011 году, а Украина затем последовала ее примеру. Член правления Совета <strong>Ибрагим Яганов</strong>, выступавший по видеосвязи из Франции, сказал, что после завоевания на родине осталась лишь примерно десятая часть черкесского народа. <strong>Адас Якубаускас</strong> из Всемирного черкесского агентства раскритиковал русификацию и ограничения для национальных языков.</p>
+    <p><strong>Мераб Чухуа</strong>, директор Института кавказоведения Тбилисского государственного университета, описал единую стратегию Кремля для всего Кавказа. <strong>Авраам Шмулевич</strong> из израильского движения «Беад Арцейну» сказал, что в Израиле живут около 5000 черкесов, сохранивших свой язык и свои институты.</p>
+
+    <h2>Москва протестует, Баку отступает</h2>
+    <p>10 декабря МИД России вызвал посла Азербайджана <strong>Рахмана Мустафаева</strong>. По данным ТАСС, на которые ссылается «Кавказский узел», министерство выразило протест в связи с тем, что оно назвало прямыми призывами к сепаратизму. В МИД заявили, что ожидают от Баку официальных разъяснений и действенных мер по недопущению подобных мероприятий.</p>
+    <p>11 декабря официальный представитель МИД Азербайджана <strong>Айхан Гаджизаде</strong> сказал «Кавказскому узлу», что в министерстве удивлены протестом. По его словам, конференцию организовали НКО, и она не отражает официальную позицию Баку. Он указал на форум в Москве 15–16 ноября, где бывший вице-спикер армянского парламента поставил под сомнение территориальную целостность Азербайджана, и призвал Москву избегать двойных стандартов.</p>
+
+    <div class="facts"><h3>Кратко</h3><dl>
+      <dt>Конференция</dt><dd>«В поисках исторической справедливости: судьбы народов и права человека»</dd>
+      <dt>Дата и место</dt><dd>9 декабря 2026, Баку</dd>
+      <dt>Организаторы</dt><dd>Объединение культурно-исторических исследований «Шелковый путь»; Центр культурного и этнического многообразия</dd>
+      <dt>Участники</dt><dd>Представители гражданского общества из 12 стран; о присутствии государственных чиновников не известно</dd>
+      <dt>Россия</dt><dd>10 декабря посол вызван в МИД из-за «призывов к сепаратизму»</dd>
+      <dt>Азербайджан</dt><dd>МИД, 11 декабря: мероприятие НКО, а не позиция государства</dd>
+    </dl></div>
+
+    <h2>Почему это важно</h2>
+    <p>Два дня геноцид черкесов был предметом официального обмена между двумя правительствами. Москва не ответила по существу: призыв признать события 1864 года она расценила как угрозу территориальной целостности России. Это совпадает с тем, как она обращается с черкесами у себя: организации, призывающие к признанию, объявлены экстремистскими или террористическими, а активистов преследуют за участие в памятных мероприятиях 21 мая.</p>
+    <p>Контекст тоже требует честности. Отношения между Баку и Москвой напряжены с крушения самолета «Азербайджанских авиалиний» в декабре 2024 года. С тех пор проправительственные азербайджанские СМИ взяли черкесскую тему на вооружение. Близкие к государству издания подробно освещали конференцию, а правительство отмежевалось от нее, как только Москва выразила протест. Поддержка, которая растет и падает вместе со ссорой двух государств, хрупка. Прочное признание должно опираться на исторические факты, а не на то, кто в этом году в ссоре с Москвой.</p>
+    </div>
+<!-- ============================ DE ============================ -->
+    <div class="panel" id="lang-de" lang="de" hidden>
+    <p class="eyebrow">Nachrichten · Anerkennung</p>
+    <h1>Ein Völkermord, in Baku beim Namen genannt</h1>
+    <p class="dek">Eine Konferenz in Aserbaidschans Hauptstadt hat Russland aufgefordert, den Völkermord an den Tscherkessen anzuerkennen. Moskau bestellte Aserbaidschans Botschafter ein. Baku antwortete, die Veranstaltung sei nicht seine gewesen.</p>
+    <p class="byline">May21.org-Kollektiv · 11. Dezember 2026</p>
+
+    <div class="divider"></div>
+
+    <p>Am 9. Dezember trafen sich Vertreterinnen und Vertreter der Zivilgesellschaft aus 12 Ländern in Baku zur Konferenz „Auf der Suche nach historischer Gerechtigkeit: Schicksale der Völker und Menschenrechte“. Veranstalter waren zwei aserbaidschanische NGOs: der Öffentliche Verband für kultur- und geschichtswissenschaftliche Forschung „Seidenstraße“ unter <strong>Aida Eyvazli</strong> und das Zentrum für kulturelle und ethnische Vielfalt unter <strong>Seyfeddin Huseynli</strong>. Laut Eyvazli war es die dritte gemeinsame Veranstaltung aserbaidschanischer und tscherkessischer NGOs binnen sechs Monaten.</p>
+
+    <h2>Was die Erklärung sagt</h2>
+    <p>Die Teilnehmenden verabschiedeten eine gemeinsame Erklärung. Sie fordert Russland auf,</p>
+    <ul>
+      <li>den Völkermord an den Tscherkessen im 19. Jahrhundert und die Deportationen von Tschetschenen, Inguschen und anderen Völkern in den 1940er-Jahren anzuerkennen;</li>
+      <li>die Archive zu öffnen und die Verantwortlichen nicht länger zu verherrlichen;</li>
+      <li>Tscherkessen, Baschkiren, Tschetschenen, Lesgier, Awaren, Tataren, Kumyken, Sacha, Burjaten und andere nichtrussische Völker nicht länger zum Kampf in der Ukraine zu zwingen;</li>
+      <li>die ethnische oder religiöse Zugehörigkeit eines Volkes nicht als Verbrechen oder Grund für Kollektivstrafen zu behandeln.</li>
+    </ul>
+    <p>Der Text beruft sich zudem auf das Selbstbestimmungsrecht der Völker und bekräftigt eine Erklärung, die auf einer früheren Konferenz in Schuscha am 6. Juli 2026 angenommen wurde.</p>
+
+    <h2>Tscherkessische Stimmen</h2>
+    <p><strong>Fatimat Kardanova-Ianonene</strong>, Vorsitzende des Tscherkessischen Weltrats, sagte, Russlands Politik der Assimilierung und des Mundtotmachens des tscherkessischen Volkes dauere bis heute an. Sie bat Aserbaidschan um stärkere Unterstützung und erinnerte daran, dass Georgien den Völkermord 2011 anerkannt hat und die Ukraine seither gefolgt ist. <strong>Ibragim Jaganow</strong>, Vorstandsmitglied des Rats, sagte per Video aus Frankreich, nach der Eroberung sei nur etwa ein Zehntel der Tscherkessen in der Heimat geblieben. <strong>Adas Jakubauskas</strong> von der Tscherkessischen Weltagentur kritisierte Russifizierung und Einschränkungen der Nationalsprachen.</p>
+    <p><strong>Merab Tschuchua</strong>, Leiter des Instituts für Kaukasusstudien der Staatlichen Universität Tiflis, beschrieb eine einheitliche Kreml-Strategie für den gesamten Kaukasus. <strong>Avraham Shmulevich</strong> von der israelischen Bewegung Bead Artzeinu sagte, in Israel lebten etwa 5.000 Tscherkessen, die ihre Sprache und ihre Institutionen bewahrt hätten.</p>
+
+    <h2>Moskau protestiert, Baku rückt ab</h2>
+    <p>Am 10. Dezember bestellte das russische Außenministerium Aserbaidschans Botschafter <strong>Rahman Mustafajew</strong> ein. Laut TASS, zitiert von Kawkasski Usel, protestierte das Ministerium gegen das, was es direkte Aufrufe zum Separatismus nannte. Es erwarte offizielle Erklärungen aus Baku und wirksame Schritte, um ähnliche Veranstaltungen zu verhindern.</p>
+    <p>Am 11. Dezember sagte der Sprecher des aserbaidschanischen Außenministeriums, <strong>Aykhan Hajizada</strong>, gegenüber Kawkasski Usel, man sei über den Protest überrascht. NGOs hätten die Konferenz organisiert, sie spiegle nicht Bakus offizielle Position wider. Er verwies auf ein Forum in Moskau am 15. und 16. November, auf dem ein ehemaliger armenischer Vizeparlamentspräsident Aserbaidschans territoriale Integrität infrage gestellt habe, und rief Moskau auf, Doppelstandards zu vermeiden.</p>
+
+    <div class="facts"><h3>Auf einen Blick</h3><dl>
+      <dt>Konferenz</dt><dd>„Auf der Suche nach historischer Gerechtigkeit: Schicksale der Völker und Menschenrechte“</dd>
+      <dt>Datum und Ort</dt><dd>9. Dezember 2026, Baku</dd>
+      <dt>Veranstalter</dt><dd>Verband „Seidenstraße“ für kultur- und geschichtswissenschaftliche Forschung; Zentrum für kulturelle und ethnische Vielfalt</dd>
+      <dt>Teilnehmende</dt><dd>Zivilgesellschaft aus 12 Ländern; keine Regierungsvertreter bekannt</dd>
+      <dt>Russland</dt><dd>Botschafter am 10. Dezember wegen „Aufrufen zum Separatismus“ einbestellt</dd>
+      <dt>Aserbaidschan</dt><dd>Außenministerium, 11. Dezember: eine NGO-Veranstaltung, nicht die Position des Staates</dd>
+    </dl></div>
+
+    <h2>Warum das wichtig ist</h2>
+    <p>Zwei Tage lang war der Völkermord an den Tscherkessen Gegenstand eines offiziellen Austauschs zwischen zwei Regierungen. Moskau ging auf den Inhalt nicht ein. Es behandelte die Forderung, die Ereignisse von 1864 anzuerkennen, als Bedrohung der territorialen Integrität Russlands. Das passt dazu, wie Russland mit Tscherkessen im eigenen Land umgeht: Organisationen, die Anerkennung fordern, wurden zu extremistischen oder terroristischen erklärt, und Aktivisten wurden wegen Gedenkveranstaltungen zum 21. Mai verfolgt.</p>
+    <p>Auch der Kontext verlangt Ehrlichkeit. Die Beziehungen zwischen Baku und Moskau sind seit dem Absturz einer Maschine von Azerbaijan Airlines im Dezember 2024 angespannt. Seitdem haben regierungsnahe aserbaidschanische Medien die tscherkessische Sache aufgegriffen. Staatsnahe Medien berichteten ausführlich über die Konferenz, und die Regierung distanzierte sich, sobald Moskau protestierte. Unterstützung, die mit dem Streit zweier Staaten steigt und fällt, ist brüchig. Dauerhafte Anerkennung muss auf der historischen Überlieferung beruhen, nicht darauf, wer in diesem Jahr mit Moskau über Kreuz liegt.</p>
+    </div>
+<!-- ============================ AR ============================ -->
+    <div class="panel" id="lang-ar" lang="ar" dir="rtl" hidden>
+    <p class="eyebrow">أخبار · الاعتراف</p>
+    <h1>إبادة سُمّيت باسمها في باكو</h1>
+    <p class="dek">دعا مؤتمر عُقد في عاصمة أذربيجان روسيا إلى الاعتراف بالإبادة الجماعية للشركس. فاستدعت موسكو سفير أذربيجان، وردّت باكو بأن الفعالية لم تكن فعاليتها.</p>
+    <p class="byline">مجموعة May21.org · 11 كانون الأول/ديسمبر 2026</p>
+
+    <div class="divider"></div>
+
+    <p>في 9 كانون الأول/ديسمبر اجتمع ممثلون عن المجتمع المدني من 12 دولة في باكو في مؤتمر بعنوان «بحثًا عن العدالة التاريخية: مصائر الشعوب وحقوق الإنسان». نظّمته منظمتان أذربيجانيتان غير حكوميتين: الاتحاد العام للبحوث الثقافية والتاريخية «طريق الحرير» برئاسة <strong>عائدة إيفازلي</strong>، ومركز التنوع الثقافي والإثني برئاسة <strong>سيف الدين حسينلي</strong>. وقالت إيفازلي إنها ثالث فعالية مشتركة بين منظمات أذربيجانية وشركسية خلال ستة أشهر.</p>
+
+    <h2>ماذا يقول الإعلان</h2>
+    <p>اعتمد المشاركون إعلانًا مشتركًا يدعو روسيا إلى:</p>
+    <ul>
+      <li>الاعتراف بالإبادة الجماعية للشركس في القرن التاسع عشر وبترحيل الشيشان والإنغوش وشعوب أخرى في أربعينيات القرن العشرين؛</li>
+      <li>فتح الأرشيف والكفّ عن تمجيد المسؤولين؛</li>
+      <li>التوقف عن إجبار الشركس والباشكير والشيشان والليزغين والأفار والتتار والقوموق والساخا والبوريات وغيرهم من الشعوب غير الروسية على القتال في أوكرانيا؛</li>
+      <li>الكفّ عن اعتبار الانتماء الإثني أو الديني لشعب ما جريمة أو ذريعة للعقاب الجماعي.</li>
+    </ul>
+    <p>ويستند النص أيضًا إلى حق الشعوب في تقرير مصيرها، ويؤكد إعلانًا سابقًا اعتُمد في مؤتمر عُقد في شوشا في 6 تموز/يوليو 2026.</p>
+
+    <h2>أصوات شركسية</h2>
+    <p>قالت <strong>فاطمات كاردانوفا-يانونين</strong>، رئيسة المجلس الشركسي العالمي، إن سياسة روسيا في استيعاب الشعب الشركسي وإسكاته مستمرة حتى اليوم. ودعت أذربيجان إلى دعم الشركس بقوة أكبر، وذكّرت بأن جورجيا اعترفت بالإبادة عام 2011 وأن أوكرانيا حذت حذوها لاحقًا. وقال <strong>إبراهيم ياغان</strong>، عضو مجلس إدارة المجلس، عبر الفيديو من فرنسا، إن نحو عُشر الشعب الشركسي فقط بقي في الوطن بعد الغزو. وانتقد <strong>أداس ياكوباوسكاس</strong> من الوكالة الشركسية العالمية سياسة الترويس والقيود على اللغات القومية.</p>
+    <p>ووصف <strong>ميراب تشوخوا</strong>، مدير معهد الدراسات القوقازية في جامعة تبليسي الحكومية، استراتيجية واحدة للكرملين تجاه القوقاز كله. وقال <strong>أبراهام شمولفيتش</strong> من حركة «بِعاد أرتسينو» الإسرائيلية إن نحو 5000 شركسي يعيشون في إسرائيل وقد حافظوا على لغتهم ومؤسساتهم.</p>
+
+    <h2>موسكو تحتجّ وباكو تتراجع</h2>
+    <p>في 10 كانون الأول/ديسمبر استدعت وزارة الخارجية الروسية سفير أذربيجان <strong>رحمان مصطفاييف</strong>. وبحسب وكالة تاس، كما نقل «كافكازسكي أوزيل»، احتجّت الوزارة على ما وصفته بدعوات مباشرة إلى الانفصال، وقالت إنها تنتظر من باكو توضيحات رسمية وخطوات فعّالة لمنع تكرار مثل هذه الفعاليات.</p>
+    <p>وفي 11 كانون الأول/ديسمبر قال المتحدث باسم الخارجية الأذربيجانية <strong>أيخان حاجي زاده</strong> لـ«كافكازسكي أوزيل» إن الوزارة فوجئت بالاحتجاج، وإن المؤتمر نظّمته منظمات غير حكومية ولا يعبّر عن الموقف الرسمي لباكو. وأشار إلى منتدى عُقد في موسكو يومي 15 و16 تشرين الثاني/نوفمبر شكّك فيه نائب سابق لرئيس البرلمان الأرمني في وحدة أراضي أذربيجان، ودعا موسكو إلى تجنّب الكيل بمكيالين.</p>
+
+    <div class="facts"><h3>في لمحة</h3><dl>
+      <dt>المؤتمر</dt><dd>«بحثًا عن العدالة التاريخية: مصائر الشعوب وحقوق الإنسان»</dd>
+      <dt>التاريخ والمكان</dt><dd>9 كانون الأول/ديسمبر 2026، باكو</dd>
+      <dt>المنظّمون</dt><dd>الاتحاد العام للبحوث الثقافية والتاريخية «طريق الحرير»؛ مركز التنوع الثقافي والإثني</dd>
+      <dt>المشاركون</dt><dd>ممثلون عن المجتمع المدني من 12 دولة؛ لا يُعرف عن حضور مسؤولين حكوميين</dd>
+      <dt>روسيا</dt><dd>استدعاء السفير في 10 كانون الأول/ديسمبر بسبب «دعوات إلى الانفصال»</dd>
+      <dt>أذربيجان</dt><dd>الخارجية، 11 كانون الأول/ديسمبر: فعالية لمنظمات غير حكومية، لا موقف الدولة</dd>
+    </dl></div>
+
+    <h2>لماذا يهمّ ذلك</h2>
+    <p>طوال يومين كانت الإبادة الجماعية للشركس موضوع تبادل رسمي بين حكومتين. لم تردّ موسكو على المضمون، بل عدّت الدعوة إلى الاعتراف بأحداث 1864 تهديدًا لوحدة أراضي روسيا. وهذا ينسجم مع تعاملها مع الشركس في الداخل: فقد صُنّفت منظمات تطالب بالاعتراف متطرفة أو إرهابية، ولوحق ناشطون بسبب فعاليات إحياء ذكرى 21 أيار/مايو.</p>
+    <p>والسياق يستدعي الصراحة أيضًا. فالعلاقات بين باكو وموسكو متوترة منذ تحطّم طائرة الخطوط الجوية الأذربيجانية في كانون الأول/ديسمبر 2024، ومنذ ذلك الحين تبنّت وسائل إعلام أذربيجانية موالية للحكومة القضية الشركسية. وغطّت وسائل إعلام قريبة من الدولة المؤتمر بإسهاب، ثم تنصّلت الحكومة منه فور احتجاج موسكو. إن دعمًا يعلو ويهبط مع خلاف بين دولتين دعم هشّ. والاعتراف الدائم يجب أن يقوم على السجل التاريخي، لا على هوية من يختلف مع موسكو هذا العام.</p>
+    </div>
+<!-- ============================ ADY ============================ -->
+    <div class="panel" id="lang-ady" lang="ady" hidden>
+    <p class="eyebrow">Къэбар · Къэлъытэныгъ</p>
+    <h1>Адыгэ геноцидыр Баку щаӀэтыгъ</h1>
+    <p class="dek">Азербайджан икъэлэ шъхьаӀэ щыкӀогъэ конференцием Урысыем къыфиджагъ адыгэ геноцидыр къылъытэнэу. Москва Азербайджан ипосол къыриджагъ. Баку джэуап къытыжьыгъ: а Ӏофыр къэралыгъом ейп, ыӀуи.</p>
+    <p class="byline">May21.org · 2026-рэ илъэсым тыгъэгъазэм и 11</p>
+
+    <div class="divider"></div>
+
+    <p>Тыгъэгъазэм и 9-м къэралыгъо 12-мэ къарыкӀыгъэ общественнэ ӀофышӀэхэр Баку щызэрэугъоигъэх «Тарихъ шъыпкъэныгъэм ылъыхъоу: лъэпкъхэм ятхьамыкӀагъорэ цӀыфым ифитыныгъэхэмрэ» зыфиӀорэ конференцием. Ар зэхащагъ азербайджан общественнэ организациитӀумэ: <strong>Эйвазли Аидэ</strong> зипащэ «Шелковый путь» зэгъусэныгъэмрэ <strong>Гусейнли Сейфеддин</strong> зипащэ КультурэмкӀэ ыкӀи лъэпкъ зэмышъхьэгъэ-зэмыфэдэныгъэмкӀэ гупчэмрэ. Эйвазли зэриӀуагъэмкӀэ, мэзихым къыкӀоцӀ азербайджанхэмрэ адыгэхэмрэ зэдызэхащэгъэ ящэнэрэ Ӏофтхьабзэу ар щыт.</p>
+
+    <h2>Декларацием итыр</h2>
+    <p>Конференцием хэлэжьагъэхэм зэдыряӀэ декларацие аштагъ. Ащ Урысыем къыфеджэ:</p>
+    <ul>
+      <li>ХIХ-рэ лӀэшӀэгъум хъугъэ адыгэ геноцидыр ыкӀи 1940-рэ илъэсхэм шэшэнхэр, ингушхэр, нэмыкӀ лъэпкъхэр зэрэрафыгъэхэр къылъытэнэу;</li>
+      <li>архивхэр зэӀуихынэу, ахэр зышӀагъэхэр игъэлъэпӀэныр ыгъэуцунэу;</li>
+      <li>адыгэхэр, башкирхэр, шэшэнхэр, лезгинхэр, авархэр, тэтэрхэр, къумыкъхэр, сахахэр, бурятхэр, нэмыкӀ урыс мыхъурэ лъэпкъхэри Украинэм зэрэщызэуагъэхэрэр ыгъэуцунэу;</li>
+      <li>лъэпкъым илъэпкъыгъэ е идин бзэджагъэу е лъэпкъ псаум пшъэдэкӀыжь рихьынымкӀэ лъапсэу ымылъытэнэу.</li>
+    </ul>
+    <p>Декларацием лъэпкъхэм яшъхьэ иӀоф ежьхэм зэрэфэфитхэри къыщыхэгъэщыгъ, 2026-рэ илъэсым бэдзэогъум и 6-м Шушэ щыкӀогъэ конференцием идекларациеи къыщыдагъэпытэжьыгъ.</p>
+
+    <h2>Адыгэхэм ямакъ</h2>
+    <p>Дунэе Адыгэ Советым итхьаматэу <strong>Карданова-Ианонене Фатимэ</strong> къыӀуагъ адыгэ лъэпкъыр зэхэгъэткӀухьэгъэным, ымакъ гъэкӀодыгъэным Урысыем иполитикэ непэ нэсыфэ зэрэлъыкӀуатэрэр. Азербайджан адыгэхэм нахь лъэшэу адеӀэнэу къелъэӀугъ, Грузием геноцидыр 2011-рэ илъэсым къызэрилъытагъэр, Украинэри ащ ыуж зэрэкӀэлъыкӀуагъэр игукъэкӀыжьыгъ. Советым ипащэхэм ащыщэу <strong>Ягъэн Ибрахьимэ</strong> ФранциемкӀэ видеокӀэ къэгущыӀагъ: зэрапхъуагъэм ыуж адыгэхэм япшӀэнэрэ Ӏахь закъор ары хэкум къинагъэр, ыӀуагъ. Дунэе Адыгэ Агентствэм щыщэу <strong>Якубаускас Адас</strong> урысыфэ шӀыныр ыкӀи лъэпкъыбзэхэм гъунэ афашӀыныр игъэкъогъугъ.</p>
+    <p>Тбилиси къэралыгъо университетым и Кавказ шӀэныгъэмкӀэ институт ипащэу <strong>Чухуа Мераб</strong> къыӀуагъ Кремлым Кавказ псаум пае зы стратегие зэриӀэр. Израилым и «Беад Арцейну» зэщӀэхъыеныгъэм щыщэу <strong>Шмулевич Авраам</strong> къыӀуагъ Израилым адыгэ мини 5-м фэдиз зэрэщыпсэурэр, ябзи яорганизациехэри къаухъумэхэу.</p>
+
+    <h2>Москва пэуцужьыгъ, Баку ӀукӀотыгъ</h2>
+    <p>Тыгъэгъазэм и 10-м Урысыем ИӀофыгъохэмкӀэ и Министерствэу Хэгъэгу кӀыбым Ӏоф щызышӀэрэм Азербайджан ипосолэу <strong>Мустафаев Рахьман</strong> къыриджагъ. ТАСС-м, «Кавказский узел»-м къызэрихьыгъэмкӀэ, министерствэр «сепаратизмэм фэджэ» ыӀоу пэуцужьыгъ, Баку джэуап шъыпкъэ къытынэу, ащ фэдэ Ӏофтхьабзэхэр къэмыхъунхэм пае Ӏоф ышӀэнэу ежэу къыӀуагъ.</p>
+    <p>Тыгъэгъазэм и 11-м Азербайджан хэгъэгу кӀыб ӀофхэмкӀэ и министерствэ ипсэлъакӀоу <strong>Гаджизадэ Айхъан</strong> «Кавказский узел»-м риӀуагъ а пэуцужьыныгъэм министерствэр щыгъэзэ зэрэхъугъэр. Конференциер общественнэ организациехэм зэхащагъ, Баку иеплъыкӀэ официальнэ ащ къыгъэлъагъорэп, ыӀуагъ. Москва щыкӀогъэ форумым (шэкӀогъум и 15–16) Эрмэлым ипарламент итхьаматэ игуадзэу щытыгъэм Азербайджан ичӀыгу зэрэзэкӀэлъыкӀорэм щэч зэрэфишӀыгъэр ыгукъэкӀыжьи, Москва «шапхъитӀоу» Ӏоф ымышӀэнэу къелъэӀугъ.</p>
+
+    <div class="facts"><h3>КӀэкӀэу</h3><dl>
+      <dt>Конференциер</dt><dd>«Тарихъ шъыпкъэныгъэм ылъыхъоу: лъэпкъхэм ятхьамыкӀагъорэ цӀыфым ифитыныгъэхэмрэ»</dd>
+      <dt>Мафэмрэ чӀыпӀэмрэ</dt><dd>2026-рэ илъэсым тыгъэгъазэм и 9, Баку</dd>
+      <dt>Зэхэзыщагъэхэр</dt><dd>«Шелковый путь» зэгъусэныгъ; КультурэмкӀэ ыкӀи лъэпкъ зэмыфэдэныгъэмкӀэ гупчэ</dd>
+      <dt>Хэлэжьагъэхэр</dt><dd>Къэралыгъо 12-мэ къарыкӀыгъэ общественнэ ӀофышӀэхэр; къэралыгъо къулыкъушӀэ зэрэхэлэжьагъэр ашӀэрэп</dd>
+      <dt>Урысыер</dt><dd>Тыгъэгъазэм и 10-м посолыр «сепаратизмэм фэджэ» пае къаджагъ</dd>
+      <dt>Азербайджан</dt><dd>Хэгъэгу кӀыб ӀофхэмкӀэ министерствэр, тыгъэгъазэм и 11: общественнэ Ӏофтхьабзэ, къэралыгъом иеплъыкӀэп</dd>
+    </dl></div>
+
+    <h2>Сыда мыщ мэхьанэшхо зыкӀиӀэр</h2>
+    <p>МафитӀукӀэ адыгэ геноцидыр къэралыгъуитӀум язэпэгущыӀэн официальнэ иӀофыгъо шъхьаӀэ хъугъэ. Москва ащ ишъыпкъагъэ джэуап къыритыжьыгъэп: 1864-рэ илъэсым хъугъэхэр къэлъытэгъэнхэм фэгъэхьыгъэ лъэӀур Урысыем ичӀыгу зэрэзэкӀэлъыкӀорэм щынэгъо къыфихьэу ылъытагъ. Ар къэралыгъом икӀоцӀ адыгэхэм зэрафыщытым тефэ: къэлъытэныр къэзыгъэуцурэ организациехэр экстремист е террорист организациеу къалъытагъэх, жъоныгъуакӀэм и 21-м афэгъэхьыгъэ ыгу къэзыгъэкӀыжьырэ Ӏофтхьабзэхэм апае активистхэр хьыкумым ращэлӀагъэх.</p>
+    <p>Ау Ӏофым изытети шъыпкъэу къэӀотэгъэн фае. Баку ыкӀи Москва азфагу 2024-рэ илъэсым тыгъэгъазэм Азербайджан кӀыхьэлъатэр зыкъутагъэм къыщегъэжьагъэу къинэу щыт. Ащ къыщегъэжьагъэу правительствэм игъусэ азербайджан къэбарлъыгъэӀэс амалхэм адыгэ Ӏофыр къаӀэтыгъ. Къэралыгъом пэблэгъэ къэбарлъыгъэӀэс амалхэм конференциер куоу къагъэлъэгъуагъ, правительствэри Москва зызэрэпэуцужьэу Ӏофым ӀукӀотыгъ. КъэралыгъуитӀум язэнэкъокъу елъытыгъэу дэкӀоерэ къехырэ ӀэпыӀэгъур пытэп. Къэлъытэныгъэ пытэр тарихъ шъыпкъэм тетын фае, а илъэсым Москва зыфэмыгъэрэзэрэм елъытыгъэп.</p>
+    </div>
+
+    <section class="refs">
+      <h2 id="refs-title">Sources</h2>
+      <ol>
+        <li>OC Media (Rafig Shahbazov), “Azerbaijan hosts conference calling for recognition of Circassian genocide”, 9 Dec 2026. <a href="https://oc-media.org/azerbaijan-hosts-conference-calling-for-recognition-of-circassian-genocide/" target="_blank" rel="noopener">oc-media.org</a></li>
+        <li>Caucasian Knot, report on Russia summoning Azerbaijan's ambassador over the Baku conference, 10 Dec 2026. <a href="https://www.kavkaz-uzel.eu/articles/429071" target="_blank" rel="noopener">kavkaz-uzel.eu</a> · English (automatic translation): <a href="https://www.eng.kavkaz-uzel.eu/articles/80873" target="_blank" rel="noopener">eng.kavkaz-uzel.eu</a></li>
+        <li>Caucasian Knot, Azerbaijani Foreign Ministry response, 11 Dec 2026. <a href="https://www.kavkaz-uzel.eu/articles/429089" target="_blank" rel="noopener">kavkaz-uzel.eu</a> · English (automatic translation): <a href="https://www.eng.kavkaz-uzel.eu/articles/80888" target="_blank" rel="noopener">eng.kavkaz-uzel.eu</a>. Russian authorities list Caucasian Knot's publisher as a “foreign agent”.</li>
+        <li>APA (Azerbaijani state-aligned agency), “Participants of international conference in Baku adopt joint declaration”, 9 Dec 2026. <a href="https://en.apa.az/social/participants-of-international-conference-in-baku-adopt-joint-declaration-541173" target="_blank" rel="noopener">en.apa.az</a> · Kardanova-Ianonene's remarks: <a href="https://www.azernews.az/nation/268924.html" target="_blank" rel="noopener">azernews.az</a></li>
+      </ol>
+    </section>
+  </article>
+
+  <footer id="foot">© 2026 May21.org · Quotations from Russian and Turkish sources are translated by May21.org.</footer>
+
+  <script>
+    var LANGS = ["en", "tr", "kbd", "ru", "de", "ar", "ady"];
+    var UI = {"en": ["← Library", "Reader view", "Standard view", "Sources", "© 2026 May21.org · Quotations from Russian and Turkish sources are translated by May21.org."], "tr": ["← Kütüphane", "Okuma görünümü", "Standart görünüm", "Kaynaklar", "© 2026 May21.org · Rusça ve Türkçe kaynaklardan yapılan alıntılar May21.org tarafından çevrilmiştir."], "kbd": ["← Тхылъхэр", "Еджэн", "Хабзэм тету", "Тхылъхэр", "© 2026 May21.org"], "ru": ["← Библиотека", "Режим чтения", "Обычный вид", "Источники", "© 2026 May21.org"], "de": ["← Bibliothek", "Leseansicht", "Standardansicht", "Quellen", "© 2026 May21.org · Zitate aus russischen und türkischen Quellen wurden von May21.org übersetzt."], "ar": ["→ المكتبة", "وضع القراءة", "العرض العادي", "المصادر", "© 2026 May21.org · ترجم موقع May21.org الاقتباسات من المصادر الروسية والتركية."], "ady": ["← Тхылъхэр", "Еджэн", "Шапхъэм тетэу", "Тхылъхэр", "© 2026 May21.org"]};
+    var TITLE = {"en": "A Genocide Named in Baku", "tr": "Bakü'de Adı Konan Soykırım", "kbd": "Адыгэ геноцидыр Бакуи щаӀэтащ", "ru": "Геноцид, названный в Баку", "de": "Ein Völkermord, in Baku beim Namen genannt", "ar": "إبادة سُمّيت باسمها في باكو", "ady": "Адыгэ геноцидыр Баку щаӀэтыгъ"};
+    var params = new URLSearchParams(location.search);
+    var reader = params.get('view') === 'reader';
+    if (reader) document.body.classList.add('reader');
+    function link(lang, readerOn) {
+      return location.pathname + '?lang=' + lang + (readerOn ? '&view=reader' : '');
+    }
+    function show(lang) {
+      if (LANGS.indexOf(lang) < 0) lang = 'en';
+      document.querySelectorAll('.panel').forEach(function (p) { p.hidden = p.id !== 'lang-' + lang; });
+      document.querySelectorAll('.tabs button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.lang === lang); });
+      document.documentElement.lang = lang;
+      var u = UI[lang];
+      document.getElementById('lib-link').textContent = u[0];
+      var t = document.getElementById('reader-toggle');
+      t.textContent = reader ? u[2] : u[1];
+      t.href = link(lang, !reader);
+      document.getElementById('refs-title').textContent = u[3];
+      document.getElementById('foot').textContent = u[4];
+      document.title = TITLE[lang] + ' · May21.org';
+      try { history.replaceState(null, '', link(lang, reader) + location.hash); } catch (e) {}
+    }
+    document.querySelectorAll('.tabs button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        show(b.dataset.lang);
+        try { localStorage.setItem('may21_lang', b.dataset.lang); } catch (e) {}
+      });
+    });
+    (function () {
+      var q = params.get('lang');
+      if (q) return show(q);
+      var saved = null;
+      try { saved = localStorage.getItem('may21_lang'); } catch (e) {}
+      if (saved && LANGS.indexOf(saved) >= 0) return show(saved);
+      var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+      for (var i = 0; i < prefs.length; i++) {
+        var c = String(prefs[i]).toLowerCase().split('-')[0];
+        if (LANGS.indexOf(c) >= 0) return show(c);
+      }
+      show('en');
+    })();
+  </script>
+  <script data-goatcounter="https://may21.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="../assets/share.js" defer></script>
+</body>
+</html>

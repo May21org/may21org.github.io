@@ -1,6 +1,59 @@
 [
   {
     "type": "News",
+    "title": "A Genocide Named in Baku",
+    "author": "May21.org Collective",
+    "date": "2026-12-11",
+    "lang": "EN · TR · РУС · DE · عر · КАБ · АДЫ",
+    "url": "documents/2026-12-baku-recognition.html?lang=en",
+    "description": "A conference in Azerbaijan's capital called on Russia to recognise the Circassian genocide. Moscow summoned Azerbaijan's ambassador. Baku answered that the event was not its own.",
+    "editions": {
+      "tr": {
+        "type": "Haber",
+        "title": "Bakü'de Adı Konan Soykırım",
+        "description": "Azerbaycan'ın başkentinde düzenlenen bir konferans, Rusya'yı Çerkes Soykırımı'nı tanımaya çağırdı. Moskova, Azerbaycan'ın büyükelçisini bakanlığa çağırdı. Bakü ise etkinliğin kendisine ait olmadığını söyledi.",
+        "url": "documents/2026-12-baku-recognition.html?lang=tr",
+        "lang": "TR"
+      },
+      "kbd": {
+        "type": "Хъыбар",
+        "title": "Адыгэ геноцидыр Бакуи щаӀэтащ",
+        "description": "Азербайджаным и къалащхьэм щекӀуэкӀа конференцым Урысейм ириджащ адыгэ геноцидыр къилъытэну. Москва Азербайджаным и посолыр къриджащ. Баку жэуап къитыжащ: а Ӏуэхур къэралым ейкъым, жиӀэри.",
+        "url": "documents/2026-12-baku-recognition.html?lang=kbd",
+        "lang": "КАБ"
+      },
+      "ru": {
+        "type": "Новости",
+        "title": "Геноцид, названный в Баку",
+        "description": "Конференция в столице Азербайджана призвала Россию признать геноцид черкесов. Москва вызвала посла Азербайджана. Баку ответил, что мероприятие было не его.",
+        "url": "documents/2026-12-baku-recognition.html?lang=ru",
+        "lang": "РУС"
+      },
+      "de": {
+        "type": "Nachrichten",
+        "title": "Ein Völkermord, in Baku beim Namen genannt",
+        "description": "Eine Konferenz in Aserbaidschans Hauptstadt hat Russland aufgefordert, den Völkermord an den Tscherkessen anzuerkennen. Moskau bestellte Aserbaidschans Botschafter ein. Baku antwortete, die Veranstaltung sei nicht seine gewesen.",
+        "url": "documents/2026-12-baku-recognition.html?lang=de",
+        "lang": "DE"
+      },
+      "ar": {
+        "type": "أخبار",
+        "title": "إبادة سُمّيت باسمها في باكو",
+        "description": "دعا مؤتمر عُقد في عاصمة أذربيجان روسيا إلى الاعتراف بالإبادة الجماعية للشركس. فاستدعت موسكو سفير أذربيجان، وردّت باكو بأن الفعالية لم تكن فعاليتها.",
+        "url": "documents/2026-12-baku-recognition.html?lang=ar",
+        "lang": "عر"
+      },
+      "ady": {
+        "type": "Къэбар",
+        "title": "Адыгэ геноцидыр Баку щаӀэтыгъ",
+        "description": "Азербайджан икъэлэ шъхьаӀэ щыкӀогъэ конференцием Урысыем къыфиджагъ адыгэ геноцидыр къылъытэнэу. Москва Азербайджан ипосол къыриджагъ. Баку джэуап къытыжьыгъ: а Ӏофыр къэралыгъом ейп, ыӀуи.",
+        "url": "documents/2026-12-baku-recognition.html?lang=ady",
+        "lang": "АДЫ"
+      }
+    }
+  },
+  {
+    "type": "News",
     "title": "A Code Without Its Language",
     "author": "May21.org Collective",
     "date": "2026-12-03",
