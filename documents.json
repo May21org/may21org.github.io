@@ -1,5 +1,111 @@
 [
   {
+    "type": "Article",
+    "title": "Stranded at Novorossiysk, 1864",
+    "author": "May21.org Collective",
+    "date": "2026-12-14",
+    "lang": "EN · TR · РУС · DE · عر · КАБ · АДЫ",
+    "url": "documents/2026-12-novorossiysk-1864.html?lang=en",
+    "description": "A new archival study follows the Circassians who reached the Novorossiysk shore in the autumn of 1864 too late for the last ships. The Russian files themselves record a wreck with 300 dead and camp cemeteries holding up to 1,480 bodies.",
+    "editions": {
+      "tr": {
+        "type": "Makale",
+        "title": "Novorossiysk'te Mahsur, 1864",
+        "description": "Yeni bir arşiv çalışması, 1864 sonbaharında Novorossiysk kıyısına son gemileri kaçıracak kadar geç ulaşan Çerkesleri izliyor. Rus dosyalarının kendisi 300 kişinin öldüğü bir gemi kazasını ve 1.480'e varan cesedin gömüldüğü kamp mezarlıklarını kaydediyor.",
+        "url": "documents/2026-12-novorossiysk-1864.html?lang=tr",
+        "lang": "TR"
+      },
+      "kbd": {
+        "type": "Тхыгъэ",
+        "title": "ЦӀэмэз къыщынэжахэр, 1864",
+        "description": "Архив лэжьыгъэ щӀэм 1864 гъэм и бжьыхьэм ЦӀэмэз Ӏуфэм кхъухь иужьрейхэм нэмысу къэсыжа адыгэхэм я гъуэгуанэр къегъэлъагъуэ. Урыс тхылъхэм езыхэм ятхащ: кхъухь кӀуэдым цӀыху 300 хэкӀуэдащ, лагерхэм я кхъэхэм хьэдэ 1480-м нэс щабжащ.",
+        "url": "documents/2026-12-novorossiysk-1864.html?lang=kbd",
+        "lang": "КАБ"
+      },
+      "ru": {
+        "type": "Статья",
+        "title": "Брошенные в Новороссийске, 1864",
+        "description": "Новое архивное исследование прослеживает судьбу черкесов, которые осенью 1864 года добрались до новороссийского берега слишком поздно, к последним кораблям. Сами российские документы фиксируют крушение с 300 погибшими и лагерные кладбища, где насчитали до 1480 тел.",
+        "url": "documents/2026-12-novorossiysk-1864.html?lang=ru",
+        "lang": "РУС"
+      },
+      "de": {
+        "type": "Artikel",
+        "title": "Gestrandet in Noworossijsk, 1864",
+        "description": "Eine neue Archivstudie verfolgt die Tscherkessen, die im Herbst 1864 die Küste von Noworossijsk zu spät für die letzten Schiffe erreichten. Die russischen Akten selbst verzeichnen einen Schiffbruch mit 300 Toten und Lagerfriedhöfe mit bis zu 1.480 Leichen.",
+        "url": "documents/2026-12-novorossiysk-1864.html?lang=de",
+        "lang": "DE"
+      },
+      "ar": {
+        "type": "مقالة",
+        "title": "عالقون في نوفوروسيسك، 1864",
+        "description": "تتتبّع دراسة أرشيفية جديدة الشركس الذين بلغوا ساحل نوفوروسيسك في خريف 1864 بعد فوات آخر السفن. وتسجّل الملفات الروسية نفسها غرق سفينة مات فيه 300 شخص، ومقابر مخيمات ضمّت ما يصل إلى 1480 جثة.",
+        "url": "documents/2026-12-novorossiysk-1864.html?lang=ar",
+        "lang": "عر"
+      },
+      "ady": {
+        "type": "Тхыгъэ",
+        "title": "ЦӀэмэз щыкъэнагъэхэр, 1864",
+        "description": "Архив лэжьыгъэ кӀэм 1864-рэ илъэсым ибжыхьэ ЦӀэмэз Ӏушъо кхъухь кӀэужхэм анэмысэу нэсыгъэ адыгэхэм ягъогу къегъэлъагъо. Урыс тхылъхэм ежьхэм атхыгъ: кхъухьэу кӀодыгъэм нэбгырэ 300 хэкӀодагъ, лагерьхэм якъэхэм хьадэ 1480-м нэс ачӀалъхьагъ.",
+        "url": "documents/2026-12-novorossiysk-1864.html?lang=ady",
+        "lang": "АДЫ"
+      }
+    }
+  },
+  {
+    "type": "Article",
+    "title": "How the Exile Is Remembered",
+    "author": "May21.org Collective",
+    "date": "2026-12-14",
+    "lang": "EN · TR · РУС · DE · عر · КАБ · АДЫ",
+    "url": "documents/2026-12-exile-memory-generations.html?lang=en",
+    "description": "A Berlin research blog has published an essay by Gülnur Demirci on how Circassians in Türkiye have told, retold and reshaped the story of the 1860s across generations, and on the frames that made it hard to call it what it was.",
+    "editions": {
+      "tr": {
+        "type": "Makale",
+        "title": "Sürgün Nasıl Hatırlanıyor",
+        "description": "Berlin merkezli bir araştırma blogu, Gülnur Demirci'nin Türkiye Çerkeslerinin 1860'ların hikâyesini kuşaktan kuşağa nasıl anlattığı, yeniden anlattığı ve dönüştürdüğü üzerine bir yazısını yayımladı. Yazı, olanı adıyla anmayı zorlaştıran çerçeveleri de ele alıyor.",
+        "url": "documents/2026-12-exile-memory-generations.html?lang=tr",
+        "lang": "TR"
+      },
+      "kbd": {
+        "type": "Тхыгъэ",
+        "title": "Хэкурахуэр зэрыщыгъупщэркъым",
+        "description": "Берлин дэт щӀэныгъэ блогым Гюльнур Демирджи и тхыгъэ трыдзащ: Тыркум щыпсэу адыгэхэм 1860 гъэхэм къахэхъуар щӀэблэ къэс зэраӀуэтэжар, зэрызэрахъуэкӀар.",
+        "url": "documents/2026-12-exile-memory-generations.html?lang=kbd",
+        "lang": "КАБ"
+      },
+      "ru": {
+        "type": "Статья",
+        "title": "Как помнят изгнание",
+        "description": "Берлинский исследовательский блог опубликовал эссе Гюльнур Демирджи о том, как черкесы Турции из поколения в поколение рассказывали, пересказывали и переосмысляли историю 1860-х, и о рамках, мешавших назвать её своим именем.",
+        "url": "documents/2026-12-exile-memory-generations.html?lang=ru",
+        "lang": "РУС"
+      },
+      "de": {
+        "type": "Artikel",
+        "title": "Wie an das Exil erinnert wird",
+        "description": "Ein Berliner Forschungsblog hat einen Essay von Gülnur Demirci veröffentlicht: wie Tscherkessen in der Türkei die Geschichte der 1860er-Jahre über Generationen erzählt, weitererzählt und umgedeutet haben – und welche Deutungsrahmen es schwer machten, sie beim Namen zu nennen.",
+        "url": "documents/2026-12-exile-memory-generations.html?lang=de",
+        "lang": "DE"
+      },
+      "ar": {
+        "type": "مقالة",
+        "title": "كيف يُتذكَّر التهجير",
+        "description": "نشرت مدوّنة بحثية في برلين مقالة لغولنور دميرجي عن الطريقة التي روى بها شركس تركيا قصة ستينيات القرن التاسع عشر وأعادوا روايتها وتشكيلها جيلًا بعد جيل، وعن الأطر التي صعّبت تسميتها باسمها.",
+        "url": "documents/2026-12-exile-memory-generations.html?lang=ar",
+        "lang": "عر"
+      },
+      "ady": {
+        "type": "Тхыгъэ",
+        "title": "Хэкум зэрэрафыгъэр зэращымыгъупшэрэр",
+        "description": "Берлин дэт шӀэныгъэ блогым Гюльнур Демирджи итхыгъэ къыхиутыгъ: Тыркуем щыпсэурэ адыгэхэм 1860-рэ илъэсхэм къахэхъуагъэр лӀэужыкӀэ пэпчъ зэраӀотэжьыгъэр, зэрахъожьыгъэр.",
+        "url": "documents/2026-12-exile-memory-generations.html?lang=ady",
+        "lang": "АДЫ"
+      }
+    }
+  },
+  {
     "type": "News",
     "title": "A Genocide Named in Baku",
     "author": "May21.org Collective",

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stranded at Novorossiysk, 1864 · May21.org</title>
+  <meta name="description" content="A new archival study by Vitalii Shtybin documents Circassian deportees stranded at Novorossiysk in autumn 1864: the Nusred-Bağrı wreck and camp cemeteries holding up to 1,480 bodies. In English, Turkish, Russian, German, Arabic and Circassian." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Arabic:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --black:#0a0a0a; --off-black:#111; --charcoal:#1c1c1c; --dim:#2a2a2a; --mid:#444;
+      --muted:#888; --smoke:#bbb; --white:#f0ede8; --accent:#c8382a; --accent2:#d47c2b;
+      --line:rgba(255,255,255,0.08);
+      --font-display:'Bebas Neue',sans-serif; --font-body:'DM Sans',sans-serif; --font-mono:'DM Mono',monospace;
+      --bg:var(--black); --fg:var(--white); --soft:var(--smoke);
+    }
+    *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--fg); font-family:var(--font-body); font-weight:300; line-height:1.75; }
+    a { color:var(--accent2); }
+    img { display:block; max-width:100%; }
+
+    .top { padding:18px 24px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    .top a { text-decoration:none; color:var(--fg); }
+    .logo { font-family:var(--font-display); font-size:1.5rem; letter-spacing:0.06em; }
+    .logo span { color:var(--accent); }
+    .top-links { display:flex; gap:20px; font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.12em; text-transform:uppercase; }
+    .top-links a { color:var(--muted); }
+    .top-links a:hover { color:var(--accent2); }
+
+    article { max-width:760px; margin:0 auto; padding:64px 24px 96px; }
+    .eyebrow { font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--accent); margin-bottom:16px; }
+    h1 { font-family:var(--font-display); font-weight:400; font-size:clamp(2.6rem,8vw,4.6rem); line-height:0.95; letter-spacing:0.02em; }
+    .dek { margin-top:24px; font-size:1.15rem; color:var(--soft); border-left:2px solid var(--accent); padding-left:18px; }
+    .byline { margin-top:28px; font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+    .divider { width:48px; height:2px; background:var(--accent); margin:40px 0; }
+
+    article h2 { font-family:var(--font-display); font-weight:400; font-size:clamp(1.7rem,4vw,2.3rem); letter-spacing:0.03em; line-height:1.05; margin:56px 0 16px; }
+    article p { margin-bottom:20px; font-size:1.05rem; color:var(--soft); }
+    article p strong { color:var(--fg); font-weight:500; }
+    article ul { margin:0 0 24px 20px; color:var(--soft); }
+    article li { margin-bottom:10px; }
+
+    .timeline { list-style:none; margin:24px 0 32px !important; border-left:1px solid var(--dim); }
+    .timeline li { position:relative; padding:0 0 18px 22px; margin:0; }
+    .timeline li::before { content:''; position:absolute; left:-5px; top:9px; width:9px; height:9px; background:var(--accent); border-radius:50%; }
+    .timeline b { display:block; font-family:var(--font-mono); font-weight:400; font-size:0.72rem; letter-spacing:0.08em; color:var(--accent2); text-transform:uppercase; }
+
+    .figs { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin:32px 0; }
+    .figs div { background:var(--charcoal); border:1px solid var(--dim); padding:18px; }
+    .figs strong { display:block; font-family:var(--font-display); font-weight:400; font-size:2.6rem; line-height:1; color:var(--accent); }
+    .figs span { font-size:0.88rem; color:var(--soft); }
+
+    .facts { background:var(--charcoal); border:1px solid var(--dim); padding:24px 26px; margin:32px 0; font-size:0.95rem; }
+    .facts h3 { font-family:var(--font-mono); font-weight:400; font-size:0.7rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--accent); margin-bottom:12px; }
+    .facts dl { display:grid; grid-template-columns:170px 1fr; gap:8px 16px; color:var(--soft); }
+    .facts dt { font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.06em; color:var(--muted); text-transform:uppercase; padding-top:3px; }
+    .facts dd { overflow-wrap:anywhere; }
+
+    .refs { margin-top:64px; padding-top:24px; border-top:1px solid var(--line); }
+    .refs h2 { margin-top:0; }
+    .refs ol { margin-left:20px; font-size:0.9rem; color:var(--soft); }
+    .refs li { margin-bottom:10px; }
+
+    footer { padding:32px 24px; border-top:1px solid var(--line); font-family:var(--font-mono); font-size:0.65rem; letter-spacing:0.1em; color:var(--muted); text-align:center; }
+
+    body.reader { --bg:#f7f4ee; --fg:#1a1a1a; --soft:#2b2b2b; --muted:#6b6b6b; --charcoal:#ece7de; --dim:#d9d2c6; --line:rgba(0,0,0,0.1); }
+    body.reader article p, body.reader article li, body.reader .dek { font-family:'Source Serif 4',Georgia,serif; font-size:1.12rem; }
+    body.reader a { color:#9a2a1f; }
+
+    @media (max-width:640px) {
+      article { padding:40px 16px 72px; }
+      .facts dl { grid-template-columns:1fr; gap:2px 0; }
+      .facts dd { margin-bottom:10px; }
+    }
+
+    .top-right { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+    .tabs { display:flex; flex-wrap:wrap; gap:4px; }
+    .tabs button { background:transparent; border:1px solid var(--mid); color:var(--muted); font-family:var(--font-mono); font-size:0.66rem; letter-spacing:0.1em; padding:5px 9px; cursor:pointer; min-height:32px; }
+    .tabs button:hover { border-color:var(--soft); color:var(--fg); }
+    .tabs button[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
+    [dir="rtl"] { font-family:'Noto Sans Arabic',var(--font-body); }
+    [dir="rtl"] .dek { border-left:none; border-right:2px solid var(--accent); padding-left:0; padding-right:18px; }
+    [dir="rtl"] ul { margin:0 20px 24px 0; }
+    [dir="rtl"] .timeline { border-left:none; border-right:1px solid var(--dim); }
+    [dir="rtl"] .timeline li { padding:0 22px 18px 0; }
+    [dir="rtl"] .timeline li::before { left:auto; right:-5px; }
+    [dir="rtl"] .eyebrow, [dir="rtl"] .byline, [dir="rtl"] .facts dt, [dir="rtl"] .timeline b { letter-spacing:0; }
+    [dir="rtl"] h1, [dir="rtl"] h2 { font-family:'Noto Sans Arabic',sans-serif; font-weight:500; letter-spacing:0; line-height:1.3; }
+    [dir="rtl"] h1 { font-size:clamp(2.2rem,6vw,3.4rem); }
+    [dir="rtl"] article p, [dir="rtl"] article li { font-size:1.12rem; line-height:2; }
+    body.reader [dir="rtl"] article p, body.reader [dir="rtl"] p, body.reader [dir="rtl"] li { font-family:'Noto Sans Arabic',sans-serif; }
+  </style>
+  <meta property="og:site_name" content="May21.org" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Stranded at Novorossiysk, 1864" />
+  <meta property="og:description" content="A new archival study by Vitalii Shtybin documents Circassian deportees stranded at Novorossiysk in autumn 1864: the Nusred-Bağrı wreck and camp cemeteries holding up to 1,480 bodies. In English, Turkish, Russian, German, Arabic and Circassian." />
+  <meta property="og:url" content="https://may21.org/documents/2026-12-novorossiysk-1864.html" />
+  <meta property="og:image" content="https://may21.org/img/may21-logo.png" />
+  <meta name="twitter:card" content="summary" />
+</head>
+<body>
+  <header class="top">
+    <a href="../index.html" class="logo">May21<span>.</span>org</a>
+    <div class="top-right">
+      <nav class="tabs" aria-label="Language"><button type="button" data-lang="en" title="English">EN</button><button type="button" data-lang="tr" title="Türkçe">TR</button><button type="button" data-lang="kbd" title="Адыгэбзэ (Къэбэрдей)">КАБ</button><button type="button" data-lang="ru" title="Русский">РУС</button><button type="button" data-lang="de" title="Deutsch">DE</button><button type="button" data-lang="ar" title="العربية">عر</button><button type="button" data-lang="ady" title="Адыгабзэ">АДЫ</button></nav>
+      <nav class="top-links">
+        <a href="../library.html" id="lib-link">← Library</a>
+        <a href="?view=reader" id="reader-toggle">Reader view</a>
+      </nav>
+    </div>
+  </header>
+
+  <article>
+<!-- ============================ EN ============================ -->
+    <div class="panel" id="lang-en" lang="en" hidden>
+    <p class="eyebrow">Research · Archives</p>
+    <h1>Stranded at Novorossiysk, 1864</h1>
+    <p class="dek">A new archival study follows the Circassians who reached the Novorossiysk shore in the autumn of 1864 too late for the last ships. The Russian files themselves record a wreck with 300 dead and camp cemeteries holding up to 1,480 bodies.</p>
+    <p class="byline">May21.org Collective · 14 December 2026</p>
+
+    <div class="divider"></div>
+
+    <p>On 3 November 2026 the historian <strong>Vitalii Shtybin</strong> published a short study, “The Novorossiysk Catastrophe of 1864”, on the research site <em>Peripheral Histories</em>. Shtybin is a PhD candidate at Friedrich Schiller University Jena and a contributor to <em>Europe and Circassia</em>, a Cambridge-led project that publishes previously unknown documents on Circassia from archives across Europe, the Middle East and the former Russian Empire.</p>
+    <p>The study takes one bay and one season: Novorossiysk (in Circassian, Tsemez) in the autumn and winter of 1864, after the war had officially ended. Its sources are reports and dispatches of the Russian military administration of the Caucasus, held in the <strong>National Archives of Georgia</strong> (fond 416) and not used before.</p>
+    <div class="figs">
+      <div><strong>14,180</strong><span>people shipped from Novorossiysk, October–November 1864</span></div>
+      <div><strong>~20,000</strong><span>more who reached the coast after sailing stopped</span></div>
+      <div><strong>300</strong><span>dead when the <em>Nusred-Bağrı</em> was wrecked</span></div>
+      <div><strong>1,480</strong><span>bodies counted in the camp cemeteries</span></div>
+    </div>
+    <h2>What the files record</h2>
+    <ul class="timeline">
+      <li><b>October–November 1864</b>Major General Pavel Babich, head of the resettlement commission, and an Ottoman agent assemble up to twenty steamers and sailing ships for Constanța, Samsun and Trabzon. 14,180 people leave.</li>
+      <li><b>8 and 12 November</b>2,500 and then 4,000 more leave by steamer. A north-easterly storm then halts boarding for the season.</li>
+      <li><b>17 November</b>The Turkish sailing ship <em>Nusred-Bağrı</em>, waiting since the 12th with 470 people on board, breaks its moorings and is driven ashore. Soldiers and townspeople pull 170 from the water; 300 die. Survivors receive two roubles each for food and clothing.</li>
+      <li><b>Winter 1864–65</b>About 15,000 refugees remain on the coast and are moved into Cossack villages on small allowances. A sanitary commission finds a mass burial ground, the graves barely covered, at a makeshift camp on the north side of the bay.</li>
+      <li><b>9 January 1865</b>Lieutenant General Olshevsky reports to the Caucasian Army's chief of staff that an inspecting officer found cemeteries holding up to 1,480 bodies along the shore. He proposes a commission of doctors, to prevent an epidemic in spring.</li>
+    </ul>
+    <p>Shtybin also cites General Evdokimov's report of 1864, which asked the treasury for about 100,000 silver roubles for the “resettlement” and admitted that until then the highlanders had largely been left to organise their own departure.</p>
+    <div class="facts"><h3>The study</h3><dl>
+      <dt>Title</dt><dd>The Novorossiysk Catastrophe of 1864: Documenting a Humanitarian Crisis during the Circassian Exile</dd>
+      <dt>Author</dt><dd>Vitalii Shtybin (Friedrich Schiller University Jena)</dd>
+      <dt>Published</dt><dd><em>Peripheral Histories</em>, 3 November 2026, in English</dd>
+      <dt>Archive</dt><dd>National Archives of Georgia, Central Historical Archive, fond 416, inventory 3</dd>
+      <dt>Access</dt><dd>Free to read online</dd>
+    </dl></div>
+    <h2>Two kinds of evidence</h2>
+    <p>Shtybin sets the officials' ledgers beside what Circassian families remember: captains paid by the head, boats built for forty or sixty people carrying three hundred, sinkings and drownings. The archive confirms the scale; family memory gives the dead back their names. He calls the fuller use of oral testimony the next stage of the research.</p>
+    <h2>Why it matters</h2>
+    <p>These numbers do not come from the diaspora or from activists. They are the Russian Empire's own counts, written by the officers who ran the deportation, about a single bay in a single season. Novorossiysk was one of several embarkation points along the coast. Shtybin's verdict is that the files show an empire counting precisely while caring little for the people it counted.</p>
+    <p>That is why documents like these matter to the question of recognition. Today's official Russian narrative speaks of “voluntary accession” and a shared history. The empire's own correspondence describes people driven to the shore, left there through the winter and buried by the thousand.</p>
+
+    </div>
+<!-- ============================ TR ============================ -->
+    <div class="panel" id="lang-tr" lang="tr" hidden>
+    <p class="eyebrow">Araştırma · Arşiv</p>
+    <h1>Novorossiysk'te Mahsur, 1864</h1>
+    <p class="dek">Yeni bir arşiv çalışması, 1864 sonbaharında Novorossiysk kıyısına son gemileri kaçıracak kadar geç ulaşan Çerkesleri izliyor. Rus dosyalarının kendisi 300 kişinin öldüğü bir gemi kazasını ve 1.480'e varan cesedin gömüldüğü kamp mezarlıklarını kaydediyor.</p>
+    <p class="byline">May21.org Kolektifi · 14 Aralık 2026</p>
+
+    <div class="divider"></div>
+
+    <p>Tarihçi <strong>Vitalii Shtybin</strong>, 3 Kasım 2026'da <em>Peripheral Histories</em> araştırma sitesinde “1864 Novorossiysk Felaketi” başlıklı kısa bir çalışma yayımladı. Shtybin, Jena Friedrich Schiller Üniversitesi'nde doktora adayı ve Avrupa, Orta Doğu ve eski Rus İmparatorluğu arşivlerinden Çerkesya'ya ilişkin bilinmeyen belgeleri yayımlayan, Cambridge öncülüğündeki <em>Europe and Circassia</em> projesinin katkıcılarından.</p>
+    <p>Çalışma tek bir koya ve tek bir mevsime odaklanıyor: savaşın resmen bitmesinden sonra, 1864 sonbaharı ve kışında Novorossiysk (Çerkesçe adıyla Tsemez). Kaynakları, Kafkasya'daki Rus askerî yönetiminin <strong>Gürcistan Ulusal Arşivi</strong>'nde (fon 416) bulunan ve daha önce kullanılmamış rapor ve yazışmaları.</p>
+    <div class="figs">
+      <div><strong>14.180</strong><span>Ekim–Kasım 1864'te Novorossiysk'ten gemiyle gönderilen kişi</span></div>
+      <div><strong>~20.000</strong><span>seferler durduktan sonra kıyıya ulaşan kişi</span></div>
+      <div><strong>300</strong><span><em>Nusred-Bağrı</em> kazasında ölen</span></div>
+      <div><strong>1.480</strong><span>kamp mezarlıklarında sayılan ceset</span></div>
+    </div>
+    <h2>Dosyalar ne kaydediyor</h2>
+    <ul class="timeline">
+      <li><b>Ekim–Kasım 1864</b>İskân komisyonu başkanı Tümgeneral Pavel Babiç ve bir Osmanlı memuru Köstence, Samsun ve Trabzon'a gitmek üzere yirmiye yakın buharlı ve yelkenli gemi hazırlıyor. 14.180 kişi yola çıkıyor.</li>
+      <li><b>8 ve 12 Kasım</b>Önce 2.500, sonra 4.000 kişi daha buharlı gemiyle ayrılıyor. Ardından bir poyraz fırtınası, sezonun geri kalanında gemiye binişi durduruyor.</li>
+      <li><b>17 Kasım</b>12 Kasım'dan beri 470 yolcuyla bekleyen Türk yelkenlisi <em>Nusred-Bağrı</em> halatlarını koparıp karaya vuruyor. Askerler ve kasaba halkı 170 kişiyi sudan çıkarıyor; 300 kişi ölüyor. Hayatta kalanlara yiyecek ve giyecek için kişi başı iki ruble veriliyor.</li>
+      <li><b>1864–65 kışı</b>Yaklaşık 15.000 mülteci kıyıda kalıyor ve küçük yardımlarla Kazak köylerine yerleştiriliyor. Bir sağlık komisyonu, koyun kuzey yakasındaki derme çatma bir kampta, mezarları zar zor örtülmüş toplu bir gömü alanı buluyor.</li>
+      <li><b>9 Ocak 1865</b>Korgeneral Olşevski, Kafkas Ordusu kurmay başkanına, bir denetim subayının kıyı boyunca 1.480'e varan ceset bulunan mezarlıklar tespit ettiğini bildiriyor ve baharda salgın çıkmaması için doktorlardan oluşan bir komisyon öneriyor.</li>
+    </ul>
+    <p>Shtybin ayrıca General Yevdokimov'un 1864 raporuna değiniyor: rapor, “iskân” için hazineden yaklaşık 100.000 gümüş ruble istiyor ve o zamana dek dağlıların gidişlerini büyük ölçüde kendi başlarına örgütlemek zorunda bırakıldığını kabul ediyor.</p>
+    <div class="facts"><h3>Çalışma</h3><dl>
+      <dt>Başlık</dt><dd>The Novorossiysk Catastrophe of 1864: Documenting a Humanitarian Crisis during the Circassian Exile</dd>
+      <dt>Yazar</dt><dd>Vitalii Shtybin (Jena Friedrich Schiller Üniversitesi)</dd>
+      <dt>Yayın</dt><dd><em>Peripheral Histories</em>, 3 Kasım 2026, İngilizce</dd>
+      <dt>Arşiv</dt><dd>Gürcistan Ulusal Arşivi, Merkezî Tarih Arşivi, fon 416, envanter 3</dd>
+      <dt>Erişim</dt><dd>Çevrim içi ücretsiz</dd>
+    </dl></div>
+    <h2>İki tür kanıt</h2>
+    <p>Shtybin, memurların defterlerini Çerkes ailelerinin hatırladıklarıyla yan yana koyuyor: kişi başına ücret alan kaptanlar, kırk-altmış kişilik teknelere bindirilen üç yüz kişi, batan gemiler ve boğulanlar. Arşiv ölçeği doğruluyor; aile belleği ise ölenlere adlarını geri veriyor. Shtybin, sözlü tanıklıkların daha kapsamlı kullanımını araştırmanın bir sonraki aşaması olarak görüyor.</p>
+    <h2>Neden önemli</h2>
+    <p>Bu rakamlar diasporadan ya da aktivistlerden gelmiyor. Bunlar Rus İmparatorluğu'nun kendi sayımları; sürgünü yöneten subaylar tarafından, tek bir koy ve tek bir mevsim için yazılmış. Novorossiysk, kıyı boyunca uzanan birkaç çıkış noktasından yalnızca biriydi. Shtybin'e göre dosyalar, saydığı insanları pek umursamadan titizlikle sayan bir imparatorluğu gösteriyor.</p>
+    <p>Bu tür belgelerin tanınma meselesi açısından önemi de burada. Bugünkü resmî Rus anlatısı “gönüllü katılım”dan ve ortak bir tarihten söz ediyor. İmparatorluğun kendi yazışmaları ise kıyıya sürülen, kış boyunca orada bırakılan ve binlercesi toprağa gömülen insanları anlatıyor.</p>
+
+    </div>
+<!-- ============================ KBD ============================ -->
+    <div class="panel" id="lang-kbd" lang="kbd" hidden>
+    <p class="eyebrow">ЩӀэныгъэ · Архив</p>
+    <h1>ЦӀэмэз къыщынэжахэр, 1864</h1>
+    <p class="dek">Архив лэжьыгъэ щӀэм 1864 гъэм и бжьыхьэм ЦӀэмэз Ӏуфэм кхъухь иужьрейхэм нэмысу къэсыжа адыгэхэм я гъуэгуанэр къегъэлъагъуэ. Урыс тхылъхэм езыхэм ятхащ: кхъухь кӀуэдым цӀыху 300 хэкӀуэдащ, лагерхэм я кхъэхэм хьэдэ 1480-м нэс щабжащ.</p>
+    <p class="byline">May21.org · 2026 гъэм дыгъэгъазэм и 14</p>
+
+    <div class="divider"></div>
+
+    <p>2026 гъэм щэкӀуэгъуэм и 3-м тхыдэдж <strong>Виталий Штыбин</strong> <em>Peripheral Histories</em> сайтым тхыгъэ кӀэщӀ «1864 гъэм ЦӀэмэз къыщыхъуа гузэвэгъуэр» щытридзащ. Штыбин Йенэ дэт Фридрих Шиллер и цӀэр зезыхьэ университетым щоджэ, Кембридж и унафэкӀэ екӀуэкӀ <em>Europe and Circassia</em> проектым хэтщ.</p>
+    <p>Лэжьыгъэр зытеухуар Ӏуфэ закъуэрэ зэман закъуэрэщ: зауэр иухауэ къаӀуа иужь, 1864 гъэм и бжьыхьэмрэ и щӀымахуэмрэ ЦӀэмэз (Новороссийск). Абы и лъабжьэр <strong>Грузием и Лъэпкъ архивым</strong> (фонд 416) хэлъ, ипэкӀэ къамыгъэсэбэпа урыс дзэ тхылъхэрщ.</p>
+    <div class="figs">
+      <div><strong>14 180</strong><span>ЦӀэмэз кхъухькӀэ ягъэкӀуа цӀыху, 1864 гъэм жэпуэгъуэ–щэкӀуэгъуэ</span></div>
+      <div><strong>~20 000</strong><span>кхъухьхэр увыӀа иужь Ӏуфэм къэсахэр</span></div>
+      <div><strong>300</strong><span><em>Nusred-Bağrı</em> кхъухьыр щыкӀуэдым хэкӀуэдахэр</span></div>
+      <div><strong>1480</strong><span>лагерхэм я кхъэхэм щабжа хьэдэхэр</span></div>
+    </div>
+    <h2>Тхылъхэм итыр</h2>
+    <ul class="timeline">
+      <li><b>ЩэкӀуэгъуэм и 17, 1864</b><em>Nusred-Bağrı</em> тырку кхъухьым цӀыху 470 исыжу щӀыӀум къыхудзащ. ЦӀыху 170 къаӀэпхъуащ, 300 хэкӀуэдащ.</li>
+      <li><b>1864–65 гъэ щӀымахуэ</b>ЦӀыху 15 000 хуэдиз Ӏуфэм къыщынащ. Лагерым и деж кхъэ зэхуэс къыщагъуэтащ.</li>
+      <li><b>ЩӀышылэм и 9, 1865</b>Генерал Ольшевскэм итхащ Ӏуфэм хьэдэ 1480-м нэс щыщӀэлъу.</li>
+    </ul>
+    <div class="facts"><h3>Лэжьыгъэр</h3><dl>
+      <dt>ЦӀэр</dt><dd>The Novorossiysk Catastrophe of 1864: Documenting a Humanitarian Crisis during the Circassian Exile</dd>
+      <dt>Авторыр</dt><dd>Виталий Штыбин</dd>
+      <dt>Къыщыдэкӏар</dt><dd><em>Peripheral Histories</em>, 2026 гъэм щэкӀуэгъуэм и 3, инджылызыбзэкӀэ</dd>
+      <dt>Архивыр</dt><dd>Грузием и Лъэпкъ архив, фонд 416</dd>
+    </dl></div>
+    <h2>Мыр щӀымыхьэнэшхуэр</h2>
+    <p>Мы бжыгъэхэр диаспорэм къыщӀэкӀакъым. Ахэр Урыс империем езым и бжыгъэщ, хэкурахуэр зезыгъэкӀуэкӀа офицерхэм ятхащ. Урысейм иджы «и фӀэфӀкӀэ гуэхьащ» жеӀэ; империем и тхылъхэм къагъэлъагъуэр Ӏуфэм ирахуа, щӀымахуэм къыщагъэна, минкӀэрэ щӀалъхьа цӀыхухэрщ.</p>
+
+    </div>
+<!-- ============================ RU ============================ -->
+    <div class="panel" id="lang-ru" lang="ru" hidden>
+    <p class="eyebrow">Исследования · Архивы</p>
+    <h1>Брошенные в Новороссийске, 1864</h1>
+    <p class="dek">Новое архивное исследование прослеживает судьбу черкесов, которые осенью 1864 года добрались до новороссийского берега слишком поздно, к последним кораблям. Сами российские документы фиксируют крушение с 300 погибшими и лагерные кладбища, где насчитали до 1480 тел.</p>
+    <p class="byline">Коллектив May21.org · 14 декабря 2026</p>
+
+    <div class="divider"></div>
+
+    <p>3 ноября 2026 года историк <strong>Виталий Штыбин</strong> опубликовал на исследовательском сайте <em>Peripheral Histories</em> небольшую работу «Новороссийская катастрофа 1864 года». Штыбин — аспирант Йенского университета имени Фридриха Шиллера и участник проекта <em>Europe and Circassia</em> под руководством Кембриджа, который вводит в оборот неизвестные документы о Черкесии из архивов Европы, Ближнего Востока и бывшей Российской империи.</p>
+    <p>Работа посвящена одной бухте и одному сезону: Новороссийску (по-черкесски — Цемез, ЦӀэмэз) осенью и зимой 1864 года, уже после официального окончания войны. Её источники — донесения и рапорты российской военной администрации Кавказа из <strong>Национального архива Грузии</strong> (фонд 416), ранее не использовавшиеся.</p>
+    <div class="figs">
+      <div><strong>14 180</strong><span>человек отправлено из Новороссийска в октябре–ноябре 1864</span></div>
+      <div><strong>~20 000</strong><span>прибыли на берег уже после прекращения навигации</span></div>
+      <div><strong>300</strong><span>погибли при крушении «Нусред-Багры»</span></div>
+      <div><strong>1480</strong><span>тел насчитано на лагерных кладбищах</span></div>
+    </div>
+    <h2>Что фиксируют документы</h2>
+    <ul class="timeline">
+      <li><b>Октябрь–ноябрь 1864</b>Генерал-майор Павел Бабич, глава переселенческой комиссии, вместе с османским агентом готовит до двадцати пароходов и парусных судов на Кюстенджи, Самсун и Трабзон. Уезжают 14 180 человек.</li>
+      <li><b>8 и 12 ноября</b>Пароходами отправляются сначала 2500, затем ещё 4000 человек. Затем норд-ост останавливает посадку до конца сезона.</li>
+      <li><b>17 ноября</b>Турецкое парусное судно «Нусред-Багры», с 12 ноября стоявшее с 470 пассажирами, срывается с якорей и выбрасывается на берег. Солдаты и горожане спасают 170 человек; 300 гибнут. Выжившим выдают по два рубля на еду и одежду.</li>
+      <li><b>Зима 1864–65</b>Около 15 000 беженцев остаются на побережье; их размещают по казачьим станицам на скудном пособии. Санитарная комиссия находит у временного лагеря на северной стороне бухты массовое кладбище с едва засыпанными могилами.</li>
+      <li><b>9 января 1865</b>Генерал-лейтенант Ольшевский доносит начальнику штаба Кавказской армии, что проверявший офицер обнаружил вдоль берега кладбища, где погребено до 1480 тел, и предлагает создать комиссию врачей, чтобы весной не началась эпидемия.</li>
+    </ul>
+    <p>Штыбин приводит и доклад генерала Евдокимова 1864 года: в нём испрашивается у казны около 100 000 рублей серебром на «переселение» и признаётся, что до того горцы в основном были предоставлены сами себе в организации отъезда.</p>
+    <div class="facts"><h3>Исследование</h3><dl>
+      <dt>Название</dt><dd>The Novorossiysk Catastrophe of 1864: Documenting a Humanitarian Crisis during the Circassian Exile</dd>
+      <dt>Автор</dt><dd>Виталий Штыбин (Йенский университет имени Фридриха Шиллера)</dd>
+      <dt>Публикация</dt><dd><em>Peripheral Histories</em>, 3 ноября 2026, на английском</dd>
+      <dt>Архив</dt><dd>Национальный архив Грузии, Центральный исторический архив, фонд 416, опись 3</dd>
+      <dt>Доступ</dt><dd>Бесплатно онлайн</dd>
+    </dl></div>
+    <h2>Два вида свидетельств</h2>
+    <p>Штыбин сопоставляет казённые ведомости с тем, что помнят черкесские семьи: капитаны, бравшие плату с головы, лодки на сорок–шестьдесят человек, куда сажали триста, крушения и утопленники. Архив подтверждает масштаб, семейная память возвращает погибшим имена. Более полное использование устных свидетельств автор называет следующим этапом исследования.</p>
+    <h2>Почему это важно</h2>
+    <p>Эти цифры получены не от диаспоры и не от активистов. Это подсчёты самой Российской империи, сделанные офицерами, которые проводили выселение, — об одной бухте за один сезон. Новороссийск был лишь одним из нескольких пунктов отправки на побережье. Вывод Штыбина: документы показывают империю, которая аккуратно считала людей и мало заботилась о них.</p>
+    <p>Именно поэтому такие документы важны для вопроса о признании. Сегодняшний официальный российский нарратив говорит о «добровольном вхождении» и общей истории. Собственная переписка империи описывает людей, согнанных к берегу, оставленных там на всю зиму и похороненных тысячами.</p>
+
+    </div>
+<!-- ============================ DE ============================ -->
+    <div class="panel" id="lang-de" lang="de" hidden>
+    <p class="eyebrow">Forschung · Archive</p>
+    <h1>Gestrandet in Noworossijsk, 1864</h1>
+    <p class="dek">Eine neue Archivstudie verfolgt die Tscherkessen, die im Herbst 1864 die Küste von Noworossijsk zu spät für die letzten Schiffe erreichten. Die russischen Akten selbst verzeichnen einen Schiffbruch mit 300 Toten und Lagerfriedhöfe mit bis zu 1.480 Leichen.</p>
+    <p class="byline">May21.org-Kollektiv · 14. Dezember 2026</p>
+
+    <div class="divider"></div>
+
+    <p>Am 3. November 2026 veröffentlichte der Historiker <strong>Vitalii Shtybin</strong> auf der Forschungsseite <em>Peripheral Histories</em> die kurze Studie „The Novorossiysk Catastrophe of 1864“. Shtybin ist Doktorand an der Friedrich-Schiller-Universität Jena und Mitarbeiter von <em>Europe and Circassia</em>, einem von Cambridge geleiteten Projekt, das bislang unbekannte Dokumente über Tscherkessien aus Archiven in Europa, dem Nahen Osten und dem ehemaligen Russischen Reich zugänglich macht.</p>
+    <p>Die Studie nimmt eine Bucht und eine Jahreszeit in den Blick: Noworossijsk (tscherkessisch Tsemez) im Herbst und Winter 1864, nach dem offiziellen Kriegsende. Ihre Quellen sind Berichte und Depeschen der russischen Militärverwaltung des Kaukasus im <strong>Nationalarchiv Georgiens</strong> (Fonds 416), die bisher nicht ausgewertet wurden.</p>
+    <div class="figs">
+      <div><strong>14.180</strong><span>Menschen von Noworossijsk verschifft, Oktober–November 1864</span></div>
+      <div><strong>~20.000</strong><span>weitere, die nach Ende der Schifffahrt die Küste erreichten</span></div>
+      <div><strong>300</strong><span>Tote beim Untergang der <em>Nusred-Bağrı</em></span></div>
+      <div><strong>1.480</strong><span>gezählte Leichen auf den Lagerfriedhöfen</span></div>
+    </div>
+    <h2>Was die Akten festhalten</h2>
+    <ul class="timeline">
+      <li><b>Oktober–November 1864</b>Generalmajor Pawel Babitsch, Leiter der Umsiedlungskommission, stellt mit einem osmanischen Beauftragten bis zu zwanzig Dampf- und Segelschiffe nach Constanța, Samsun und Trabzon bereit. 14.180 Menschen fahren ab.</li>
+      <li><b>8. und 12. November</b>Erst 2.500, dann weitere 4.000 Menschen verlassen die Küste per Dampfer. Danach stoppt ein Nordoststurm das Einschiffen für den Rest der Saison.</li>
+      <li><b>17. November</b>Das türkische Segelschiff <em>Nusred-Bağrı</em>, seit dem 12. mit 470 Menschen an Bord vor Anker, reißt sich los und wird an Land geworfen. Soldaten und Einwohner retten 170; 300 sterben. Die Überlebenden erhalten je zwei Rubel für Essen und Kleidung.</li>
+      <li><b>Winter 1864/65</b>Rund 15.000 Geflüchtete bleiben an der Küste und werden mit geringen Beihilfen in Kosakensiedlungen untergebracht. Eine Sanitätskommission findet an einem behelfsmäßigen Lager auf der Nordseite der Bucht ein Massengräberfeld, die Gräber kaum bedeckt.</li>
+      <li><b>9. Januar 1865</b>Generalleutnant Olschewski meldet dem Stabschef der Kaukasusarmee, ein Kontrolloffizier habe entlang der Küste Friedhöfe mit bis zu 1.480 Leichen gefunden, und schlägt eine Ärztekommission vor, um eine Epidemie im Frühjahr zu verhindern.</li>
+    </ul>
+    <p>Shtybin zitiert auch General Jewdokimows Bericht von 1864, der bei der Staatskasse rund 100.000 Silberrubel für die „Umsiedlung“ beantragte und einräumte, dass die Bergbewohner ihren Aufbruch bis dahin weitgehend selbst organisieren mussten.</p>
+    <div class="facts"><h3>Die Studie</h3><dl>
+      <dt>Titel</dt><dd>The Novorossiysk Catastrophe of 1864: Documenting a Humanitarian Crisis during the Circassian Exile</dd>
+      <dt>Autor</dt><dd>Vitalii Shtybin (Friedrich-Schiller-Universität Jena)</dd>
+      <dt>Erschienen</dt><dd><em>Peripheral Histories</em>, 3. November 2026, auf Englisch</dd>
+      <dt>Archiv</dt><dd>Nationalarchiv Georgiens, Zentrales Historisches Archiv, Fonds 416, Verzeichnis 3</dd>
+      <dt>Zugang</dt><dd>Frei online lesbar</dd>
+    </dl></div>
+    <h2>Zwei Arten von Zeugnissen</h2>
+    <p>Shtybin stellt die Listen der Beamten neben das, was tscherkessische Familien erinnern: Kapitäne, die pro Kopf bezahlt wurden, Boote für vierzig oder sechzig Menschen mit dreihundert an Bord, Schiffbrüche und Ertrunkene. Das Archiv bestätigt das Ausmaß; die Familienerinnerung gibt den Toten ihre Namen zurück. Die stärkere Einbeziehung mündlicher Zeugnisse nennt er den nächsten Schritt der Forschung.</p>
+    <h2>Warum das wichtig ist</h2>
+    <p>Diese Zahlen stammen nicht aus der Diaspora oder von Aktivisten. Es sind die eigenen Zählungen des Russischen Reiches, aufgeschrieben von den Offizieren, die die Deportation durchführten, über eine einzige Bucht in einer einzigen Saison. Noworossijsk war nur einer von mehreren Abfahrtsorten an der Küste. Shtybins Befund: Die Akten zeigen ein Imperium, das genau zählte und sich wenig um die Gezählten kümmerte.</p>
+    <p>Darum sind solche Dokumente für die Frage der Anerkennung wichtig. Das heutige offizielle russische Narrativ spricht vom „freiwilligen Anschluss“ und einer gemeinsamen Geschichte. Die eigene Korrespondenz des Reiches beschreibt Menschen, die an die Küste getrieben, dort den Winter über zurückgelassen und zu Tausenden begraben wurden.</p>
+
+    </div>
+<!-- ============================ AR ============================ -->
+    <div class="panel" id="lang-ar" lang="ar" dir="rtl" hidden>
+    <p class="eyebrow">أبحاث · أرشيف</p>
+    <h1>عالقون في نوفوروسيسك، 1864</h1>
+    <p class="dek">تتتبّع دراسة أرشيفية جديدة الشركس الذين بلغوا ساحل نوفوروسيسك في خريف 1864 بعد فوات آخر السفن. وتسجّل الملفات الروسية نفسها غرق سفينة مات فيه 300 شخص، ومقابر مخيمات ضمّت ما يصل إلى 1480 جثة.</p>
+    <p class="byline">مجموعة May21.org · 14 كانون الأول/ديسمبر 2026</p>
+
+    <div class="divider"></div>
+
+    <p>في 3 تشرين الثاني/نوفمبر 2026 نشر المؤرخ <strong>فيتالي شتيبين</strong> دراسة قصيرة بعنوان «كارثة نوفوروسيسك عام 1864» على موقع <em>Peripheral Histories</em> البحثي. وشتيبين مرشّح للدكتوراه في جامعة فريدريش شيلر في يينا، ومساهم في مشروع <em>Europe and Circassia</em> الذي تقوده جامعة كامبريدج لنشر وثائق مجهولة عن شركيسيا من أرشيفات أوروبا والشرق الأوسط والإمبراطورية الروسية السابقة.</p>
+    <p>تتناول الدراسة خليجًا واحدًا وموسمًا واحدًا: نوفوروسيسك (واسمها بالشركسية تسيميز) في خريف 1864 وشتائه، بعد الإعلان الرسمي عن انتهاء الحرب. ومصادرها تقارير ومراسلات الإدارة العسكرية الروسية في القوقاز المحفوظة في <strong>الأرشيف الوطني الجورجي</strong> (الصندوق 416)، ولم تُستخدم من قبل.</p>
+    <div class="figs">
+      <div><strong>14180</strong><span>شخصًا نُقلوا بحرًا من نوفوروسيسك في تشرين الأول–الثاني 1864</span></div>
+      <div><strong>~20000</strong><span>وصلوا إلى الساحل بعد توقف الإبحار</span></div>
+      <div><strong>300</strong><span>قتيل في غرق السفينة Nusred-Bağrı</span></div>
+      <div><strong>1480</strong><span>جثة أُحصيت في مقابر المخيمات</span></div>
+    </div>
+    <h2>ما تسجّله الملفات</h2>
+    <ul class="timeline">
+      <li><b>تشرين الأول–الثاني 1864</b>يجهّز اللواء بافيل بابيتش، رئيس لجنة التوطين، مع وكيل عثماني ما يصل إلى عشرين سفينة بخارية وشراعية إلى كونستانتسا وسامسون وطرابزون. يغادر 14180 شخصًا.</li>
+      <li><b>8 و12 تشرين الثاني</b>يغادر 2500 ثم 4000 آخرون على متن البواخر. ثم توقف عاصفة شمالية شرقية الصعود إلى السفن لبقية الموسم.</li>
+      <li><b>17 تشرين الثاني</b>تنقطع حبال السفينة الشراعية التركية Nusred-Bağrı، الراسية منذ يوم 12 وعلى متنها 470 شخصًا، فتُقذف إلى الشاطئ. ينتشل الجنود وأهل البلدة 170 شخصًا، ويموت 300. ويُعطى كل ناجٍ روبلين للطعام والكساء.</li>
+      <li><b>شتاء 1864–1865</b>يبقى نحو 15000 لاجئ على الساحل ويُنقلون إلى قرى القوزاق بمعونات زهيدة. وتعثر لجنة صحية عند مخيم مؤقت على الجانب الشمالي من الخليج على مقبرة جماعية بالكاد غُطّيت قبورها.</li>
+      <li><b>9 كانون الثاني 1865</b>يبلغ الفريق أولشيفسكي رئيسَ أركان جيش القوقاز بأن ضابطًا مفتشًا وجد على امتداد الساحل مقابر تضم ما يصل إلى 1480 جثة، ويقترح لجنة من الأطباء لمنع تفشّي وباء في الربيع.</li>
+    </ul>
+    <p>ويستشهد شتيبين أيضًا بتقرير الجنرال يفدوكيموف لعام 1864، الذي طلب من الخزينة نحو 100000 روبل فضي لـ«التوطين»، وأقرّ بأن سكان الجبال تُركوا حتى ذلك الحين لتنظيم رحيلهم بأنفسهم إلى حدّ بعيد.</p>
+    <div class="facts"><h3>الدراسة</h3><dl>
+      <dt>العنوان</dt><dd>The Novorossiysk Catastrophe of 1864: Documenting a Humanitarian Crisis during the Circassian Exile</dd>
+      <dt>المؤلف</dt><dd>فيتالي شتيبين (جامعة فريدريش شيلر في يينا)</dd>
+      <dt>النشر</dt><dd>Peripheral Histories، 3 تشرين الثاني/نوفمبر 2026، بالإنجليزية</dd>
+      <dt>الأرشيف</dt><dd>الأرشيف الوطني الجورجي، الأرشيف التاريخي المركزي، الصندوق 416، القائمة 3</dd>
+      <dt>الوصول</dt><dd>متاحة مجانًا على الإنترنت</dd>
+    </dl></div>
+    <h2>نوعان من الشهادة</h2>
+    <p>يضع شتيبين دفاتر الموظفين إلى جانب ما تتذكره العائلات الشركسية: قباطنة يتقاضون أجرهم عن كل رأس، وقوارب تتسع لأربعين أو ستين شخصًا حُمّل عليها ثلاثمئة، وسفن غرقت وأناس غرقوا. الأرشيف يؤكد الحجم، وذاكرة العائلات تعيد إلى الموتى أسماءهم. ويرى الكاتب أن التوسع في استخدام الشهادات الشفوية هو المرحلة التالية من البحث.</p>
+    <h2>لماذا يهمّ ذلك</h2>
+    <p>هذه الأرقام لم تأتِ من الشتات ولا من الناشطين، بل هي إحصاءات الإمبراطورية الروسية نفسها، دوّنها الضباط الذين نفّذوا التهجير، عن خليج واحد في موسم واحد. ولم تكن نوفوروسيسك سوى واحدة من عدة نقاط إبحار على الساحل. وخلاصة شتيبين أن الملفات تكشف إمبراطورية تُحصي الناس بدقة ولا تكترث بهم كثيرًا.</p>
+    <p>ولهذا تهمّ مثل هذه الوثائق في مسألة الاعتراف. فالرواية الرسمية الروسية اليوم تتحدث عن «انضمام طوعي» وتاريخ مشترك، بينما تصف مراسلات الإمبراطورية نفسها أناسًا سيقوا إلى الساحل وتُركوا فيه طوال الشتاء ودُفنوا بالآلاف.</p>
+
+    </div>
+<!-- ============================ ADY ============================ -->
+    <div class="panel" id="lang-ady" lang="ady" hidden>
+    <p class="eyebrow">ШӀэныгъэ · Архив</p>
+    <h1>ЦӀэмэз щыкъэнагъэхэр, 1864</h1>
+    <p class="dek">Архив лэжьыгъэ кӀэм 1864-рэ илъэсым ибжыхьэ ЦӀэмэз Ӏушъо кхъухь кӀэужхэм анэмысэу нэсыгъэ адыгэхэм ягъогу къегъэлъагъо. Урыс тхылъхэм ежьхэм атхыгъ: кхъухьэу кӀодыгъэм нэбгырэ 300 хэкӀодагъ, лагерьхэм якъэхэм хьадэ 1480-м нэс ачӀалъхьагъ.</p>
+    <p class="byline">May21.org · 2026-рэ илъэсым тыгъэгъазэм и 14</p>
+
+    <div class="divider"></div>
+
+    <p>2026-рэ илъэсым шэкӀогъум и 3-м тарихълэжьэу <strong>Виталий Штыбин</strong> <em>Peripheral Histories</em> сайтым тхыгъэ кӀэкӀэу «1864-рэ илъэсым ЦӀэмэз къыщыхъугъэ тхьамыкӀагъор» къыщыхиутыгъ. Штыбин Йенэ дэт Фридрих Шиллер ыцӀэ зыхьырэ университетым щеджэ, Кембридж ипащэныгъэкӀэ кӀорэ <em>Europe and Circassia</em> проектым хэлажьэ.</p>
+    <p>Лэжьыгъэр зыфэгъэхьыгъэр Ӏушъо закъорэ уахътэ закъорэ: заор аухыгъэу къаӀуагъэ ужым, 1864-рэ илъэсым ибжыхьэрэ икӀымафэрэ ЦӀэмэз (Новороссийск). Ащ ылъапсэр <strong>Грузием и Лъэпкъ архив</strong> (фонд 416) чӀэлъ, мыгъэфедагъэхэу урыс дзэ тхылъхэр ары.</p>
+    <div class="figs">
+      <div><strong>14 180</strong><span>ЦӀэмэз кхъухькӀэ агъэкӀогъэ нэбгырэ, 1864-рэ илъэсым чъэпыогъу–шэкӀогъу</span></div>
+      <div><strong>~20 000</strong><span>кхъухьхэр зыуцугъэхэ ужым Ӏушъом нэсыгъэхэр</span></div>
+      <div><strong>300</strong><span><em>Nusred-Bağrı</em> кхъухьэр зыкӀодым хэкӀодагъэхэр</span></div>
+      <div><strong>1480</strong><span>лагерьхэм якъэхэм ачӀалъхьэгъэ хьадэхэр</span></div>
+    </div>
+    <h2>Тхылъхэм итыр</h2>
+    <ul class="timeline">
+      <li><b>ШэкӀогъум и 17, 1864</b><em>Nusred-Bağrı</em> тырку кхъухьэу нэбгырэ 470 зитыр нэпкъым къырадзагъ. Нэбгырэ 170-рэ къаухъумагъ, 300 хэкӀодагъ.</li>
+      <li><b>1864–65-рэ илъэс кӀымафэ</b>Нэбгырэ 15 000 фэдиз Ӏушъом къыщынагъ. Лагерым дэжь къэ зэхэт къыщагъотыгъ.</li>
+      <li><b>Щылэм и 9, 1865</b>Генерал Ольшевскэм ытхыгъ Ӏушъом хьадэ 1480-м нэс щычӀэлъэу.</li>
+    </ul>
+    <div class="facts"><h3>Лэжьыгъэр</h3><dl>
+      <dt>ЫцӀэр</dt><dd>The Novorossiysk Catastrophe of 1864: Documenting a Humanitarian Crisis during the Circassian Exile</dd>
+      <dt>Авторыр</dt><dd>Виталий Штыбин</dd>
+      <dt>Къызыдэкӏыгъэр</dt><dd><em>Peripheral Histories</em>, 2026-рэ илъэсым шэкӀогъум и 3, инджылызыбзэкӀэ</dd>
+      <dt>Архивыр</dt><dd>Грузием и Лъэпкъ архив, фонд 416</dd>
+    </dl></div>
+    <h2>Мыщ мэхьанэшхо зыкӀиӀэр</h2>
+    <p>Мы пчъагъэхэр диаспорэм къыкӀыгъэхэп. Ахэр Урыс империем ежь ипчъагъэх, хэкум рафыжьыныр зезыщагъэ офицерхэм атхыгъ. Урысыем джы «ышӀоигъоу хэхьагъ» еӀо; империем итхылъхэм къагъэлъагъорэр Ӏушъом рафыгъэхэу, кӀымафэм къыщагъэнагъэхэу, минкӀэ ачӀалъхьэгъэ цӀыфхэр ары.</p>
+
+    </div>
+
+    <section class="refs">
+      <h2 id="refs-title">Sources</h2>
+      <ol>
+        <li>Vitalii Shtybin, “The Novorossiysk Catastrophe of 1864: Documenting a Humanitarian Crisis during the Circassian Exile”, <em>Peripheral Histories</em>, 3 Nov 2026. <a href="https://www.peripheralhistories.co.uk/post/the-novorossiysk-catastrophe-of-1864documenting-a-humanitarian-crisis-during-the-circassian-exile" target="_blank" rel="noopener">peripheralhistories.co.uk</a>.</li>
+        <li><em>Circassia and Europe</em> (book series), ed. Azamat Kumykov, Khatuna Gvaradze and Hubertus Jahn, De Gruyter Brill, 2022–. <a href="https://www.degruyterbrill.com/serial/cae-b/html" target="_blank" rel="noopener">degruyterbrill.com</a>.</li>
+        <li>Vladimir Hamed-Troyansky, <em>Empire of Refugees: North Caucasian Muslims and the Late Ottoman State</em>, Stanford University Press, 2024.</li>
+      </ol>
+    </section>
+  </article>
+
+  <footer id="foot">© 2026 May21.org</footer>
+
+  <script>
+    var LANGS = ["en", "tr", "kbd", "ru", "de", "ar", "ady"];
+    var UI = {"en": ["← Library", "Reader view", "Standard view", "Sources", "© 2026 May21.org"], "tr": ["← Kütüphane", "Okuma görünümü", "Standart görünüm", "Kaynaklar", "© 2026 May21.org"], "kbd": ["← Тхылъхэр", "Еджэн", "Хабзэм тету", "Тхылъхэр", "© 2026 May21.org"], "ru": ["← Библиотека", "Режим чтения", "Обычный вид", "Источники", "© 2026 May21.org"], "de": ["← Bibliothek", "Leseansicht", "Standardansicht", "Quellen", "© 2026 May21.org"], "ar": ["→ المكتبة", "وضع القراءة", "العرض العادي", "المصادر", "© 2026 May21.org"], "ady": ["← Тхылъхэр", "Еджэн", "Шапхъэм тетэу", "Тхылъхэр", "© 2026 May21.org"]};
+    var TITLE = {"en": "Stranded at Novorossiysk, 1864", "tr": "Novorossiysk'te Mahsur, 1864", "kbd": "ЦӀэмэз къыщынэжахэр, 1864", "ru": "Брошенные в Новороссийске, 1864", "de": "Gestrandet in Noworossijsk, 1864", "ar": "عالقون في نوفوروسيسك، 1864", "ady": "ЦӀэмэз щыкъэнагъэхэр, 1864"};
+
+    var params = new URLSearchParams(location.search);
+    var reader = params.get('view') === 'reader';
+    if (reader) document.body.classList.add('reader');
+    function link(lang, readerOn) {
+      return location.pathname + '?lang=' + lang + (readerOn ? '&view=reader' : '');
+    }
+    function show(lang) {
+      if (LANGS.indexOf(lang) < 0) lang = 'en';
+      document.querySelectorAll('.panel').forEach(function (p) { p.hidden = p.id !== 'lang-' + lang; });
+      document.querySelectorAll('.tabs button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.lang === lang); });
+      document.documentElement.lang = lang;
+      var u = UI[lang];
+      document.getElementById('lib-link').textContent = u[0];
+      var t = document.getElementById('reader-toggle');
+      t.textContent = reader ? u[2] : u[1];
+      t.href = link(lang, !reader);
+      document.getElementById('refs-title').textContent = u[3];
+      document.getElementById('foot').textContent = u[4];
+      document.title = TITLE[lang] + ' · May21.org';
+      try { history.replaceState(null, '', link(lang, reader) + location.hash); } catch (e) {}
+    }
+    document.querySelectorAll('.tabs button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        show(b.dataset.lang);
+        try { localStorage.setItem('may21_lang', b.dataset.lang); } catch (e) {}
+      });
+    });
+    (function () {
+      var q = params.get('lang');
+      if (q) return show(q);
+      var saved = null;
+      try { saved = localStorage.getItem('may21_lang'); } catch (e) {}
+      if (saved && LANGS.indexOf(saved) >= 0) return show(saved);
+      var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+      for (var i = 0; i < prefs.length; i++) {
+        var c = String(prefs[i]).toLowerCase().split('-')[0];
+        if (LANGS.indexOf(c) >= 0) return show(c);
+      }
+      show('en');
+    })();
+  </script>
+  <script data-goatcounter="https://may21.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="../assets/share.js" defer></script>
+</body>
+</html>

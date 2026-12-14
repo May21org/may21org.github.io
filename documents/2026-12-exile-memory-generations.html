@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How the Exile Is Remembered · May21.org</title>
+  <meta name="description" content="Gülnur Demirci&#x27;s essay on how Circassians in Türkiye have remembered and reframed the 1860s exile across generations — from hijra to &#x27;reunion with kin&#x27;. In English, Turkish, Russian, German, Arabic and Circassian." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Arabic:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --black:#0a0a0a; --off-black:#111; --charcoal:#1c1c1c; --dim:#2a2a2a; --mid:#444;
+      --muted:#888; --smoke:#bbb; --white:#f0ede8; --accent:#c8382a; --accent2:#d47c2b;
+      --line:rgba(255,255,255,0.08);
+      --font-display:'Bebas Neue',sans-serif; --font-body:'DM Sans',sans-serif; --font-mono:'DM Mono',monospace;
+      --bg:var(--black); --fg:var(--white); --soft:var(--smoke);
+    }
+    *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--fg); font-family:var(--font-body); font-weight:300; line-height:1.75; }
+    a { color:var(--accent2); }
+    img { display:block; max-width:100%; }
+
+    .top { padding:18px 24px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    .top a { text-decoration:none; color:var(--fg); }
+    .logo { font-family:var(--font-display); font-size:1.5rem; letter-spacing:0.06em; }
+    .logo span { color:var(--accent); }
+    .top-links { display:flex; gap:20px; font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.12em; text-transform:uppercase; }
+    .top-links a { color:var(--muted); }
+    .top-links a:hover { color:var(--accent2); }
+
+    article { max-width:760px; margin:0 auto; padding:64px 24px 96px; }
+    .eyebrow { font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--accent); margin-bottom:16px; }
+    h1 { font-family:var(--font-display); font-weight:400; font-size:clamp(2.6rem,8vw,4.6rem); line-height:0.95; letter-spacing:0.02em; }
+    .dek { margin-top:24px; font-size:1.15rem; color:var(--soft); border-left:2px solid var(--accent); padding-left:18px; }
+    .byline { margin-top:28px; font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+    .divider { width:48px; height:2px; background:var(--accent); margin:40px 0; }
+
+    article h2 { font-family:var(--font-display); font-weight:400; font-size:clamp(1.7rem,4vw,2.3rem); letter-spacing:0.03em; line-height:1.05; margin:56px 0 16px; }
+    article p { margin-bottom:20px; font-size:1.05rem; color:var(--soft); }
+    article p strong { color:var(--fg); font-weight:500; }
+    article ul { margin:0 0 24px 20px; color:var(--soft); }
+    article li { margin-bottom:10px; }
+
+    .timeline { list-style:none; margin:24px 0 32px !important; border-left:1px solid var(--dim); }
+    .timeline li { position:relative; padding:0 0 18px 22px; margin:0; }
+    .timeline li::before { content:''; position:absolute; left:-5px; top:9px; width:9px; height:9px; background:var(--accent); border-radius:50%; }
+    .timeline b { display:block; font-family:var(--font-mono); font-weight:400; font-size:0.72rem; letter-spacing:0.08em; color:var(--accent2); text-transform:uppercase; }
+
+    .figs { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin:32px 0; }
+    .figs div { background:var(--charcoal); border:1px solid var(--dim); padding:18px; }
+    .figs strong { display:block; font-family:var(--font-display); font-weight:400; font-size:2.6rem; line-height:1; color:var(--accent); }
+    .figs span { font-size:0.88rem; color:var(--soft); }
+
+    .facts { background:var(--charcoal); border:1px solid var(--dim); padding:24px 26px; margin:32px 0; font-size:0.95rem; }
+    .facts h3 { font-family:var(--font-mono); font-weight:400; font-size:0.7rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--accent); margin-bottom:12px; }
+    .facts dl { display:grid; grid-template-columns:170px 1fr; gap:8px 16px; color:var(--soft); }
+    .facts dt { font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.06em; color:var(--muted); text-transform:uppercase; padding-top:3px; }
+    .facts dd { overflow-wrap:anywhere; }
+
+    .refs { margin-top:64px; padding-top:24px; border-top:1px solid var(--line); }
+    .refs h2 { margin-top:0; }
+    .refs ol { margin-left:20px; font-size:0.9rem; color:var(--soft); }
+    .refs li { margin-bottom:10px; }
+
+    footer { padding:32px 24px; border-top:1px solid var(--line); font-family:var(--font-mono); font-size:0.65rem; letter-spacing:0.1em; color:var(--muted); text-align:center; }
+
+    body.reader { --bg:#f7f4ee; --fg:#1a1a1a; --soft:#2b2b2b; --muted:#6b6b6b; --charcoal:#ece7de; --dim:#d9d2c6; --line:rgba(0,0,0,0.1); }
+    body.reader article p, body.reader article li, body.reader .dek { font-family:'Source Serif 4',Georgia,serif; font-size:1.12rem; }
+    body.reader a { color:#9a2a1f; }
+
+    @media (max-width:640px) {
+      article { padding:40px 16px 72px; }
+      .facts dl { grid-template-columns:1fr; gap:2px 0; }
+      .facts dd { margin-bottom:10px; }
+    }
+
+    .top-right { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+    .tabs { display:flex; flex-wrap:wrap; gap:4px; }
+    .tabs button { background:transparent; border:1px solid var(--mid); color:var(--muted); font-family:var(--font-mono); font-size:0.66rem; letter-spacing:0.1em; padding:5px 9px; cursor:pointer; min-height:32px; }
+    .tabs button:hover { border-color:var(--soft); color:var(--fg); }
+    .tabs button[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
+    [dir="rtl"] { font-family:'Noto Sans Arabic',var(--font-body); }
+    [dir="rtl"] .dek { border-left:none; border-right:2px solid var(--accent); padding-left:0; padding-right:18px; }
+    [dir="rtl"] ul { margin:0 20px 24px 0; }
+    [dir="rtl"] .timeline { border-left:none; border-right:1px solid var(--dim); }
+    [dir="rtl"] .timeline li { padding:0 22px 18px 0; }
+    [dir="rtl"] .timeline li::before { left:auto; right:-5px; }
+    [dir="rtl"] .eyebrow, [dir="rtl"] .byline, [dir="rtl"] .facts dt, [dir="rtl"] .timeline b { letter-spacing:0; }
+    [dir="rtl"] h1, [dir="rtl"] h2 { font-family:'Noto Sans Arabic',sans-serif; font-weight:500; letter-spacing:0; line-height:1.3; }
+    [dir="rtl"] h1 { font-size:clamp(2.2rem,6vw,3.4rem); }
+    [dir="rtl"] article p, [dir="rtl"] article li { font-size:1.12rem; line-height:2; }
+    body.reader [dir="rtl"] article p, body.reader [dir="rtl"] p, body.reader [dir="rtl"] li { font-family:'Noto Sans Arabic',sans-serif; }
+  </style>
+  <meta property="og:site_name" content="May21.org" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="How the Exile Is Remembered" />
+  <meta property="og:description" content="Gülnur Demirci&#x27;s essay on how Circassians in Türkiye have remembered and reframed the 1860s exile across generations — from hijra to &#x27;reunion with kin&#x27;. In English, Turkish, Russian, German, Arabic and Circassian." />
+  <meta property="og:url" content="https://may21.org/documents/2026-12-exile-memory-generations.html" />
+  <meta property="og:image" content="https://may21.org/img/may21-logo.png" />
+  <meta name="twitter:card" content="summary" />
+</head>
+<body>
+  <header class="top">
+    <a href="../index.html" class="logo">May21<span>.</span>org</a>
+    <div class="top-right">
+      <nav class="tabs" aria-label="Language"><button type="button" data-lang="en" title="English">EN</button><button type="button" data-lang="tr" title="Türkçe">TR</button><button type="button" data-lang="kbd" title="Адыгэбзэ (Къэбэрдей)">КАБ</button><button type="button" data-lang="ru" title="Русский">РУС</button><button type="button" data-lang="de" title="Deutsch">DE</button><button type="button" data-lang="ar" title="العربية">عر</button><button type="button" data-lang="ady" title="Адыгабзэ">АДЫ</button></nav>
+      <nav class="top-links">
+        <a href="../library.html" id="lib-link">← Library</a>
+        <a href="?view=reader" id="reader-toggle">Reader view</a>
+      </nav>
+    </div>
+  </header>
+
+  <article>
+<!-- ============================ EN ============================ -->
+    <div class="panel" id="lang-en" lang="en" hidden>
+    <p class="eyebrow">Research · Memory</p>
+    <h1>How the Exile Is Remembered</h1>
+    <p class="dek">A Berlin research blog has published an essay by Gülnur Demirci on how Circassians in Türkiye have told, retold and reshaped the story of the 1860s across generations, and on the frames that made it hard to call it what it was.</p>
+    <p class="byline">May21.org Collective · 14 December 2026</p>
+
+    <div class="divider"></div>
+
+    <p>On 27 October 2026 <em>TRAFO</em>, the research blog of the Forum Transregionale Studien in Berlin, published “Memories of War and Migration: Transgenerational Narratives of the Circassian Exile” by <strong>Gülnur Demirci</strong>. Demirci is writing a doctoral thesis at Malmö University and the University of Groningen on how Circassian communities in Türkiye, Russia and Germany keep the memory of the forced migration and genocidal violence alive through the body: in dance, ritual and performance.</p>
+    <p>The essay does two things. It sets out the competing historical and political narratives about the Circassian displacement, starting with the question of what to call it. And it follows how Circassians in Türkiye, generation by generation, have interpreted, rebuilt and put to new use the memory of violence, coercion and expulsion.</p>
+    <h2>Three ways of telling it</h2>
+    <ul class="timeline">
+      <li><b>The 1860s</b>Alongside the experience of expulsion, the departure was also described as <em>hijra</em>: a religious migration to the lands of the Caliph, undertaken as a duty.</li>
+      <li><b>The Turkish Republic</b>In the new national framework, accounts of war and flight were recast as one chapter of the Turkish–Russian conflict. The migration was presented not as a forced expulsion but as a reunion with ethnic kin in Turkey.</li>
+      <li><b>Later generations</b>The essay traces how descendants have reworked these inherited stories, and how the memory of violence and coercion has resurfaced in what Circassians in Türkiye say and do today.</li>
+    </ul>
+    <div class="facts"><h3>The essay</h3><dl>
+      <dt>Title</dt><dd>Memories of War and Migration: Transgenerational Narratives of the Circassian Exile</dd>
+      <dt>Author</dt><dd>Gülnur Demirci (Malmö University / University of Groningen)</dd>
+      <dt>Published</dt><dd><em>TRAFO – Blog for Transregional Research</em>, Forum Transregionale Studien, 27 October 2026 (updated 9 November), in English</dd>
+      <dt>DOI</dt><dd>10.58079/170th</dd>
+      <dt>Access</dt><dd>Free to read online</dd>
+    </dl></div>
+    <h2>Our view</h2>
+    <p>The frames Demirci describes did real work. A religious migration is something people choose. A reunion with kin is a homecoming. Neither leaves room for the burned villages, the camps on the shore or the ships that went down. For generations, the story Circassians in Türkiye were allowed to tell in public was a story without a perpetrator.</p>
+    <p>That matters today, because a new frame of the same kind is being offered from Moscow. The language of “voluntary accession” and centuries spent “hand in hand with Russia” also removes the coercion from the story. Seeing how earlier frames were built, and how families quietly kept the other story alive, is the best answer to the next one.</p>
+
+    </div>
+<!-- ============================ TR ============================ -->
+    <div class="panel" id="lang-tr" lang="tr" hidden>
+    <p class="eyebrow">Araştırma · Bellek</p>
+    <h1>Sürgün Nasıl Hatırlanıyor</h1>
+    <p class="dek">Berlin merkezli bir araştırma blogu, Gülnur Demirci'nin Türkiye Çerkeslerinin 1860'ların hikâyesini kuşaktan kuşağa nasıl anlattığı, yeniden anlattığı ve dönüştürdüğü üzerine bir yazısını yayımladı. Yazı, olanı adıyla anmayı zorlaştıran çerçeveleri de ele alıyor.</p>
+    <p class="byline">May21.org Kolektifi · 14 Aralık 2026</p>
+
+    <div class="divider"></div>
+
+    <p>Berlin'deki Forum Transregionale Studien'in araştırma blogu <em>TRAFO</em>, 27 Ekim 2026'da <strong>Gülnur Demirci</strong>'nin “Memories of War and Migration: Transgenerational Narratives of the Circassian Exile” başlıklı yazısını yayımladı. Demirci, Malmö Üniversitesi ve Groningen Üniversitesi'nde, Türkiye, Rusya ve Almanya'daki Çerkes topluluklarının zorunlu göçün ve soykırımsal şiddetin belleğini dans, ritüel ve performans aracılığıyla, bedenle nasıl yaşattığı üzerine doktora tezi yazıyor.</p>
+    <p>Yazı iki şey yapıyor. Önce Çerkeslerin yerinden edilmesine dair birbiriyle yarışan tarihsel ve siyasi anlatıları, ona ne ad verileceği sorusundan başlayarak ortaya koyuyor. Ardından Türkiye Çerkeslerinin şiddet, zorlama ve sürgün belleğini kuşaktan kuşağa nasıl yorumladığını, yeniden kurduğunu ve yeni amaçlara uyarladığını izliyor.</p>
+    <h2>Anlatmanın üç yolu</h2>
+    <ul class="timeline">
+      <li><b>1860'lar</b>Sürgün deneyiminin yanı sıra göç, bir görev olarak Halife'nin topraklarına yapılan dinî bir göç, yani <em>hicret</em> olarak da tarif ediliyordu.</li>
+      <li><b>Türkiye Cumhuriyeti</b>Yeni ulusal çerçevede savaş ve kaçış anlatıları Türk–Rus çatışmasının bir bölümü olarak yeniden kuruldu. Göç, zorla sürülme olarak değil, Türkiye'deki soydaşlarla bir kavuşma olarak sunuldu.</li>
+      <li><b>Sonraki kuşaklar</b>Yazı, torunların devraldıkları bu hikâyeleri nasıl yeniden işlediğini ve şiddet ile zorlamanın belleğinin bugün Türkiye Çerkeslerinin söylediklerinde ve yaptıklarında nasıl yeniden ortaya çıktığını izliyor.</li>
+    </ul>
+    <div class="facts"><h3>Yazı</h3><dl>
+      <dt>Başlık</dt><dd>Memories of War and Migration: Transgenerational Narratives of the Circassian Exile</dd>
+      <dt>Yazar</dt><dd>Gülnur Demirci (Malmö Üniversitesi / Groningen Üniversitesi)</dd>
+      <dt>Yayın</dt><dd><em>TRAFO – Blog for Transregional Research</em>, Forum Transregionale Studien, 27 Ekim 2026 (güncelleme 9 Kasım), İngilizce</dd>
+      <dt>DOI</dt><dd>10.58079/170th</dd>
+      <dt>Erişim</dt><dd>Çevrim içi ücretsiz</dd>
+    </dl></div>
+    <h2>Bizim görüşümüz</h2>
+    <p>Demirci'nin anlattığı çerçeveler gerçek bir iş gördü. Dinî bir göç, insanların seçtiği bir şeydir. Soydaşlarla kavuşma ise bir eve dönüştür. İkisinde de yakılan köylere, kıyıdaki kamplara ve batan gemilere yer yoktur. Kuşaklar boyunca Türkiye Çerkeslerinin kamusal alanda anlatmasına izin verilen hikâye, faili olmayan bir hikâyeydi.</p>
+    <p>Bu bugün önemli, çünkü Moskova'dan aynı türden yeni bir çerçeve sunuluyor. “Gönüllü katılım” ve “yüzyıllar boyunca Rusya ile el ele” dili de zorlamayı hikâyeden çıkarıyor. Önceki çerçevelerin nasıl kurulduğunu ve ailelerin öteki hikâyeyi sessizce nasıl yaşattığını görmek, bir sonrakine verilecek en iyi cevaptır.</p>
+
+    </div>
+<!-- ============================ KBD ============================ -->
+    <div class="panel" id="lang-kbd" lang="kbd" hidden>
+    <p class="eyebrow">ЩӀэныгъэ · ГукъэкӀыж</p>
+    <h1>Хэкурахуэр зэрыщыгъупщэркъым</h1>
+    <p class="dek">Берлин дэт щӀэныгъэ блогым Гюльнур Демирджи и тхыгъэ трыдзащ: Тыркум щыпсэу адыгэхэм 1860 гъэхэм къахэхъуар щӀэблэ къэс зэраӀуэтэжар, зэрызэрахъуэкӀар.</p>
+    <p class="byline">May21.org · 2026 гъэм дыгъэгъазэм и 14</p>
+
+    <div class="divider"></div>
+
+    <p>2026 гъэм жэпуэгъуэм и 27-м Берлин дэт Forum Transregionale Studien и блог <em>TRAFO</em>-м <strong>Гюльнур Демирджи</strong> и тхыгъэ «Memories of War and Migration» трыдзащ. Демирджи Мальмё, Гронинген университетхэм диссертацэ щетх: Тыркум, Урысейм, Германием щыпсэу адыгэхэм хэкурахуэр къафэкӀэ, хабзэкӀэ зэрагу илъыр.</p>
+    <ul class="timeline">
+      <li><b>1860 гъэхэр</b>Хэкурахуэр <em>хьиджрэ</em> — дин Ӏуэху хуэдэу — къыщагъэлъагъуэ щыӀащ.</li>
+      <li><b>Тырку Республикэр</b>Ар «тыркухэмрэ урысхэмрэ я зауэм щыщ», «лъэпкъэгъухэм зэрахуэзэжа» хуэдэу къаӀуэтэжащ — хэкурахуэ хуэдэу къамыгъэлъагъуэу.</li>
+      <li><b>ЩӀэблэхэр</b>Къыкӏэлъыкӏуэ щӏэблэхэм а тхыдэхэр зэрызэрахъуэкӀар, лъыгъажэм и гукъэкӀыжыр иджыпсту зэрыкъэушыжыр.</li>
+    </ul>
+    <div class="facts"><h3>Тхыгъэр</h3><dl>
+      <dt>ЦӀэр</dt><dd>Memories of War and Migration: Transgenerational Narratives of the Circassian Exile</dd>
+      <dt>Авторыр</dt><dd>Гюльнур Демирджи</dd>
+      <dt>Къыщыдэкӏар</dt><dd><em>TRAFO</em>, 2026 гъэм жэпуэгъуэм и 27, инджылызыбзэкӀэ</dd>
+      <dt>DOI</dt><dd>10.58079/170th</dd>
+    </dl></div>
+    <h2>Ди еплъыкӀэр</h2>
+    <p>«Дин хьиджрэ», «лъэпкъэгъухэм яхуэзэжын» — а псалъэхэм зэрагъэса къуажэхэри, Ӏуфэм тет лагерхэри, кӀуэда кхъухьхэри хэткъым. Иджы Москва къыбгъэдэкӀ «и фӀэфӀкӀэ гуэхьащ» псалъэми а Ӏуэхур ещӀ: зыгъэгузэвар тхыдэм къыхех.</p>
+
+    </div>
+<!-- ============================ RU ============================ -->
+    <div class="panel" id="lang-ru" lang="ru" hidden>
+    <p class="eyebrow">Исследования · Память</p>
+    <h1>Как помнят изгнание</h1>
+    <p class="dek">Берлинский исследовательский блог опубликовал эссе Гюльнур Демирджи о том, как черкесы Турции из поколения в поколение рассказывали, пересказывали и переосмысляли историю 1860-х, и о рамках, мешавших назвать её своим именем.</p>
+    <p class="byline">Коллектив May21.org · 14 декабря 2026</p>
+
+    <div class="divider"></div>
+
+    <p>27 октября 2026 года <em>TRAFO</em>, исследовательский блог берлинского Forum Transregionale Studien, опубликовал эссе <strong>Гюльнур Демирджи</strong> «Memories of War and Migration: Transgenerational Narratives of the Circassian Exile». Демирджи пишет диссертацию в Университете Мальмё и Гронингенском университете о том, как черкесские общины Турции, России и Германии сохраняют память о вынужденной миграции и геноцидальном насилии через тело — в танце, обряде и перформансе.</p>
+    <p>Эссе делает две вещи. Оно излагает конкурирующие исторические и политические нарративы о черкесском изгнании, начиная с вопроса о том, как его называть. И прослеживает, как черкесы Турции из поколения в поколение интерпретировали, перестраивали и заново использовали память о насилии, принуждении и изгнании.</p>
+    <h2>Три способа рассказать</h2>
+    <ul class="timeline">
+      <li><b>1860-е</b>Наряду с опытом изгнания отъезд описывался и как <em>хиджра</em> — религиозное переселение в земли халифа, совершаемое как долг.</li>
+      <li><b>Турецкая Республика</b>В новой национальной рамке рассказы о войне и бегстве были переписаны как глава турецко-российского противостояния. Переселение представлялось не насильственным изгнанием, а воссоединением с соплеменниками в Турции.</li>
+      <li><b>Следующие поколения</b>Эссе показывает, как потомки перерабатывали унаследованные истории и как память о насилии и принуждении вновь проявляется в том, что черкесы Турции говорят и делают сегодня.</li>
+    </ul>
+    <div class="facts"><h3>Эссе</h3><dl>
+      <dt>Название</dt><dd>Memories of War and Migration: Transgenerational Narratives of the Circassian Exile</dd>
+      <dt>Автор</dt><dd>Гюльнур Демирджи (Университет Мальмё / Гронингенский университет)</dd>
+      <dt>Публикация</dt><dd><em>TRAFO – Blog for Transregional Research</em>, Forum Transregionale Studien, 27 октября 2026 (обновлено 9 ноября), на английском</dd>
+      <dt>DOI</dt><dd>10.58079/170th</dd>
+      <dt>Доступ</dt><dd>Бесплатно онлайн</dd>
+    </dl></div>
+    <h2>Наш взгляд</h2>
+    <p>Рамки, которые описывает Демирджи, выполняли реальную работу. Религиозное переселение — это выбор. Воссоединение с соплеменниками — возвращение домой. Ни в одной из них нет места сожжённым аулам, лагерям на берегу и затонувшим судам. Поколениями история, которую черкесам Турции позволялось рассказывать публично, была историей без виновника.</p>
+    <p>Это важно сегодня, потому что из Москвы предлагается новая рамка того же рода. Язык «добровольного вхождения» и веков «рука об руку с Россией» тоже вычёркивает из истории принуждение. Понимать, как строились прежние рамки и как семьи тихо хранили другую историю, — лучший ответ на следующую.</p>
+
+    </div>
+<!-- ============================ DE ============================ -->
+    <div class="panel" id="lang-de" lang="de" hidden>
+    <p class="eyebrow">Forschung · Erinnerung</p>
+    <h1>Wie an das Exil erinnert wird</h1>
+    <p class="dek">Ein Berliner Forschungsblog hat einen Essay von Gülnur Demirci veröffentlicht: wie Tscherkessen in der Türkei die Geschichte der 1860er-Jahre über Generationen erzählt, weitererzählt und umgedeutet haben – und welche Deutungsrahmen es schwer machten, sie beim Namen zu nennen.</p>
+    <p class="byline">May21.org-Kollektiv · 14. Dezember 2026</p>
+
+    <div class="divider"></div>
+
+    <p>Am 27. Oktober 2026 veröffentlichte <em>TRAFO</em>, der Forschungsblog des Berliner Forum Transregionale Studien, den Essay „Memories of War and Migration: Transgenerational Narratives of the Circassian Exile“ von <strong>Gülnur Demirci</strong>. Demirci schreibt an der Universität Malmö und der Universität Groningen eine Doktorarbeit darüber, wie tscherkessische Gemeinschaften in der Türkei, Russland und Deutschland die Erinnerung an Zwangsmigration und genozidale Gewalt mit dem Körper wachhalten: in Tanz, Ritual und Performance.</p>
+    <p>Der Essay leistet zweierlei. Er stellt die konkurrierenden historischen und politischen Erzählungen über die Vertreibung der Tscherkessen dar, beginnend mit der Frage, wie man sie nennen soll. Und er verfolgt, wie Tscherkessen in der Türkei die Erinnerung an Gewalt, Zwang und Vertreibung von Generation zu Generation gedeutet, neu aufgebaut und für neue Zwecke genutzt haben.</p>
+    <h2>Drei Arten, es zu erzählen</h2>
+    <ul class="timeline">
+      <li><b>Die 1860er-Jahre</b>Neben der Erfahrung der Vertreibung wurde der Aufbruch auch als <em>Hidschra</em> beschrieben: als religiöse Auswanderung in die Länder des Kalifen, unternommen als Pflicht.</li>
+      <li><b>Die Türkische Republik</b>Im neuen nationalen Rahmen wurden Berichte über Krieg und Flucht zu einem Kapitel des türkisch-russischen Konflikts umgeschrieben. Die Migration erschien nicht als gewaltsame Vertreibung, sondern als Wiedervereinigung mit Stammesverwandten in der Türkei.</li>
+      <li><b>Spätere Generationen</b>Der Essay zeigt, wie Nachkommen diese ererbten Geschichten umgearbeitet haben und wie die Erinnerung an Gewalt und Zwang in dem wieder auftaucht, was Tscherkessen in der Türkei heute sagen und tun.</li>
+    </ul>
+    <div class="facts"><h3>Der Essay</h3><dl>
+      <dt>Titel</dt><dd>Memories of War and Migration: Transgenerational Narratives of the Circassian Exile</dd>
+      <dt>Autorin</dt><dd>Gülnur Demirci (Universität Malmö / Universität Groningen)</dd>
+      <dt>Erschienen</dt><dd><em>TRAFO – Blog for Transregional Research</em>, Forum Transregionale Studien, 27. Oktober 2026 (aktualisiert 9. November), auf Englisch</dd>
+      <dt>DOI</dt><dd>10.58079/170th</dd>
+      <dt>Zugang</dt><dd>Frei online lesbar</dd>
+    </dl></div>
+    <h2>Unsere Sicht</h2>
+    <p>Die Deutungsrahmen, die Demirci beschreibt, hatten eine Funktion. Eine religiöse Auswanderung wählt man. Eine Wiedervereinigung mit Verwandten ist eine Heimkehr. In keinem der beiden ist Platz für niedergebrannte Dörfer, Lager am Ufer oder gesunkene Schiffe. Über Generationen war die Geschichte, die Tscherkessen in der Türkei öffentlich erzählen durften, eine Geschichte ohne Täter.</p>
+    <p>Das ist heute wichtig, denn aus Moskau wird ein neuer Rahmen derselben Art angeboten. Auch die Sprache vom „freiwilligen Anschluss“ und von Jahrhunderten „Hand in Hand mit Russland“ tilgt den Zwang aus der Geschichte. Zu verstehen, wie frühere Rahmen gebaut wurden und wie Familien die andere Geschichte still bewahrt haben, ist die beste Antwort auf den nächsten.</p>
+
+    </div>
+<!-- ============================ AR ============================ -->
+    <div class="panel" id="lang-ar" lang="ar" dir="rtl" hidden>
+    <p class="eyebrow">أبحاث · ذاكرة</p>
+    <h1>كيف يُتذكَّر التهجير</h1>
+    <p class="dek">نشرت مدوّنة بحثية في برلين مقالة لغولنور دميرجي عن الطريقة التي روى بها شركس تركيا قصة ستينيات القرن التاسع عشر وأعادوا روايتها وتشكيلها جيلًا بعد جيل، وعن الأطر التي صعّبت تسميتها باسمها.</p>
+    <p class="byline">مجموعة May21.org · 14 كانون الأول/ديسمبر 2026</p>
+
+    <div class="divider"></div>
+
+    <p>في 27 تشرين الأول/أكتوبر 2026 نشرت <em>TRAFO</em>، المدوّنة البحثية لمنتدى الدراسات العابرة للأقاليم في برلين، مقالة <strong>غولنور دميرجي</strong> «Memories of War and Migration: Transgenerational Narratives of the Circassian Exile». وتعدّ دميرجي أطروحة دكتوراه في جامعة مالمو وجامعة خرونينغن عن الطريقة التي تحفظ بها الجماعات الشركسية في تركيا وروسيا وألمانيا ذاكرة الهجرة القسرية والعنف الإبادي عبر الجسد: في الرقص والطقوس والأداء.</p>
+    <p>تقوم المقالة بأمرين: تعرض الروايات التاريخية والسياسية المتنافسة حول تهجير الشركس، بدءًا من سؤال التسمية، ثم تتتبّع كيف فسّر شركس تركيا ذاكرة العنف والإكراه والتهجير وأعادوا بناءها ووظّفوها من جديد جيلًا بعد جيل.</p>
+    <h2>ثلاث طرق للرواية</h2>
+    <ul class="timeline">
+      <li><b>ستينيات القرن التاسع عشر</b>إلى جانب تجربة الطرد، وُصف الرحيل أيضًا بأنه <em>هجرة</em> دينية إلى ديار الخليفة تُؤدّى بوصفها واجبًا.</li>
+      <li><b>الجمهورية التركية</b>في الإطار الوطني الجديد أُعيدت صياغة روايات الحرب والفرار فصلًا من فصول الصراع التركي الروسي، وقُدّمت الهجرة لا طردًا قسريًا بل لمًّا للشمل مع الأقارب العرقيين في تركيا.</li>
+      <li><b>الأجيال اللاحقة</b>تتتبّع المقالة كيف أعاد الأحفاد صياغة هذه القصص الموروثة، وكيف تعود ذاكرة العنف والإكراه إلى الظهور في ما يقوله شركس تركيا ويفعلونه اليوم.</li>
+    </ul>
+    <div class="facts"><h3>المقالة</h3><dl>
+      <dt>العنوان</dt><dd>Memories of War and Migration: Transgenerational Narratives of the Circassian Exile</dd>
+      <dt>الكاتبة</dt><dd>غولنور دميرجي (جامعة مالمو / جامعة خرونينغن)</dd>
+      <dt>النشر</dt><dd>TRAFO – Blog for Transregional Research، منتدى الدراسات العابرة للأقاليم، 27 تشرين الأول/أكتوبر 2026 (حُدّثت في 9 تشرين الثاني)، بالإنجليزية</dd>
+      <dt>DOI</dt><dd>10.58079/170th</dd>
+      <dt>الوصول</dt><dd>متاحة مجانًا على الإنترنت</dd>
+    </dl></div>
+    <h2>رأينا</h2>
+    <p>أدّت الأطر التي تصفها دميرجي وظيفة حقيقية. فالهجرة الدينية خيار يختاره الناس، ولمّ الشمل مع الأقارب عودة إلى البيت، ولا مكان في أيٍّ منهما للقرى المحروقة ولا لمخيمات الشاطئ ولا للسفن الغارقة. وعلى مدى أجيال كانت القصة التي سُمح لشركس تركيا بروايتها علنًا قصةً بلا جانٍ.</p>
+    <p>وهذا مهمّ اليوم، لأن موسكو تقدّم إطارًا جديدًا من النوع نفسه. فلغة «الانضمام الطوعي» وقرون «يدًا بيد مع روسيا» تمحو الإكراه من القصة هي الأخرى. وفهم كيف بُنيت الأطر السابقة، وكيف حفظت العائلات القصة الأخرى بصمت، هو أفضل ردّ على الإطار التالي.</p>
+
+    </div>
+<!-- ============================ ADY ============================ -->
+    <div class="panel" id="lang-ady" lang="ady" hidden>
+    <p class="eyebrow">ШӀэныгъэ · ГукъэкӀыжь</p>
+    <h1>Хэкум зэрэрафыгъэр зэращымыгъупшэрэр</h1>
+    <p class="dek">Берлин дэт шӀэныгъэ блогым Гюльнур Демирджи итхыгъэ къыхиутыгъ: Тыркуем щыпсэурэ адыгэхэм 1860-рэ илъэсхэм къахэхъуагъэр лӀэужыкӀэ пэпчъ зэраӀотэжьыгъэр, зэрахъожьыгъэр.</p>
+    <p class="byline">May21.org · 2026-рэ илъэсым тыгъэгъазэм и 14</p>
+
+    <div class="divider"></div>
+
+    <p>2026-рэ илъэсым чъэпыогъум и 27-м Берлин дэт Forum Transregionale Studien иблогэу <em>TRAFO</em>-м <strong>Гюльнур Демирджи</strong> итхыгъэу «Memories of War and Migration» къыхиутыгъ. Демирджи Мальмё ыкӀи Гронинген университетхэм диссертацие ащетхы: Тыркуем, Урысыем, Германием ащыпсэурэ адыгэхэм хэкум зэрэрафыгъагъэхэр къэшъокӀэ, хабзэкӀэ агу зэрилъыр.</p>
+    <ul class="timeline">
+      <li><b>1860-рэ илъэсхэр</b>Хэкум зэрэрафыгъэхэр <em>хьиджрэ</em> — дин Ӏоф фэдэу — къагъэлъагъощтыгъ.</li>
+      <li><b>Тырку Республикэр</b>Ар «тыркухэмрэ урысхэмрэ язэо щыщ», «лъэпкъэгъухэм зэрафэзэжьыгъэхэр» фэдэу аӀотэжьыгъ — хэкум зэрэрафыгъэхэр къамыгъэлъагъоу.</li>
+      <li><b>ЛӀэужхэр</b>Къакӏэлъыкӏорэ лӏэужхэм а тарихъхэр зэрэзэрахъожьыгъэхэр, лъыгъэчъэм игукъэкӀыжь джы зэрэкъэущыжьырэр.</li>
+    </ul>
+    <div class="facts"><h3>Тхыгъэр</h3><dl>
+      <dt>ЫцӀэр</dt><dd>Memories of War and Migration: Transgenerational Narratives of the Circassian Exile</dd>
+      <dt>Авторыр</dt><dd>Гюльнур Демирджи</dd>
+      <dt>Къызыдэкӏыгъэр</dt><dd><em>TRAFO</em>, 2026-рэ илъэсым чъэпыогъум и 27, инджылызыбзэкӀэ</dd>
+      <dt>DOI</dt><dd>10.58079/170th</dd>
+    </dl></div>
+    <h2>ТиеплъыкӀ</h2>
+    <p>«Дин хьиджрэ», «лъэпкъэгъухэм афэзэжьын» — а гущыӀэхэм агъэстыгъэ къуаджэхэри, Ӏушъом тет лагерьхэри, кӀодыгъэ кхъухьхэри ахэтэп. Джы Москва къыбгъэдэкӀырэ «ышӀоигъоу хэхьагъ» гущыӀэми а Ӏофыр ешӀэ: зыгъэгумэкӀыгъэр тарихъым къыхехы.</p>
+
+    </div>
+
+    <section class="refs">
+      <h2 id="refs-title">Sources</h2>
+      <ol>
+        <li>Gülnur Demirci, “Memories of War and Migration: Transgenerational Narratives of the Circassian Exile”, <em>TRAFO – Blog for Transregional Research</em>, 27 Oct 2026, updated 9 Nov 2026. DOI <a href="https://doi.org/10.58079/170th" target="_blank" rel="noopener">10.58079/170th</a>.</li>
+        <li>Malmö University, “Embodied Memory in Post-violence Contexts. Circassians – A Transnational Analysis” (doctoral project, 2024–2028). <a href="https://mau.se/en/research/projects/embodied-memory-in-post-violence-contexts/" target="_blank" rel="noopener">mau.se</a>.</li>
+      </ol>
+    </section>
+  </article>
+
+  <footer id="foot">© 2026 May21.org</footer>
+
+  <script>
+    var LANGS = ["en", "tr", "kbd", "ru", "de", "ar", "ady"];
+    var UI = {"en": ["← Library", "Reader view", "Standard view", "Sources", "© 2026 May21.org"], "tr": ["← Kütüphane", "Okuma görünümü", "Standart görünüm", "Kaynaklar", "© 2026 May21.org"], "kbd": ["← Тхылъхэр", "Еджэн", "Хабзэм тету", "Тхылъхэр", "© 2026 May21.org"], "ru": ["← Библиотека", "Режим чтения", "Обычный вид", "Источники", "© 2026 May21.org"], "de": ["← Bibliothek", "Leseansicht", "Standardansicht", "Quellen", "© 2026 May21.org"], "ar": ["→ المكتبة", "وضع القراءة", "العرض العادي", "المصادر", "© 2026 May21.org"], "ady": ["← Тхылъхэр", "Еджэн", "Шапхъэм тетэу", "Тхылъхэр", "© 2026 May21.org"]};
+    var TITLE = {"en": "How the Exile Is Remembered", "tr": "Sürgün Nasıl Hatırlanıyor", "kbd": "Хэкурахуэр зэрыщыгъупщэркъым", "ru": "Как помнят изгнание", "de": "Wie an das Exil erinnert wird", "ar": "كيف يُتذكَّر التهجير", "ady": "Хэкум зэрэрафыгъэр зэращымыгъупшэрэр"};
+
+    var params = new URLSearchParams(location.search);
+    var reader = params.get('view') === 'reader';
+    if (reader) document.body.classList.add('reader');
+    function link(lang, readerOn) {
+      return location.pathname + '?lang=' + lang + (readerOn ? '&view=reader' : '');
+    }
+    function show(lang) {
+      if (LANGS.indexOf(lang) < 0) lang = 'en';
+      document.querySelectorAll('.panel').forEach(function (p) { p.hidden = p.id !== 'lang-' + lang; });
+      document.querySelectorAll('.tabs button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.lang === lang); });
+      document.documentElement.lang = lang;
+      var u = UI[lang];
+      document.getElementById('lib-link').textContent = u[0];
+      var t = document.getElementById('reader-toggle');
+      t.textContent = reader ? u[2] : u[1];
+      t.href = link(lang, !reader);
+      document.getElementById('refs-title').textContent = u[3];
+      document.getElementById('foot').textContent = u[4];
+      document.title = TITLE[lang] + ' · May21.org';
+      try { history.replaceState(null, '', link(lang, reader) + location.hash); } catch (e) {}
+    }
+    document.querySelectorAll('.tabs button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        show(b.dataset.lang);
+        try { localStorage.setItem('may21_lang', b.dataset.lang); } catch (e) {}
+      });
+    });
+    (function () {
+      var q = params.get('lang');
+      if (q) return show(q);
+      var saved = null;
+      try { saved = localStorage.getItem('may21_lang'); } catch (e) {}
+      if (saved && LANGS.indexOf(saved) >= 0) return show(saved);
+      var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+      for (var i = 0; i < prefs.length; i++) {
+        var c = String(prefs[i]).toLowerCase().split('-')[0];
+        if (LANGS.indexOf(c) >= 0) return show(c);
+      }
+      show('en');
+    })();
+  </script>
+  <script data-goatcounter="https://may21.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="../assets/share.js" defer></script>
+</body>
+</html>
