@@ -9,6 +9,7 @@
   "source": "F. A. Shcherbina, History of the Kuban Cossack Host (extract in the collection)",
   "archive": "Printed: Shcherbina",
   "type": "Historical narrative",
+  "decade": "1830s",
   "tags": {
    "People": [
     "Abadzekhs",
@@ -27,6 +28,7 @@
   "source": "Central State Archive of Kabardino-Balkaria (ЦГА КБР), f. 2, op. 1, d. 465, l. 12 and 13",
   "archive": "Central State Archive of Kabardino-Balkaria",
   "type": "Report",
+  "decade": "1860s",
   "tags": {
    "People": [
     "Kabardians",
@@ -52,6 +54,7 @@
   "source": "Central State Archive of Kabardino-Balkaria (ЦГА КБР), f. 40, op. 1, d. 1, l. 28–29",
   "archive": "Central State Archive of Kabardino-Balkaria",
   "type": "Statistical statement",
+  "decade": "1860s",
   "tags": {
    "People": [
     "Kabardians"
@@ -72,6 +75,7 @@
   "source": "Semyon Esadze, The Subjugation of the Western Caucasus and the End of the Caucasian War (reprint Maikop: Meoty, 1993), p. 79",
   "archive": "Printed: Esadze",
   "type": "Historical narrative",
+  "decade": "1860s",
   "tags": {
    "Place": [
     "Taman"
@@ -89,6 +93,7 @@
   "source": "State Archive of Krasnodar Krai (ГАКК), f. 325, op. 1, d. 308, l. 66, 67",
   "archive": "State Archive of Krasnodar Krai",
   "type": "Report",
+  "decade": "1860s",
   "tags": {
    "People": [
     "Natukhais"
@@ -113,6 +118,7 @@
   "source": "State Archive of Krasnodar Krai (ГАКК), f. 325, op. 1, d. 308, l. 74",
   "archive": "State Archive of Krasnodar Krai",
   "type": "Letter",
+  "decade": "1860s",
   "tags": {
    "People": [
     "Natukhais"
@@ -136,6 +142,7 @@
   "source": "Central State Historical Archive of Georgia (ЦГИА Грузии; printed \"ДГИА\"), f. 416, op. 3, d. 1096, l. 3–3 verso",
   "archive": "Central State Historical Archive of Georgia",
   "type": "Report",
+  "decade": "1860s",
   "tags": {
    "Place": [
     "Constantinople",
@@ -161,6 +168,7 @@
   "source": "Central State Historical Archive of Georgia (ЦГИА Грузии), f. 416, op. 3, d. 1096, l. 1–7",
   "archive": "Central State Historical Archive of Georgia",
   "type": "Letter",
+  "decade": "1860s",
   "tags": {
    "Person": [
     "Kartsov",
@@ -190,6 +198,7 @@
   "source": "State Archive of Krasnodar Krai (ГАКК), f. 325, op. 1, d. 301, l. 315",
   "archive": "State Archive of Krasnodar Krai",
   "type": "Statistical statement",
+  "decade": "1860s",
   "tags": {
    "People": [
     "Natukhais"
@@ -210,6 +219,7 @@
   "source": "[not stated in the publication]",
   "archive": "Source not stated",
   "type": "Dispatch",
+  "decade": "1860s",
   "tags": {
    "People": [
     "Dzhigets"
@@ -241,6 +251,7 @@
   "source": "Russkiy Invalid, 1864, 11 June, No. 129",
   "archive": "Printed: periodicals",
   "type": "Report",
+  "decade": "1860s",
   "tags": {
    "Place": [
     "Constantinople",
@@ -266,6 +277,7 @@
   "source": "Central State Historical Archive of Georgia (ЦГИА Грузии; printed \"ДГИА\"), f. 416, op. 3, d. 144, l. 1",
   "archive": "Central State Historical Archive of Georgia",
   "type": "Report",
+  "decade": "1860s",
   "tags": {
    "Person": [
     "Yevdokimov"
@@ -289,6 +301,7 @@
   "source": "Central State Historical Archive of Georgia (ЦГИА Грузии; printed \"ДГИА\"), f. 416, op. 3, d. 145, l. 8–9",
   "archive": "Central State Historical Archive of Georgia",
   "type": "Other",
+  "decade": "1860s",
   "tags": {
    "People": [
     "Abadzekhs",
@@ -324,6 +337,7 @@
   "source": "Russian State Military History Archive (РГВИА), f. ВУА, d. 6696, pt. 15, l. 253–279",
   "archive": "Russian State Military History Archive",
   "type": "Statistical statement",
+  "decade": "1860s",
   "tags": {
    "People": [
     "Abadzekhs",
@@ -368,6 +382,7 @@
   "source": "State Archive of Krasnodar Krai (ГАКК), f. 454, op. 2, d. 4354, l. 53–54. Copy",
   "archive": "State Archive of Krasnodar Krai",
   "type": "Contract",
+  "decade": "1880s",
   "tags": {
    "Place": [
     "Novorossiysk",
@@ -389,6 +404,7 @@
   "source": "[not stated in the publication]",
   "archive": "Source not stated",
   "type": "Other",
+  "decade": "1890s",
   "tags": {
    "Place": [
     "Maikop",
@@ -407,6 +423,7 @@
   "source": "Central State Archive of Kabardino-Balkaria (ЦГА КБР), f. 6, op. 1, d. 693, l. 67–68. Copy",
   "archive": "Central State Archive of Kabardino-Balkaria",
   "type": "Other",
+  "decade": "1900s",
   "tags": {
    "People": [
     "Chechens"
@@ -424,6 +441,7 @@
   "source": "\"From the history of the intrigues of foreign agents during the Caucasian wars\", Voprosy Istorii, 1950, No. 11 (Russian translation by E. Adamov and L. Kutakov)",
   "archive": "Printed: Voprosy Istorii 1950",
   "type": "Letter",
+  "decade": "1850s",
   "tags": {
    "Place": [
     "Constantinople",
@@ -445,6 +463,7 @@
   "source": "A. L. Zisserman, Field Marshal Prince A. I. Baryatinsky, Moscow, 1890, vol. 2, p. 323",
   "archive": "Printed: Zisserman",
   "type": "Letter",
+  "decade": "1850s",
   "tags": {
    "People": [
     "Abadzekhs"
@@ -462,6 +481,7 @@
   "source": "Central State Archive of Kabardino-Balkaria (ЦГА КБР), f. 2, op. 1, d. 465, l. 3 and 3 verso",
   "archive": "Central State Archive of Kabardino-Balkaria",
   "type": "Report",
+  "decade": "1860s",
   "tags": {
    "People": [
     "Kabardians"
