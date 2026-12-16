@@ -55,3 +55,6 @@
 .sel{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 12px;font-family:var(--font-mono);font-size:.74rem;color:var(--muted);letter-spacing:.06em}
 .sel .itag.on{font-family:var(--font-mono);font-size:.72rem;padding:3px 8px}
 .sel .clear{all:unset;cursor:pointer;color:var(--smoke);border-bottom:1px solid var(--mid)}
+.avail{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.06em;color:var(--accent2);margin:-8px 0 20px}
+html[dir=rtl] .arch .alldocs a,html[dir=rtl] .idxcat td{text-align:right}
+html[dir=rtl] .idxcat td.n{text-align:left}

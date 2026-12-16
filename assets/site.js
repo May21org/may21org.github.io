@@ -260,6 +260,7 @@ function setLang(lang, remember = true) {
   if (typeof renderEvents === 'function') renderEvents();
   if (typeof renderHome === 'function') renderHome();
   if (typeof window.monSetLang === 'function') window.monSetLang(lang);
+  if (typeof window.arcSetLang === 'function') window.arcSetLang(lang);
 
   // close dropdown
   document.getElementById('langSwitcher').classList.remove('open');
