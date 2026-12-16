@@ -1,5 +1,52 @@
 [
   {
+    "title": "MysT & Shiri — Istanbul Concert",
+    "date": "2027-01-15",
+    "place": "Kadıköy Fil Sahne, Istanbul",
+    "type": "Concert",
+    "lang": "TR",
+    "url": "https://nartgo.net/etkinlikler/8905d659-4b17-44b2-80a1-1879ce0988fe",
+    "description": "Circassian music band MysT, known for fresh takes on traditional Caucasian songs, shares the stage with Shiri from Abkhazia's music scene, following their joint tour of the Caucasus.",
+    "editions": {
+      "tr": {
+        "title": "MysT & Shiri — İstanbul Konseri",
+        "place": "Kadıköy Fil Sahne, İstanbul",
+        "type": "Konser",
+        "description": "Geleneksel Kafkas şarkılarını yeni bir yorumla seslendiren Çerkes müzik grubu MysT, ortak Kafkasya turnesinin ardından Abhazya müzik sahnesinden Shiri ile aynı sahnede buluşuyor."
+      },
+      "ru": {
+        "title": "MysT и Shiri — концерт в Стамбуле",
+        "place": "Kadıköy Fil Sahne, Стамбул",
+        "type": "Концерт",
+        "description": "Черкесская музыкальная группа MysT, известная свежим прочтением традиционных кавказских песен, выступит на одной сцене с Shiri, представляющей музыкальную сцену Абхазии, после их совместного турне по Кавказу."
+      },
+      "de": {
+        "title": "MysT & Shiri — Konzert in Istanbul",
+        "place": "Kadıköy Fil Sahne, Istanbul",
+        "type": "Konzert",
+        "description": "Die tscherkessische Musikgruppe MysT, bekannt für neue Interpretationen traditioneller kaukasischer Lieder, teilt sich nach einer gemeinsamen Kaukasus-Tournee die Bühne mit Shiri aus der Musikszene Abchasiens."
+      },
+      "ar": {
+        "title": "MysT وShiri — حفل في إسطنبول",
+        "place": "Kadıköy Fil Sahne، إسطنبول",
+        "type": "حفل موسيقي",
+        "description": "فرقة الموسيقى الشركسية MysT، المعروفة بتقديم الأغاني القوقازية التقليدية برؤية جديدة، تلتقي على مسرح واحد مع Shiri من الساحة الموسيقية في أبخازيا، بعد جولتهما المشتركة في القوقاز."
+      },
+      "kbd": {
+        "title": "MysT, Shiri — Истамбыл щекӏуэкӏыну концерт",
+        "place": "Kadıköy Fil Sahne, Истамбыл",
+        "type": "Концерт",
+        "description": "Кавказ уэрэдыжьхэр щӏэуэ зыгъэзащӏэ адыгэ музыкэ гуп MysT-мрэ Абхъазым щыщ Shiri-мрэ, Кавказым щызэдащӏа концерт зекӏуэм иужькӏэ, зы сценэм щызэхуозэ."
+      },
+      "ady": {
+        "title": "MysT, Shiri — Истамбул щыкӀощт концерт",
+        "place": "Kadıköy Fil Sahne, Истамбул",
+        "type": "Концерт",
+        "description": "Кавказ орэдыжъхэр кӀэу къэзыӀорэ адыгэ музыкэ куп MysT-мрэ Абхъазым щыщ Shiri-мрэ, Кавказым щызэдашӀыгъэ концерт зекӀом ыуж, зы сценэм щызэӀокӀэх."
+      }
+    }
+  },
+  {
     "title": "Aslan Tlebzu — 45th Birthday & 25 Years on Stage Concerts",
     "date": "2026-12-01",
     "end": "2026-12-02",
