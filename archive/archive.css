@@ -89,3 +89,18 @@ body.reading .idxcat h3{color:#8b2a1f;border-color:#d9cfbe}
 body.reading .itag{color:#3a342c}
 body.reading .itag.on{color:#f4efe6;background:#8b2a1f}
 body.reading .idxcat td.n{color:#8a8072}
+/* researchers page */
+.reslink{margin:14px 0 22px;font-size:.9rem}
+.reslink a{color:var(--accent,#c8102e);text-decoration:none;border-bottom:1px solid currentColor}
+.cite .reslink{margin:18px 0 0}
+.res .rl h2.h2{margin:44px 0 14px;font-size:1.6rem}
+.res .rl p{max-width:46rem;line-height:1.7;margin:0 0 14px}
+.res .srctab{border-collapse:collapse;min-width:min(100%,34rem)}
+.res .srctab td{padding:7px 12px 7px 0;border-bottom:1px solid #333}
+.res .srctab td.n{text-align:right;font-family:var(--font-mono);color:#999}
+.res .srctab tr.tot td{border-bottom:0;font-weight:500}
+.res .cite-ex{font-family:var(--font-mono);font-size:.82rem;line-height:1.6;padding:14px 16px;background:#161616;border:1px solid #2a2a2a;max-width:46rem}
+.res code{font-family:var(--font-mono);font-size:.85em}
+body.reading .res .srctab td{border-color:#d4c9b6}
+body.reading .res .cite-ex{background:#ebe4d7;border-color:#d4c9b6}
+body.reading .reslink a{color:#8b2a1f}
