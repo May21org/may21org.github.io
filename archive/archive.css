@@ -104,3 +104,5 @@ body.reading .idxcat td.n{color:#8a8072}
 body.reading .res .srctab td{border-color:#d4c9b6}
 body.reading .res .cite-ex{background:#ebe4d7;border-color:#d4c9b6}
 body.reading .reslink a{color:#8b2a1f}
+.doi{font-family:var(--font-mono);font-size:.8rem;margin-top:10px}
+.doi a{color:inherit}
