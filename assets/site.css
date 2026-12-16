@@ -347,11 +347,11 @@ h1.section-title, h2.section-label { font-weight: 400; }
 /* homepage */
 .hero-compact { padding-bottom: 24px; }
 @media (min-width: 1100px) {
-  .hero-compact .hero-title { max-width: none; font-size: clamp(3.4rem, 6.9vw, 8rem); }
+  .hero-compact .hero-title { max-width: none; font-size: clamp(3rem, 5.9vw, 6.8rem); }
   /* Cyrillic falls back to a wider font: smaller so it still fits on one line */
-  body[lang="ru"] .hero-compact .hero-title { font-size: clamp(3rem, 6.3vw, 8rem); }
-  body[lang="ady"] .hero-compact .hero-title { font-size: clamp(3rem, 5.9vw, 8rem); }
-  body[lang="kbd"] .hero-compact .hero-title { font-size: clamp(3rem, 5vw, 8rem); }
+  body[lang="ru"] .hero-compact .hero-title { font-size: clamp(2.6rem, 5.4vw, 6.8rem); }
+  body[lang="ady"] .hero-compact .hero-title { font-size: clamp(2.6rem, 5vw, 6.8rem); }
+  body[lang="kbd"] .hero-compact .hero-title { font-size: clamp(2.6rem, 4.3vw, 6.8rem); }
 }
 .hero-compact .hero-title { font-size: clamp(3.4rem, 9vw, 8rem); }
 .latest, .explore { padding-top: 64px; padding-bottom: 64px; }
