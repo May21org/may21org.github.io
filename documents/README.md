@@ -28,6 +28,7 @@ The "Library" section on may21.org lists every entry in `documents.json`
   article elsewhere (`https://…`).
 - Separate entries with a comma. The whole list stays inside `[` `]`.
 - `date` uses the format `YYYY-MM-DD`.
+- `added` (optional, `YYYY-MM-DD`): the day the entry joined the library. Give it when `date` is only a year or month, so the entry still appears at the top of "All" and under "Latest" on the homepage.
 
 3. Commit. The site updates within a minute or two.
 

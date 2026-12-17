@@ -625,6 +625,12 @@ function libCat(d) {
   const known = LIB_GROUPS.map(g => g.key);
   return known.includes(d.category || '') ? (d.category || '') : '';
 }
+// when an entry joined the library: its "added" field (YYYY-MM-DD), else its
+// publication date if that is a full day; '' when neither is known
+function libAdded(d) {
+  const day = v => /^\d{4}-\d{2}-\d{2}$/.test(v || '') ? v : '';
+  return day(d.added) || day(d.date);
+}
 function libText(d, lang) {
   const x = localized(d, lang);
   return [x.title, x.author, x.description, x.type, x.date, d.title].join(' ').toLowerCase();
@@ -657,11 +663,17 @@ return;
 .filter(d => want === null || libCat(d) === want)
 .filter(d => !q || libText(d, lang).includes(q));
   const ordered = [];
-  LIB_GROUPS.forEach(g => match.filter(d => libCat(d) === g.key).forEach(d => ordered.push(d)));
-  const shown = ordered.slice(0, LIB_STATE.limit);
+  const showAll = LIB_STATE.filter === 'all';
+  // "All": every entry, newest additions first (no heading), then the
+  // undated rest in their groups. Other filters keep the grouped, paged list.
+  const recent = showAll ? match.filter(libAdded).sort((a, b) => libAdded(b).localeCompare(libAdded(a))) : [];
+  recent.forEach(d => ordered.push(d));
+  LIB_GROUPS.forEach(g => match.filter(d => libCat(d) === g.key && !recent.includes(d)).forEach(d => ordered.push(d)));
+  const shown = showAll ? ordered : ordered.slice(0, LIB_STATE.limit);
   let html = '', last = null;
   shown.forEach(d => {
 const g = LIB_GROUPS.find(x => x.key === libCat(d));
+if (recent.includes(d)) { last = null; html += renderDoc(d, lang); return; }
 if (g.key !== last) {
   last = g.key;
   if (g.label && LIB_STATE.filter === 'all')
@@ -670,7 +682,7 @@ if (g.key !== last) {
 html += renderDoc(d, lang);
   });
   list.innerHTML = html || `<li class="doc-empty" data-i18n="lib_noresults">${tr(lang, 'lib_noresults')}</li>`;
-  if (more) more.hidden = ordered.length <= LIB_STATE.limit;
+  if (more) more.hidden = showAll || ordered.length <= LIB_STATE.limit;
   if (count) count.textContent = ordered.length ? `${shown.length} / ${ordered.length} ${tr(lang, 'shown_of')}`.trim() : '';
 }
 function initLibraryControls() {
@@ -749,14 +761,14 @@ function renderHome() {
   const lang = currentLang();
   const fullDate = d => /^\d{4}-\d{2}-\d{2}$/.test(d.date || '');
   const items = [];
-  HOME.docs.filter(visibleIn(lang)).filter(fullDate).forEach(d => items.push({ kind: 'nav_library', page: 'library.html', date: d.date, d: localized(d, lang) }));
+  HOME.docs.filter(visibleIn(lang)).filter(libAdded).forEach(d => items.push({ kind: 'nav_library', page: 'library.html', date: libAdded(d), d: localized(d, lang) }));
   HOME.rec.filter(visibleIn(lang)).filter(fullDate).forEach(d => items.push({ kind: 'nav_recognition', page: 'recognition.html', date: d.date, d: localized(d, lang) }));
   HOME.evs.filter(visibleIn(lang)).forEach(e => items.push({ kind: 'nav_events', page: 'events.html', date: e.end || e.date, ev: e, d: localized(e, lang), live: eventStatus(e) !== 'past' }));
   // upcoming / ongoing events first, then everything else newest first
   items.sort((a, b) => (b.live ? 1 : 0) - (a.live ? 1 : 0) || String(b.date).localeCompare(String(a.date)));
   box.innerHTML = items.slice(0, LATEST_COUNT).map(it => {
 const d = it.d;
-const when = it.ev ? fmtRange(it.ev, lang) : fmtDay(parseDay(d.date), lang, { day: 'numeric', month: 'short', year: 'numeric' });
+const when = it.ev ? fmtRange(it.ev, lang) : (parseDay(d.date) ? fmtDay(parseDay(d.date), lang, { day: 'numeric', month: 'short', year: 'numeric' }) : escapeHtml(d.date || ''));
 const status = it.ev ? eventStatus(it.ev) : '';
 const badge = status === 'now' || status === 'upcoming'
   ? ` <span class="ev-status ${status}">${tr(lang, status === 'now' ? 'ev_now' : 'ev_upcoming')}</span>` : '';
