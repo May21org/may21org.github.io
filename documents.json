@@ -1,5 +1,45 @@
 [
   {
+    "category": "articles",
+    "type": "Journal article",
+    "title": "Between Public Rhetoric and Parental Pragmatism: An Expert View on the Future of the Native Languages of Kabardino-Balkaria",
+    "author": "Auyes M. Kumykov, Asker A. Tumov · Vestnik Instituta Sotsiologii 17 (3): 14–39 · DOI 10.19181/vis.2026.17.3.2",
+    "date": "2026",
+    "lang": "RU",
+    "access": "open",
+    "pdf": true,
+    "url": "https://www.vestnik-isras.ru/files/File/Vestnik_2026_58/Kumykov,Tumov_2026_58-14-39.pdf",
+    "description": "Seven regional experts on why Circassian and Balkar are losing ground in the family: young parents choose Russian for schooling and careers, and public calls to save the languages have not brought back daily use. A small survey from April 2026. Article in Russian.",
+    "editions": {
+      "tr": {
+        "description": "Yedi bölge uzmanına göre Çerkesçe ve Balkarca aile içinde neden geriliyor: genç ebeveynler eğitim ve kariyer için Rusçayı seçiyor, dilleri koruma çağrıları ise günlük kullanımı geri getirmiyor. Nisan 2026 tarihli küçük ölçekli bir anket. Rusça makale.",
+        "type": "Makale"
+      },
+      "ru": {
+        "title": "Между публичной риторикой и родительским прагматизмом: экспертный взгляд на будущее родных языков Кабардино-Балкарии",
+        "author": "А. М. Кумыков, А. А. Тумов · Вестник Института социологии. Том 17. № 3. С. 14–39 · DOI 10.19181/vis.2026.17.3.2",
+        "description": "Семь региональных экспертов о том, почему черкесский и балкарский языки сдают позиции в семье: молодые родители выбирают русский ради учёбы и карьеры, а публичные призывы сохранить языки не возвращают их в повседневную жизнь. Небольшой опрос, апрель 2026 года.",
+        "type": "Научная статья"
+      },
+      "de": {
+        "description": "Sieben regionale Fachleute darüber, warum Tscherkessisch und Balkarisch in den Familien an Boden verlieren: Junge Eltern wählen Russisch für Schule und Beruf, und öffentliche Aufrufe zum Erhalt der Sprachen haben den alltäglichen Gebrauch nicht zurückgebracht. Eine kleine Befragung vom April 2026. Russischsprachiger Artikel.",
+        "type": "Fachartikel"
+      },
+      "ar": {
+        "description": "سبعة خبراء من المنطقة يشرحون لماذا تتراجع اللغتان الشركسية والبلقارية داخل الأسرة: يختار الآباء الشباب الروسية من أجل الدراسة والعمل، ولم تُعِد الدعوات العلنية إلى حفظ اللغتين استخدامهما اليومي. استطلاع صغير أُجري في أبريل 2026. المقال بالروسية.",
+        "type": "مقالة علمية"
+      },
+      "kbd": {
+        "description": "Адыгэбзэмрэ балъкъэрыбзэмрэ унагъуэм зэрыщымащӏэ хъум теухуауэ щӏэныгъэлӏрэ ӏэщӏагъэлӏу цӏыху 7-м я еплъыкӏэ: адэ-анэ щӏалэхэм еджэныгъэмрэ ӏэнатӏэмрэ папщӏэ урысыбзэр къыхах. 2026 гъэм и мэлыжьыхь мазэм екӏуэкӏа упщӏэныгъэ цӏыкӏу. Урысыбзэкӏэ тхащ.",
+        "type": "Щӏэныгъэ тхыгъэ"
+      },
+      "ady": {
+        "description": "Адыгабзэмрэ балъкъарыбзэмрэ унагъом зэрэщымакӀэ хъурэм фэгъэхьыгъэу шӀэныгъэлэжь ыкӀи ӀэпэӀэсэ нэбгыри 7-мэ яеплъыкӀ: ны-тыхэу ныбжьыкӀэхэм еджэнымрэ ӀэнатӀэмрэ апае урысыбзэр къыхахы. 2026-рэ илъэсым мэлылъфэгъу мазэм рагъэкӀокӀыгъэ упчӀэн цӀыкӀу. УрысыбзэкӀэ тхыгъэ.",
+        "type": "ШӀэныгъэ тхыгъэ"
+      }
+    }
+  },
+  {
     "type": "Article",
     "title": "Stranded at Novorossiysk, 1864",
     "author": "May21.org Collective",
