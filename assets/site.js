@@ -7,7 +7,7 @@
 const i18n = {
   en: {
     nav_home: "Home", menu: "Menu", home_latest: "Latest", home_explore: "Sections", view_all: "View all →", n_entries: "entries", n_photos: "photos", coming_soon: "Coming soon", gal_desc: "Photographs from the May 21 archive — a new selection every day.", nav_figures: "Faces of Circassia", fig_desc: "Video biographies of Circassian historical figures, narrated in every language of this site.", nav_monuments: "Monuments", mon_desc: "Monuments to Russian commanders in Circassia, in the order they were erected.", lib_search: "Search the library…", filter_all: "All", filter_own: "Our publications", show_more: "Show more", lib_noresults: "Nothing matches your search.", shown_of: "shown", ev_no_upcoming: "No upcoming events at the moment.",
-    nav_about: 'About', nav_gallery: 'Gallery', nav_contact: 'Contact', nav_library: 'Library', nav_archive: 'Archive', arc_desc: 'Russian imperial documents on the conquest of Circassia and the deportation of the Circassians, 1827–1907: Russian originals with English and Turkish translations, searchable by name, place and topic.',
+    nav_about: 'About', nav_gallery: 'Gallery', nav_contact: 'Contact', nav_library: 'Library', nav_archive: 'Archive', arc_desc: 'Russian imperial documents on the occupation of Circassia and the deportation of the Circassians, 1827–1907: Russian originals with English and Turkish translations, searchable by name, place and topic.',
     hero_eyebrow: 'Circassian Cultural & Political Activism',
     hero_title: 'The Day Of <em>Resistance</em>',
     hero_sub: 'A space for radical culture, grassroots action, and collective memory. We document. We organise. We don\'t look away.',
@@ -94,7 +94,7 @@ const i18n = {
   },
   ru: {
     nav_home: "Главная", menu: "Меню", home_latest: "Новое", home_explore: "Разделы", view_all: "Все →", n_entries: "записей", n_photos: "фото", coming_soon: "Скоро", gal_desc: "Фотографии из архива 21 мая — каждый день новая подборка.", nav_figures: "Лица Черкесии", fig_desc: "Видеобиографии черкесских исторических личностей на всех языках сайта.", nav_monuments: "Памятники", mon_desc: "Памятники русским военачальникам в Черкесии — в порядке их установки.", lib_search: "Поиск по библиотеке…", filter_all: "Все", filter_own: "Наши публикации", show_more: "Показать ещё", lib_noresults: "Ничего не найдено.", shown_of: "показано", ev_no_upcoming: "Ближайших событий пока нет.",
-    nav_about: 'О нас', nav_gallery: 'Галерея', nav_contact: 'Контакт', nav_library: 'Библиотека', nav_archive: 'Архив', arc_desc: 'Документы Российской империи о завоевании Черкесии и выселении черкесов, 1827–1907: русские оригиналы с переводами на английский и турецкий, поиск по именам, местам и темам.',
+    nav_about: 'О нас', nav_gallery: 'Галерея', nav_contact: 'Контакт', nav_library: 'Библиотека', nav_archive: 'Архив', arc_desc: 'Документы Российской империи об оккупации Черкесии и выселении черкесов, 1827–1907: русские оригиналы с переводами на английский и турецкий, поиск по именам, местам и темам.',
     hero_eyebrow: 'Черкесская культурно-политическая активность',
     hero_title: 'День <em>Сопротивления</em>',
     hero_sub: 'Пространство радикальной культуры, низовых действий и коллективной памяти. Мы документируем. Мы организуемся. Мы не отводим взгляд.',
@@ -152,7 +152,7 @@ const i18n = {
   },
   de: {
     nav_home: "Start", menu: "Menü", home_latest: "Neueste", home_explore: "Bereiche", view_all: "Alle →", n_entries: "Einträge", n_photos: "Fotos", coming_soon: "Demnächst", gal_desc: "Fotos aus dem Archiv des 21. Mai — jeden Tag eine neue Auswahl.", nav_figures: "Gesichter Tscherkessiens", fig_desc: "Video-Biografien tscherkessischer Persönlichkeiten der Geschichte, in jeder Sprache dieser Seite.", nav_monuments: "Denkmäler", mon_desc: "Denkmäler für russische Befehlshaber in Tscherkessien, in der Reihenfolge ihrer Errichtung.", lib_search: "Bibliothek durchsuchen…", filter_all: "Alle", filter_own: "Unsere Veröffentlichungen", show_more: "Mehr anzeigen", lib_noresults: "Keine Treffer.", shown_of: "angezeigt", ev_no_upcoming: "Derzeit keine anstehenden Termine.",
-    nav_about: 'Über uns', nav_gallery: 'Galerie', nav_contact: 'Kontakt', nav_library: 'Bibliothek', nav_archive: 'Archiv', arc_desc: 'Dokumente des Russischen Reiches zur Eroberung Tscherkessiens und zur Vertreibung der Tscherkessen, 1827–1907: russische Originale mit englischen und türkischen Übersetzungen, durchsuchbar nach Namen, Orten und Themen.',
+    nav_about: 'Über uns', nav_gallery: 'Galerie', nav_contact: 'Kontakt', nav_library: 'Bibliothek', nav_archive: 'Archiv', arc_desc: 'Dokumente des Russischen Reiches zur Besetzung Tscherkessiens und zur Vertreibung der Tscherkessen, 1827–1907: russische Originale mit englischen und türkischen Übersetzungen, durchsuchbar nach Namen, Orten und Themen.',
     hero_eyebrow: 'Tscherkessischer kultureller und politischer Aktivismus',
     hero_title: 'Der Tag des <em>Widerstands</em>',
     hero_sub: 'Ein Raum für radikale Kultur, Basisbewegungen und kollektives Gedächtnis. Wir dokumentieren. Wir organisieren. Wir schauen nicht weg.',
@@ -181,7 +181,7 @@ const i18n = {
   },
   ar: {
     nav_home: "الرئيسية", menu: "القائمة", home_latest: "الأحدث", home_explore: "الأقسام", view_all: "عرض الكل ←", n_entries: "مدخلات", n_photos: "صورة", coming_soon: "قريباً", gal_desc: "صور من أرشيف 21 أيار — مختارات جديدة كل يوم.", nav_figures: "وجوه شركيسيا", fig_desc: "سِيَر مصوّرة لشخصيات شركسية تاريخية، بكل لغات الموقع.", nav_monuments: "النصب التذكارية", mon_desc: "نصب القادة الروس في شركيسيا، بحسب ترتيب إقامتها.", lib_search: "ابحث في المكتبة…", filter_all: "الكل", filter_own: "منشوراتنا", show_more: "عرض المزيد", lib_noresults: "لا توجد نتائج.", shown_of: "معروضة", ev_no_upcoming: "لا توجد فعاليات قادمة حالياً.",
-    nav_about: 'من نحن', nav_gallery: 'المعرض', nav_contact: 'اتصل بنا', nav_library: 'المكتبة', nav_archive: 'الأرشيف', arc_desc: 'وثائق الإمبراطورية الروسية عن غزو شركيسيا وتهجير الشركس، 1827–1907: النصوص الروسية الأصلية مع ترجمات إنجليزية وتركية، قابلة للبحث بالأسماء والأماكن والمواضيع.',
+    nav_about: 'من نحن', nav_gallery: 'المعرض', nav_contact: 'اتصل بنا', nav_library: 'المكتبة', nav_archive: 'الأرشيف', arc_desc: 'وثائق الإمبراطورية الروسية عن احتلال شركيسيا وتهجير الشركس، 1827–1907: النصوص الروسية الأصلية مع ترجمات إنجليزية وتركية، قابلة للبحث بالأسماء والأماكن والمواضيع.',
     hero_eyebrow: 'النشاط الثقافي والسياسي الشركسي',
     hero_title: 'يوم <em>المقاومة</em>',
     hero_sub: 'فضاء للثقافة الجذرية والعمل الشعبي والذاكرة الجماعية. نوثّق. ننظّم. لا نغض الطرف.',
