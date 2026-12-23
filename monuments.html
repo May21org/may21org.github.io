@@ -92,7 +92,7 @@
 </div>
 <div class="chips" id="chips" role="group" aria-label="Places"></div>
 <div class="legend" data-i="legend"></div>
-<p class="note" style="font-size:13px;color:var(--pale);margin-top:6px">Coastline, rivers and peaks: Natural Earth. Relief: NASA shaded relief.</p>
+<p class="note" id="mapcr" style="font-size:13px;color:var(--pale);margin-top:6px">Coastline, rivers and peaks: Natural Earth. Relief: NASA shaded relief.</p>
 </div></section>
 
 <section class="band" style="background:var(--bg2)"><div class="wrap">
@@ -243,10 +243,12 @@ function drawMap(){const t=T[L];$("#pins").innerHTML=Object.entries(C).map(([k,c
 $("#chips").innerHTML=Object.entries(C).sort((p,q)=>cname(p[1]).localeCompare(cname(q[1]))).map(([k,c])=>`<button data-k="${k}" aria-pressed="${k==SEL}">${cname(c)} · ${items(k).length}</button>`).join("");
 const c=C[SEL],a=items(SEL);$("#panel").innerHTML=`<h3>${cname(c)}</h3>${c.o?`<div class="place">${t.lab.orig}: <b>${c.o}</b></div>`:""}<ul>${a.map(x=>`<li><a href="${x.h}"><b>${x.y}</b>${x.n}</a></li>`).join("")}</ul>`}
 for(const id of ["#pins","#chips"])$(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b||!b.dataset.k)return;SEL=b.dataset.k;drawMap()});
-function render(){const t=T[L];
+const PHOTO={en:"Photo",tr:"Fotoğraf",ru:"Фото",de:"Foto",ar:"صورة",kbd:"Сурэт",ady:"Сурэт"};
+const MAPCR={en:"Coastline, rivers and peaks: Natural Earth. Relief: NASA shaded relief.",tr:"Kıyı şeridi, nehirler ve zirveler: Natural Earth. Rölyef: NASA gölgeli rölyef.",ru:"Береговая линия, реки и вершины: Natural Earth. Рельеф: NASA shaded relief.",de:"Küstenlinie, Flüsse und Gipfel: Natural Earth. Relief: NASA-Schummerung.",ar:"الساحل والأنهار والقمم: Natural Earth. التضاريس: NASA shaded relief.",kbd:"Тенджыз Ӏуфэр, псыхъуэхэр, щыгухэр: Natural Earth. Рельефыр: NASA.",ady:"Хы Ӏушъор, псыхъохэр, шыгухэр: Natural Earth. Рельефыр: NASA."};
+function render(){const t=T[L];if($("#mapcr"))$("#mapcr").textContent=MAPCR[L]||MAPCR.en;
 document.querySelectorAll("[data-i]").forEach(el=>el.innerHTML=t[el.dataset.i]);document.querySelectorAll("[data-alt]").forEach(el=>el.alt=t[el.dataset.alt].split(/\. (?:Photo|Fotoğraf|Фото|Foto|صورة|Сурэт)/)[0]);
-$("#ledger").innerHTML=t.eras.map((er,ei)=>`<div class="era"><h3>${er}</h3><p>${t.erasP[ei]}</p>${M.filter(m=>m.e==ei).map(m=>`<article class="item" id="m-${M.indexOf(m)}"><div class="yr">${m.y}${m.y2?`<small>${t.lab.rest} ${m.y2}</small>`:""}${m.f=="plan"?`<small>${t.lab.plan}</small>`:""}</div><div><h4>${m.n[L]}</h4><div class="place">${m.p[L]}${m.o?` · ${t.lab.orig}: <b>${m.o}</b>`:""}</div><p>${m.d[L]}</p>${m.src?`<p class="srcl">${t.lab.src}: <a href="${m.src.u}">${m.src.t}</a></p>`:""}</div>${m.im?`<figure class="ph"><img src="img/monuments/${m.im}.jpg" alt="${m.n[L]}, ${m.p[L]}" loading="lazy">${m.cr?`<figcaption>Photo: ${m.cr}, Wikimedia Commons</figcaption>`:""}</figure>`:""}</article>`).join("")}</div>`).join("");
-$("#myth").innerHTML=t.mythC.map(c=>`<div class="card"><figure class="ph" style="margin-bottom:14px"><img src="img/monuments/${c[3]}.jpg" alt="${c[1]}" loading="lazy"><figcaption>Photo: ${c[4]}, Wikimedia Commons</figcaption></figure><div class="place">${c[0]}</div><h3>${c[1]}</h3><p>${c[2]}</p></div>`).join("");
+$("#ledger").innerHTML=t.eras.map((er,ei)=>`<div class="era"><h3>${er}</h3><p>${t.erasP[ei]}</p>${M.filter(m=>m.e==ei).map(m=>`<article class="item" id="m-${M.indexOf(m)}"><div class="yr">${m.y}${m.y2?`<small>${t.lab.rest} ${m.y2}</small>`:""}${m.f=="plan"?`<small>${t.lab.plan}</small>`:""}</div><div><h4>${m.n[L]}</h4><div class="place">${m.p[L]}${m.o?` · ${t.lab.orig}: <b>${m.o}</b>`:""}</div><p>${m.d[L]}</p>${m.src?`<p class="srcl">${t.lab.src}: <a href="${m.src.u}">${m.src.t}</a></p>`:""}</div>${m.im?`<figure class="ph"><img src="img/monuments/${m.im}.jpg" alt="${m.n[L]}, ${m.p[L]}" loading="lazy">${m.cr?`<figcaption>${PHOTO[L]||PHOTO.en}: ${m.cr}, Wikimedia Commons</figcaption>`:""}</figure>`:""}</article>`).join("")}</div>`).join("");
+$("#myth").innerHTML=t.mythC.map(c=>`<div class="card"><figure class="ph" style="margin-bottom:14px"><img src="img/monuments/${c[3]}.jpg" alt="${c[1]}" loading="lazy"><figcaption>${PHOTO[L]||PHOTO.en}: ${c[4]}, Wikimedia Commons</figcaption></figure><div class="place">${c[0]}</div><h3>${c[1]}</h3><p>${c[2]}</p></div>`).join("");
 $("#read").innerHTML=t.read.map(c=>`<div class="card"><h3>${c[0]}</h3><p>${c[1]}</p></div>`).join("");
 drawMap();draw()}
 window.monSetLang=function(l){L=T[l]?l:"en";render()};

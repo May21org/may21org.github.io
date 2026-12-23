@@ -14,7 +14,8 @@
     "editions": {
       "tr": {
         "description": "Yedi bölge uzmanına göre Çerkesçe ve Balkarca aile içinde neden geriliyor: genç ebeveynler eğitim ve kariyer için Rusçayı seçiyor, dilleri koruma çağrıları ise günlük kullanımı geri getirmiyor. Nisan 2026 tarihli küçük ölçekli bir anket. Rusça makale.",
-        "type": "Makale"
+        "type": "Makale",
+        "title": "Kamusal Söylem ile Ebeveyn Pragmatizmi Arasında: Kabardey-Balkarya’nın Ana Dillerinin Geleceğine Uzman Bakışı"
       },
       "ru": {
         "title": "Между публичной риторикой и родительским прагматизмом: экспертный взгляд на будущее родных языков Кабардино-Балкарии",
@@ -24,21 +25,26 @@
       },
       "de": {
         "description": "Sieben regionale Fachleute darüber, warum Tscherkessisch und Balkarisch in den Familien an Boden verlieren: Junge Eltern wählen Russisch für Schule und Beruf, und öffentliche Aufrufe zum Erhalt der Sprachen haben den alltäglichen Gebrauch nicht zurückgebracht. Eine kleine Befragung vom April 2026. Russischsprachiger Artikel.",
-        "type": "Fachartikel"
+        "type": "Fachartikel",
+        "title": "Zwischen öffentlicher Rhetorik und elterlichem Pragmatismus: Ein Expertenblick auf die Zukunft der Muttersprachen Kabardino-Balkariens"
       },
       "ar": {
         "description": "سبعة خبراء من المنطقة يشرحون لماذا تتراجع اللغتان الشركسية والبلقارية داخل الأسرة: يختار الآباء الشباب الروسية من أجل الدراسة والعمل، ولم تُعِد الدعوات العلنية إلى حفظ اللغتين استخدامهما اليومي. استطلاع صغير أُجري في أبريل 2026. المقال بالروسية.",
-        "type": "مقالة علمية"
+        "type": "مقالة علمية",
+        "title": "بين الخطاب العام والبراغماتية الأبوية: رؤية الخبراء لمستقبل اللغات الأم في قباردينو-بلقاريا"
       },
       "kbd": {
         "description": "Адыгэбзэмрэ балъкъэрыбзэмрэ унагъуэм зэрыщымащӏэ хъум теухуауэ щӏэныгъэлӏрэ ӏэщӏагъэлӏу цӏыху 7-м я еплъыкӏэ: адэ-анэ щӏалэхэм еджэныгъэмрэ ӏэнатӏэмрэ папщӏэ урысыбзэр къыхах. 2026 гъэм и мэлыжьыхь мазэм екӏуэкӏа упщӏэныгъэ цӏыкӏу. Урысыбзэкӏэ тхащ.",
-        "type": "Щӏэныгъэ тхыгъэ"
+        "type": "Щӏэныгъэ тхыгъэ",
+        "title": "Между публичной риторикой и родительским прагматизмом: экспертный взгляд на будущее родных языков Кабардино-Балкарии"
       },
       "ady": {
         "description": "Адыгабзэмрэ балъкъарыбзэмрэ унагъом зэрэщымакӀэ хъурэм фэгъэхьыгъэу шӀэныгъэлэжь ыкӀи ӀэпэӀэсэ нэбгыри 7-мэ яеплъыкӀ: ны-тыхэу ныбжьыкӀэхэм еджэнымрэ ӀэнатӀэмрэ апае урысыбзэр къыхахы. 2026-рэ илъэсым мэлылъфэгъу мазэм рагъэкӀокӀыгъэ упчӀэн цӀыкӀу. УрысыбзэкӀэ тхыгъэ.",
-        "type": "ШӀэныгъэ тхыгъэ"
+        "type": "ШӀэныгъэ тхыгъэ",
+        "title": "Между публичной риторикой и родительским прагматизмом: экспертный взгляд на будущее родных языков Кабардино-Балкарии"
       }
-    }
+    },
+    "orig_title": "Между публичной риторикой и родительским прагматизмом: экспертный взгляд на будущее родных языков Кабардино-Балкарии"
   },
   {
     "type": "Article",
@@ -478,42 +484,48 @@
         "title": "Tarihimizi Kimse Bizim Yerimize Yazamaz — Suriye Çerkes Kabileler Meclisi",
         "description": "Suriye Çerkes Kabileler Meclisi, 25 Ekim – 3 Kasım 2026 Moskova programını ve 1557 “gönüllü katılım” anlatısını reddediyor; orada çıkan hiçbir şeyin Suriye Çerkeslerini bağlamadığını ve temsil etmediğini ilan ediyor.",
         "url": "documents/2026-11-syria-tribal-council.html?lang=tr",
-        "lang": "TR"
+        "lang": "TR",
+        "author": "Suriye Çerkes Kabileler Meclisi"
       },
       "ru": {
         "type": "Заявление",
         "title": "Никто не напишет нашу историю за нас — Совет черкесских племён Сирии",
         "description": "Совет черкесских племён Сирии отвергает московскую программу 25 октября – 3 ноября 2026 года и версию о «добровольном вхождении» 1557 года и заявляет, что ничто из прозвучавшего там не обязывает и не представляет черкесов Сирии.",
         "url": "documents/2026-11-syria-tribal-council.html?lang=ru",
-        "lang": "РУС"
+        "lang": "РУС",
+        "author": "Черкесский племенной совет в Сирии"
       },
       "de": {
         "type": "Erklärung",
         "title": "Niemand schreibt unsere Geschichte für uns — Rat der tscherkessischen Stämme in Syrien",
         "description": "Der Rat der tscherkessischen Stämme in Syrien weist das Moskauer Programm vom 25. Oktober bis 3. November 2026 und die Erzählung vom „freiwilligen Anschluss“ 1557 zurück und erklärt, dass nichts davon die Tscherkessen Syriens bindet oder vertritt.",
         "url": "documents/2026-11-syria-tribal-council.html?lang=de",
-        "lang": "DE"
+        "lang": "DE",
+        "author": "Tscherkessischer Stammesrat in Syrien"
       },
       "ar": {
         "type": "بيان",
         "title": "لن نسمح لأحد أن يكتب تاريخنا نيابة عنا — مجلس القبائل الشركسية في سوريا",
         "description": "مجلس القبائل الشركسية في سوريا يرفض اجتماع موسكو (25 تشرين الأول – 3 تشرين الثاني 2026) ورواية «الانضمام الطوعي عام 1557»، ويؤكد أن ما صدر عنه لا يلزم الشعب الشركسي في سوريا ولا يمثله.",
         "url": "documents/2026-11-syria-tribal-council.html?lang=ar",
-        "lang": "عر"
+        "lang": "عر",
+        "author": "المجلس العشائري الشركسي في سوريا"
       },
       "kbd": {
         "type": "Тхыгъэ",
         "title": "Ди Тхыдэр Зыми Ди ПӀэкӀэ Итхынукъым",
         "description": "Сирием щыӀэ Адыгэ Лъэпкъхэм я Хасэм Москва щекӀуэкӀа зэхуэсыр къызэримыщтэр утыку кърихьащ.",
         "url": "documents/2026-11-syria-tribal-council.html?lang=kbd",
-        "lang": "КАБ"
+        "lang": "КАБ",
+        "author": "Сирием и Адыгэ Хасэ"
       },
       "ady": {
         "type": "Тхыгъэ",
         "title": "Ти Тарихъ Зыми Ти ЧӀыпӀэкӀэ Ытхыщтэп",
         "description": "Сирием щыӀэ Адыгэ Лъэпкъхэм я Хасэ Москва щыкӀогъэ зэхэсыгъор зэримыштэрэр къыӀуагъ.",
         "url": "documents/2026-11-syria-tribal-council.html?lang=ady",
-        "lang": "АДЫ"
+        "lang": "АДЫ",
+        "author": "Сирием ит Адыгэ Хасэ"
       }
     }
   },
@@ -531,42 +543,48 @@
         "title": "Bizim Adımıza Değil — 44 Diaspora Kuruluşundan Ortak Açıklama",
         "description": "44 Çerkes/Kafkas diaspora kuruluşu, 28 Ekim 2026 Moskova toplantısını protesto ediyor, “gönüllü katılım” anlatısını reddediyor ve katılımcıların Çerkes halkını temsil etmediğini ilan ediyor.",
         "url": "documents/2026-11-joint-statement-44.html?lang=tr",
-        "lang": "TR"
+        "lang": "TR",
+        "author": "44 Çerkes/Kafkas diaspora kuruluşu"
       },
       "ru": {
         "type": "Заявление",
         "title": "Не от нашего имени — совместное заявление 44 организаций диаспоры",
         "description": "44 организации черкесской и кавказской диаспоры протестуют против московской встречи 28 октября 2026 года, отвергают нарратив о «добровольном вхождении» и заявляют, что её участники не представляют черкесский народ.",
         "url": "documents/2026-11-joint-statement-44.html?lang=ru",
-        "lang": "РУС"
+        "lang": "РУС",
+        "author": "44 черкесские и кавказские организации диаспоры"
       },
       "de": {
         "type": "Erklärung",
         "title": "Nicht in unserem Namen — Gemeinsame Erklärung von 44 Diaspora-Organisationen",
         "description": "44 tscherkessische und kaukasische Diaspora-Organisationen protestieren gegen das Moskauer Treffen vom 28. Oktober 2026, weisen die Erzählung vom „freiwilligen Anschluss“ zurück und erklären, dass die Teilnehmer nicht für das tscherkessische Volk sprechen.",
         "url": "documents/2026-11-joint-statement-44.html?lang=de",
-        "lang": "DE"
+        "lang": "DE",
+        "author": "44 tscherkessische/kaukasische Diaspora-Organisationen"
       },
       "ar": {
         "type": "بيان",
         "title": "ليس باسمنا — بيان مشترك لـ44 منظمة من الشتات",
         "description": "44 منظمة شركسية وقوقازية في الشتات تحتج على لقاء موسكو في 28 تشرين الأول/أكتوبر 2026، وترفض رواية «الانضمام الطوعي»، وتعلن أن المشاركين فيه لا يمثلون الشعب الشركسي.",
         "url": "documents/2026-11-joint-statement-44.html?lang=ar",
-        "lang": "عر"
+        "lang": "عر",
+        "author": "44 منظمة شركسية وقوقازية في الشتات"
       },
       "kbd": {
         "type": "Тхыгъэ",
         "title": "Ди ЦӀэкӀэ – Хьэуэ",
         "description": "Диаспорэм щыӀэ адыгэ, кавказ зэгухьэныгъэ 44-м Москва жэпуэгъуэм и 28-м щекӀуэкӀа зэхуэсыр къызэрамыщтэр утыку къыщрахьащ.",
         "url": "documents/2026-11-joint-statement-44.html?lang=kbd",
-        "lang": "КАБ"
+        "lang": "КАБ",
+        "author": "Хэхэс щыӀэ адыгэ, кавказ зэгухьэныгъэ 44"
       },
       "ady": {
         "type": "Тхыгъэ",
         "title": "Ти ЦӀэкӀэ – Хьау",
         "description": "Диаспорэм щыӀэ адыгэ, кавказ зэгухьэныгъэ 44-мэ Москва чъэпыогъум и 28-м щыкӀогъэ зэхэсыгъор зэрамыштэрэр къаӀуагъ.",
         "url": "documents/2026-11-joint-statement-44.html?lang=ady",
-        "lang": "АДЫ"
+        "lang": "АДЫ",
+        "author": "Хэхэс щыӀэ адыгэ, кавказ зэхэщэн 44"
       }
     }
   },
@@ -798,23 +816,28 @@
       },
       "ru": {
         "description": "Монография издательства Rutgers University Press о Русско-Черкесской войне, геноцидных кампаниях 1821–1822 и 1863–1864 годов и пяти поколениях диаспоры вплоть до Олимпиады в Сочи. Доступна на Project MUSE через библиотеку или для покупки.",
-        "type": "Книга"
+        "type": "Книга",
+        "title": "Черкесский геноцид"
       },
       "de": {
         "description": "Monografie bei Rutgers University Press über den Russisch-Tscherkessischen Krieg, die Völkermordkampagnen von 1821–22 und 1863–64 und fünf Generationen Diaspora bis zu den Olympischen Spielen in Sotschi. Über Project MUSE mit Bibliothekszugang lesbar oder käuflich.",
-        "type": "Buch"
+        "type": "Buch",
+        "title": "Der Genozid an den Tscherkessen"
       },
       "ar": {
         "description": "دراسة صادرة عن مطبعة جامعة روتجرز حول الحرب الروسية الشركسية وحملتي الإبادة في 1821–1822 و1863–1864 وخمسة أجيال من الشتات حتى أولمبياد سوتشي. متاحة عبر Project MUSE بوصول مكتبي أو للشراء.",
-        "type": "كتاب"
+        "type": "كتاب",
+        "title": "الإبادة الجماعية للشركس"
       },
       "kbd": {
         "description": "Rutgers University Press тедзапӏэм къыдигъэкӏа монографиещ: Урыс-адыгэ зауэр, 1821–1822 гъэхэмрэ 1863–1864 гъэхэмрэ екӏуэкӏа геноцид зекӏуэхэр, диаспорэм и лъэужитху Сочи Олимпиадэм нэс. Project MUSE-м библиотекэкӏэ щеджэ е къыщащэху хъунущ.",
-        "type": "Тхылъ"
+        "type": "Тхылъ",
+        "title": "Черкесский геноцид"
       },
       "ady": {
         "description": "Rutgers University Press къыдигъэкӀыгъэ монографие: Урыс-адыгэ заор, 1821–1822 ыкӀи 1863–1864 илъэсхэм рекӀокӀыгъэ геноцид зекӀохэр, диаспорэм илъэуж тфы Сочи Олимпиадэм нэс. Project MUSE-м библиотекэкӀэ щеджэн е къыщэпщэфын плъэкӀыщт.",
-        "type": "Тхылъ"
+        "type": "Тхылъ",
+        "title": "Черкесский геноцид"
       }
     }
   },
@@ -831,27 +854,33 @@
     "editions": {
       "tr": {
         "description": "Mark Levene ve Penny Roberts'ın derlediği The Massacre in History (Berghahn Books, War and Genocide dizisi, 1. cilt) kitabının 7. bölümü. 1860'lardaki katliamları ve sürgünleri inceliyor ve bunların soykırım sayılıp sayılmayacağını soruyor. Yayınevinden temin edilebilir.",
-        "type": "Kitap bölümü"
+        "type": "Kitap bölümü",
+        "title": "Çerkesler: Unutulmuş Bir Soykırım mı?"
       },
       "ru": {
         "description": "Глава 7 сборника The Massacre in History под редакцией Марка Левина и Пенни Робертс (Berghahn Books, серия War and Genocide, т. 1). Рассматривает массовые убийства и депортации 1860-х годов и ставит вопрос, являются ли они геноцидом. Доступна у издателя.",
-        "type": "Глава в книге"
+        "type": "Глава в книге",
+        "title": "Черкесы: забытый геноцид?"
       },
       "de": {
         "description": "Kapitel 7 des Sammelbands The Massacre in History, hrsg. von Mark Levene und Penny Roberts (Berghahn Books, Reihe War and Genocide, Bd. 1). Untersucht die Massaker und Deportationen der 1860er-Jahre und fragt, ob sie einen Völkermord darstellen. Beim Verlag erhältlich.",
-        "type": "Buchkapitel"
+        "type": "Buchkapitel",
+        "title": "Die Tscherkessen: Ein vergessener Genozid?"
       },
       "ar": {
         "description": "الفصل السابع من كتاب The Massacre in History بتحرير مارك ليفين وبيني روبرتس (دار Berghahn Books، سلسلة War and Genocide، المجلد الأول). يدرس مجازر ستينيات القرن التاسع عشر وعمليات التهجير ويتساءل عمّا إذا كانت ترقى إلى الإبادة الجماعية. متاح لدى الناشر.",
-        "type": "فصل في كتاب"
+        "type": "فصل في كتاب",
+        "title": "الشركس: إبادة جماعية منسية؟"
       },
       "kbd": {
         "description": "Марк Левинрэ Пенни Робертсрэ зэхагъэува The Massacre in History тхылъым (Berghahn Books) и ебланэ Ӏыхьэ. 1860 гъэхэм екӏуэкӏа укӏыгъэхэмрэ ирахуэкӏыгъэхэмрэ зэпеплъыхь, ахэр геноциду плъытэ хъуну пӏэрэ жиӏэу упщӏэ къегъэув. Тедзапӏэм къыщащэху хъунущ.",
-        "type": "Тхылъым щыщ Ӏыхьэ"
+        "type": "Тхылъым щыщ Ӏыхьэ",
+        "title": "Черкесы: забытый геноцид?"
       },
       "ady": {
         "description": "Марк Левинрэ Пенни Робертсрэ зэхагъэуцогъэ The Massacre in History тхылъым (Berghahn Books) иябланэрэ Ӏахь. 1860-рэ илъэсхэм рекӀокӀыгъэ укӀыгъэхэр ыкӀи рафыжьыгъэхэр зэхефы, ахэр геноцидэу плъытэн плъэкӀыщта упчӀэр къеӀэты. ТедзапӀэм къыщыпщэфын плъэкӀыщт.",
-        "type": "Тхылъым щыщ Ӏахь"
+        "type": "Тхылъым щыщ Ӏахь",
+        "title": "Черкесы: забытый геноцид?"
       }
     }
   },
@@ -868,27 +897,33 @@
     "editions": {
       "tr": {
         "description": "Osmanlı devletinin yaklaşık bir milyon Kuzey Kafkasyalı mülteciyi Balkanlar, Anadolu ve Levant'ta nasıl iskân ettiği; Türkiye, Ürdün, Bulgaristan, Rusya, Gürcistan ve Birleşik Krallık arşivlerine dayanıyor. Stanford Dijital Deposu'ndan ücretsiz indirilebilir (CC BY-NC-ND).",
-        "type": "Doktora tezi"
+        "type": "Doktora tezi",
+        "title": "İmparatorluk Sığınağı: Rusya’dan Gelen Müslümanların Osmanlı İmparatorluğu’na İskânı, 1860–1914"
       },
       "ru": {
         "description": "Как Османское государство расселило около миллиона беженцев с Северного Кавказа на Балканах, в Анатолии и Леванте — на основе архивов Турции, Иордании, Болгарии, России, Грузии и Великобритании. Свободно доступна в цифровом репозитории Стэнфорда (CC BY-NC-ND).",
-        "type": "Диссертация (PhD)"
+        "type": "Диссертация (PhD)",
+        "title": "Имперское убежище: переселение мусульман из России в Османскую империю, 1860–1914"
       },
       "de": {
         "description": "Wie der osmanische Staat rund eine Million Geflüchtete aus dem Nordkaukasus auf dem Balkan, in Anatolien und in der Levante ansiedelte – auf Grundlage von Archiven in der Türkei, Jordanien, Bulgarien, Russland, Georgien und Großbritannien. Frei herunterladbar (CC BY-NC-ND) im Stanford Digital Repository.",
-        "type": "Dissertation"
+        "type": "Dissertation",
+        "title": "Imperiale Zuflucht: Die Ansiedlung von Muslimen aus Russland im Osmanischen Reich, 1860–1914"
       },
       "ar": {
         "description": "كيف وطّنت الدولة العثمانية نحو مليون لاجئ من شمال القوقاز في البلقان والأناضول وبلاد الشام، استنادًا إلى أرشيفات في تركيا والأردن وبلغاريا وروسيا وجورجيا والمملكة المتحدة. متاحة للتنزيل مجانًا (CC BY-NC-ND) من المستودع الرقمي لجامعة ستانفورد.",
-        "type": "أطروحة دكتوراه"
+        "type": "أطروحة دكتوراه",
+        "title": "ملاذ إمبراطوري: توطين المسلمين القادمين من روسيا في الدولة العثمانية، 1860–1914"
       },
       "kbd": {
         "description": "Уэсмэн къэралыгъуэм Ишхъэрэ Кавказым къикӏа мелуан хуэдиз щӏыпӏэншэхэр Балканхэм, Анатолэм, Левантым зэрыщитӏысхьар — Тыркум, Иорданием, Болгарием, Урысейм, Грузием, Инджылызым я архивхэм тету. Стэнфорд и цифрэ хъумапӏэм пщӏэншэу къыщыпх хъунущ (CC BY-NC-ND).",
-        "type": "Доктор диссертацэ"
+        "type": "Доктор диссертацэ",
+        "title": "Имперское убежище: переселение мусульман из России в Османскую империю, 1860–1914"
       },
       "ady": {
         "description": "Усманыкъо къэралыгъом Темыр Кавказым къикӀыгъэ мелуан фэдиз хэкужъ зыбгынагъэхэр Балканхэм, Анатолием, Левантым зэрэщигъэтӀысхьагъэхэр — Тыркуем, Иорданием, Болгарием, Урысыем, Грузием, Британием яархивхэм атетэу. Стэнфорд ицифрэ хъумапӀэ уасэ хэмылъэу къыщыпхын плъэкӀыщт (CC BY-NC-ND).",
-        "type": "Доктор диссертацие"
+        "type": "Доктор диссертацие",
+        "title": "Имперское убежище: переселение мусульман из России в Османскую империю, 1860–1914"
       }
     }
   },
@@ -905,27 +940,33 @@
     "editions": {
       "tr": {
         "description": "Çerkeslerin ulusötesi örgütlenmesi ve anma pratikleri ile 1864 sürgününün soykırım olarak tanınması mücadelesi. Tez yayımlanmamıştır: bir kopyasını Kopenhag Üniversitesi kütüphanesinden ya da yazardan isteyebilirsiniz.",
-        "type": "Doktora tezi"
+        "type": "Doktora tezi",
+        "title": "Çerkes Uyanışı: Tanınma Arayışı"
       },
       "ru": {
         "description": "Транснациональная мобилизация и мемориализация черкесов и кампания за признание изгнания 1864 года геноцидом. Диссертация не опубликована: копию можно запросить через библиотеку Копенгагенского университета или у автора.",
-        "type": "Диссертация (PhD)"
+        "type": "Диссертация (PhD)",
+        "title": "Черкесское возрождение: стремление к признанию"
       },
       "de": {
         "description": "Transnationale Mobilisierung und Erinnerungskultur der Tscherkessen sowie die Kampagne, das Exil von 1864 als Völkermord anerkennen zu lassen. Unveröffentlicht: eine Kopie kann über die Bibliothek der Universität Kopenhagen oder beim Autor angefragt werden.",
-        "type": "Dissertation"
+        "type": "Dissertation",
+        "title": "Die tscherkessische Wiederbelebung: Das Streben nach Anerkennung"
       },
       "ar": {
         "description": "التعبئة الشركسية العابرة للحدود وإحياء الذاكرة، وحملة الاعتراف بتهجير عام 1864 إبادةً جماعية. الأطروحة غير منشورة: يمكن طلب نسخة عبر مكتبة جامعة كوبنهاغن أو من المؤلف.",
-        "type": "أطروحة دكتوراه"
+        "type": "أطروحة دكتوراه",
+        "title": "النهضة الشركسية: السعي إلى الاعتراف"
       },
       "kbd": {
         "description": "Адыгэхэр къэрал зэмылӏэужьыгъуэхэм зэрыщызэгухьэр, гукъэкӏыжыр, 1864 гъэм хэкум зэрырахуар геноциду къалъытэным папщӏэ бэнэныгъэр. Диссертацэр къыдагъэкӏакъым: и копиер Копенгаген университетым и библиотекэм е авторым лъыщӏэ хъунущ.",
-        "type": "Доктор диссертацэ"
+        "type": "Доктор диссертацэ",
+        "title": "Черкесское возрождение: стремление к признанию"
       },
       "ady": {
         "description": "Адыгэхэр къэралыгъо зэфэшъхьафхэм зэращызэхахьэрэр, агу къэкӀыжьыныр, 1864-рэ илъэсым хэкум зэрарафыжьыгъэр геноцидэу алъытэным пае бэнэныгъэр. Диссертацием къыдагъэкӀыгъэп: икопие Копенгаген университетым ибиблиотекэ е авторым епщэн плъэкӀыщт.",
-        "type": "Доктор диссертацие"
+        "type": "Доктор диссертацие",
+        "title": "Черкесское возрождение: стремление к признанию"
       }
     }
   },
@@ -942,27 +983,33 @@
     "editions": {
       "tr": {
         "description": "Osmanlı'nın son yıllarından erken Cumhuriyet dönemine Anadolu'daki Çerkes diasporası. SOAS araştırma deposundan ücretsiz indirilebilir (CC BY-NC-ND).",
-        "type": "Doktora tezi"
+        "type": "Doktora tezi",
+        "title": "İç Savaş, Şiddet ve Milliyet: İmparatorluktan Ulus Devlete Türkiye’de Çerkesler (1918–1938)"
       },
       "ru": {
         "description": "Черкесская диаспора в Анатолии от последних лет Османской империи до ранней Турецкой Республики. Свободно доступна в репозитории SOAS (CC BY-NC-ND).",
-        "type": "Диссертация (PhD)"
+        "type": "Диссертация (PhD)",
+        "title": "Гражданская война, насилие и национальность от империи к национальному государству: черкесы в Турции (1918–1938)"
       },
       "de": {
         "description": "Die tscherkessische Diaspora in Anatolien von den letzten osmanischen Jahren bis zur frühen Türkischen Republik. Frei herunterladbar (CC BY-NC-ND) im Repositorium der SOAS.",
-        "type": "Dissertation"
+        "type": "Dissertation",
+        "title": "Bürgerkrieg, Gewalt und Nationalität vom Imperium zum Nationalstaat: Die Tscherkessen in der Türkei (1918–1938)"
       },
       "ar": {
         "description": "الشتات الشركسي في الأناضول من السنوات العثمانية الأخيرة حتى بدايات الجمهورية التركية. متاحة للتنزيل مجانًا (CC BY-NC-ND) من مستودع SOAS.",
-        "type": "أطروحة دكتوراه"
+        "type": "أطروحة دكتوراه",
+        "title": "الحرب الأهلية والعنف والقومية من الإمبراطورية إلى الدولة القومية: الشركس في تركيا (1918–1938)"
       },
       "kbd": {
         "description": "Уэсмэн къэралыгъуэм и иужьрей илъэсхэм щегъэжьауэ Тырку Республикэм и япэ илъэсхэм нэс Анатолэм щыӏа адыгэ диаспорэр. SOAS и хъумапӏэм пщӏэншэу къыщыпх хъунущ (CC BY-NC-ND).",
-        "type": "Доктор диссертацэ"
+        "type": "Доктор диссертацэ",
+        "title": "Гражданская война, насилие и национальность от империи к национальному государству: черкесы в Турции (1918–1938)"
       },
       "ady": {
         "description": "Усманыкъо къэралыгъом иилъэс кӀэужхэм къыщегъэжьагъэу Тырку Республикэм иапэрэ илъэсхэм нэс Анатолием щыӀэгъэ адыгэ диаспорэр. SOAS ихъумапӀэ уасэ хэмылъэу къыщыпхын плъэкӀыщт (CC BY-NC-ND).",
-        "type": "Доктор диссертацие"
+        "type": "Доктор диссертацие",
+        "title": "Гражданская война, насилие и национальность от империи к национальному государству: черкесы в Турции (1918–1938)"
       }
     }
   },
@@ -980,27 +1027,33 @@
     "editions": {
       "tr": {
         "description": "Çerkes mültecilerin Osmanlı Karadeniz limanlarına varışı ve Osmanlı'nın tepkisi; İngiliz konsoloslarının, gazetecilerin ve diğer görgü tanıklarının raporlarına dayanıyor.",
-        "type": "Yüksek lisans tezi"
+        "type": "Yüksek lisans tezi",
+        "title": "Osmanlı İmparatorluğu’na İlk ‘Çerkes Göçü’ (1858–1867) ve Osmanlı’nın Tepkisi"
       },
       "ru": {
         "description": "Прибытие черкесских беженцев в османские черноморские порты и реакция Османской империи — по донесениям британских консулов, журналистов и других очевидцев.",
-        "type": "Магистерская диссертация"
+        "type": "Магистерская диссертация",
+        "title": "Первый «черкесский исход» в Османскую империю (1858–1867) и ответ Османской империи"
       },
       "de": {
         "description": "Die Ankunft tscherkessischer Geflüchteter in den osmanischen Schwarzmeerhäfen und die Reaktion des Osmanischen Reiches, auf Grundlage von Berichten britischer Konsuln, Journalisten und anderer Augenzeugen.",
-        "type": "Masterarbeit"
+        "type": "Masterarbeit",
+        "title": "Der erste ‚tscherkessische Exodus‘ ins Osmanische Reich (1858–1867) und die osmanische Reaktion"
       },
       "ar": {
         "description": "وصول اللاجئين الشركس إلى الموانئ العثمانية على البحر الأسود واستجابة الدولة العثمانية، استنادًا إلى تقارير القناصل البريطانيين والصحفيين وشهود عيان آخرين.",
-        "type": "رسالة ماجستير"
+        "type": "رسالة ماجستير",
+        "title": "«الخروج الشركسي» الأول إلى الدولة العثمانية (1858–1867) والاستجابة العثمانية"
       },
       "kbd": {
         "description": "Адыгэ щӏыпӏэншэхэр Уэсмэн къэралыгъуэм и Хы Фӏыцӏэ Ӏуфэ къалэхэм зэрынэсар, Уэсмэн къэралыгъуэр абы зэрыхущытар — инджылыз консулхэм, журналистхэм, нэгъуэщӏ щыхьэтхэм я хъыбархэм тету.",
-        "type": "Магистр диссертацэ"
+        "type": "Магистр диссертацэ",
+        "title": "Первый «черкесский исход» в Османскую империю (1858–1867) и ответ Османской империи"
       },
       "ady": {
         "description": "Адыгэ хэкужъ зыбгынагъэхэр Усманыкъо къэралыгъом иХы ШӀуцӀэ Ӏушъо къалэхэм зэрэнэсыгъэхэр ыкӀи Усманыкъо къэралыгъор ащ зэрэфыщытыгъэр — британ консулхэм, журналистхэм, нэмыкӀ шыхьатхэм ятхыгъэхэм атетэу.",
-        "type": "Магистр диссертацие"
+        "type": "Магистр диссертацие",
+        "title": "Первый «черкесский исход» в Османскую империю (1858–1867) и ответ Османской империи"
       }
     }
   },
@@ -1018,27 +1071,33 @@
     "editions": {
       "tr": {
         "description": "Gürcistan'ın (2011) ve Ukrayna'nın Çerkes soykırımını nasıl tanıdığı ve bu tanımaların bellek siyaseti ile Rus egemenliğine direnen devletsiz halklar için ne anlama geldiği.",
-        "type": "Makale"
+        "type": "Makale",
+        "title": "Ukrayna ve Gürcistan’ın Çerkes Soykırımını Tanıması: Kuzey Kafkasya Davalarıyla Stratejik Etkileşim"
       },
       "ru": {
         "description": "Как Грузия (2011) и Украина признали геноцид черкесов и что эти признания значат для политики памяти и для народов без государства, противостоящих российскому господству.",
-        "type": "Научная статья"
+        "type": "Научная статья",
+        "title": "Признание Украиной и Грузией геноцида черкесов: стратегическое взаимодействие с северокавказской повесткой"
       },
       "de": {
         "description": "Wie Georgien (2011) und die Ukraine den Völkermord an den Tscherkessen anerkannt haben und was diese Anerkennungen für die Erinnerungspolitik und für staatenlose Völker im Widerstand gegen russische Herrschaft bedeuten.",
-        "type": "Fachartikel"
+        "type": "Fachartikel",
+        "title": "Die Anerkennung des Genozids an den Tscherkessen durch die Ukraine und Georgien: Strategisches Engagement für nordkaukasische Anliegen"
       },
       "ar": {
         "description": "كيف اعترفت جورجيا (2011) وأوكرانيا بالإبادة الجماعية للشركس، وما الذي تعنيه هذه الاعترافات لسياسات الذاكرة وللشعوب عديمة الدولة التي تقاوم الهيمنة الروسية.",
-        "type": "مقالة علمية"
+        "type": "مقالة علمية",
+        "title": "اعتراف أوكرانيا وجورجيا بالإبادة الجماعية للشركس: انخراط استراتيجي في قضايا شمال القوقاز"
       },
       "kbd": {
         "description": "Грузиемрэ (2011) Украинэмрэ адыгэ геноцидыр зэрыкъалъытар, а къэлъытэныгъэхэм гукъэкӏыж политикэмрэ Урысейм и унафэм пэщӏэт къэралыгъуэншэ лъэпкъхэмрэ папщӏэ мыхьэнэуэ яӏэр.",
-        "type": "Щӏэныгъэ тхыгъэ"
+        "type": "Щӏэныгъэ тхыгъэ",
+        "title": "Признание Украиной и Грузией геноцида черкесов: стратегическое взаимодействие с северокавказской повесткой"
       },
       "ady": {
         "description": "Грузиемрэ (2011) Украинэмрэ адыгэ геноцидыр зэралъытагъэр ыкӀи ащ гукъэкӀыжь политикэм, Урысыем ихабзэ пэуцужьырэ къэралыгъо зимыӀэ лъэпкъхэм апае мэхьанэу иӀэр.",
-        "type": "ШӀэныгъэ тхыгъэ"
+        "type": "ШӀэныгъэ тхыгъэ",
+        "title": "Признание Украиной и Грузией геноцида черкесов: стратегическое взаимодействие с северокавказской повесткой"
       }
     }
   },
@@ -1056,27 +1115,33 @@
     "editions": {
       "tr": {
         "description": "İngiliz diplomatik yazışmalarına dayanarak Dışişleri Bakanlığı'nın (Foreign Office) 1863–1864 toplu göçünü nasıl ele aldığını ve Londra'nın neden harekete geçmediğini inceliyor. Rusça makale, İngilizce özetli.",
-        "type": "Makale"
+        "type": "Makale",
+        "title": "1864’te Çerkeslerin Osmanlı İmparatorluğu’na Göçü Bağlamında Büyük Britanya’nın Tutumu ve Diplomatik Girişimleri"
       },
       "ru": {
         "description": "На основе британской дипломатической переписки: как Форин-офис реагировал на массовый исход черкесов в 1863–1864 годах и почему Лондон в итоге отказался действовать. Статья на русском языке с английской аннотацией.",
-        "type": "Научная статья"
+        "type": "Научная статья",
+        "title": "Позиция и дипломатические демарши Великобритании в связи с исходом черкесов в Османскую империю в 1864 году"
       },
       "de": {
         "description": "Auf Grundlage britischer diplomatischer Korrespondenz: wie das Foreign Office mit dem Massenexodus von 1863–64 umging und warum London letztlich nicht handelte. Russischsprachiger Artikel mit englischer Zusammenfassung.",
-        "type": "Fachartikel"
+        "type": "Fachartikel",
+        "title": "Haltung und diplomatische Demarchen Großbritanniens im Zusammenhang mit dem Exodus der Tscherkessen ins Osmanische Reich 1864"
       },
       "ar": {
         "description": "استنادًا إلى المراسلات الدبلوماسية البريطانية: كيف تعاملت وزارة الخارجية البريطانية مع النزوح الجماعي في 1863–1864 ولماذا امتنعت لندن في النهاية عن التحرك. مقال بالروسية مع ملخص بالإنجليزية.",
-        "type": "مقالة علمية"
+        "type": "مقالة علمية",
+        "title": "موقف بريطانيا العظمى ومساعيها الدبلوماسية فيما يتعلق بخروج الشركس إلى الدولة العثمانية عام 1864"
       },
       "kbd": {
         "description": "Инджылыз дипломатхэм я тхыгъэхэм тету: Инджылызым и Хамэ Ӏуэхухэмкӏэ министерствэр 1863–1864 гъэхэм екӏуэкӏа хэкуирахуэм зэрыхущытар, Лондон Ӏуэху зэрызимыхуар. Урысыбзэкӏэ тхащ, инджылызыбзэкӏэ кӏэщӏу иӏэщ.",
-        "type": "Щӏэныгъэ тхыгъэ"
+        "type": "Щӏэныгъэ тхыгъэ",
+        "title": "Позиция и дипломатические демарши Великобритании в связи с исходом черкесов в Османскую империю в 1864 году"
       },
       "ady": {
         "description": "Британ дипломатхэм ятхыгъэхэм атетэу: Британием икӀыб ӀофхэмкӀэ министерствэр 1863–1864-рэ илъэсхэм хэкум рафыжьыгъэхэм зэрафыщытыгъэр ыкӀи Лондон Ӏоф зыкӀимышӀагъэр. УрысыбзэкӀэ тхыгъэ, инджылызыбзэкӀэ кӀэкӀэу иӀ.",
-        "type": "ШӀэныгъэ тхыгъэ"
+        "type": "ШӀэныгъэ тхыгъэ",
+        "title": "Позиция и дипломатические демарши Великобритании в связи с исходом черкесов в Османскую империю в 1864 году"
       }
     }
   },
@@ -1094,27 +1159,33 @@
     "editions": {
       "tr": {
         "description": "İngiliz Dışişleri belgelerine (FO 97/424, FO 881) dayanarak sürgünün, Trabzon ve Samsun'daki mülteci kamplarının, denizdeki ölümlerin ve hayatta kalanların Osmanlı topraklarına iskânının ayrıntılı bir yeniden kurgusu.",
-        "type": "Makale"
+        "type": "Makale",
+        "title": "İngiliz Belgelerine Göre Osmanlı İmparatorluğu’nda Çerkes Göçü ve İskânı, 1857–1864"
       },
       "ru": {
         "description": "Подробная реконструкция по документам Форин-офиса (FO 97/424, FO 881): изгнание, лагеря беженцев в Трабзоне и Самсуне, гибель людей в море и расселение выживших по Османской империи.",
-        "type": "Научная статья"
+        "type": "Научная статья",
+        "title": "Иммиграция и расселение черкесов в Османской империи по британским документам, 1857–1864"
       },
       "de": {
         "description": "Detaillierte Rekonstruktion anhand von Akten des Foreign Office (FO 97/424, FO 881): die Vertreibung, die Flüchtlingslager in Trabzon und Samsun, das Sterben auf See und die Ansiedlung der Überlebenden im Osmanischen Reich.",
-        "type": "Fachartikel"
+        "type": "Fachartikel",
+        "title": "Einwanderung und Ansiedlung der Tscherkessen im Osmanischen Reich nach britischen Dokumenten, 1857–1864"
       },
       "ar": {
         "description": "إعادة بناء مفصّلة استنادًا إلى ملفات وزارة الخارجية البريطانية (FO 97/424 وFO 881): التهجير، ومخيمات اللاجئين في طرابزون وسامسون، والوفيات في البحر، وتوطين الناجين في أنحاء الدولة العثمانية.",
-        "type": "مقالة علمية"
+        "type": "مقالة علمية",
+        "title": "هجرة الشركس واستيطانهم في الدولة العثمانية في الوثائق البريطانية، 1857–1864"
       },
       "kbd": {
         "description": "Инджылызым и Хамэ Ӏуэхухэмкӏэ министерствэм и тхылъхэм (FO 97/424, FO 881) тету: хэкуирахуэр, Трапезунтрэ Самсунрэ щыӏа щӏыпӏэншэ лагерхэр, хым щыкӏуэдахэр, псэууэ къэнахэр Уэсмэн къэралыгъуэм зэрыщитӏысхьар.",
-        "type": "Щӏэныгъэ тхыгъэ"
+        "type": "Щӏэныгъэ тхыгъэ",
+        "title": "Иммиграция и расселение черкесов в Османской империи по британским документам, 1857–1864"
       },
       "ady": {
         "description": "Британием икӀыб ӀофхэмкӀэ министерствэ идокументхэм (FO 97/424, FO 881) атетэу: хэкум рафыжьыгъэхэр, Трапезунт ыкӀи Самсун ащыӀэгъэ лагерьхэр, хым щыхэкӀодагъэхэр, псаоу къэнагъэхэр Усманыкъо къэралыгъом зэрэщагъэтӀысхьагъэхэр.",
-        "type": "ШӀэныгъэ тхыгъэ"
+        "type": "ШӀэныгъэ тхыгъэ",
+        "title": "Иммиграция и расселение черкесов в Османской империи по британским документам, 1857–1864"
       }
     }
   },
@@ -1132,27 +1203,33 @@
     "editions": {
       "tr": {
         "description": "Çerkes sürgününün devamı: Abhazya prensinin uzaklaştırılması, 1867 zorunlu göçü ve ailelerin parçalanması; İngiliz konsoloslarının kayıtlarına göre.",
-        "type": "Makale"
+        "type": "Makale",
+        "title": "İngiliz Belgelerine Göre Osmanlı İmparatorluğu’nda Abhaz Göçü ve İskânı, 1864–67"
       },
       "ru": {
         "description": "Продолжение черкесского исхода: устранение владетеля Абхазии, вынужденная эмиграция 1867 года и разлучение семей — по донесениям британских консулов.",
-        "type": "Научная статья"
+        "type": "Научная статья",
+        "title": "Иммиграция и расселение абхазов в Османской империи по британским документам, 1864–1867"
       },
       "de": {
         "description": "Die Fortsetzung des tscherkessischen Exodus: die Absetzung des Fürsten von Abchasien, die erzwungene Auswanderung von 1867 und die Trennung von Familien, wie britische Konsuln sie festhielten.",
-        "type": "Fachartikel"
+        "type": "Fachartikel",
+        "title": "Einwanderung und Ansiedlung der Abchasen im Osmanischen Reich nach britischen Dokumenten, 1864–67"
       },
       "ar": {
         "description": "تتمّة النزوح الشركسي: إقصاء أمير أبخازيا، والهجرة القسرية عام 1867، وتفريق العائلات، كما وثّقها القناصل البريطانيون.",
-        "type": "مقالة علمية"
+        "type": "مقالة علمية",
+        "title": "هجرة الأبخاز واستيطانهم في الدولة العثمانية في الوثائق البريطانية، 1864–1867"
       },
       "kbd": {
         "description": "Адыгэ хэкуирахуэм и пыщэныгъэ: Абхъаз пщым и тепщэныгъэр зэрытрахар, 1867 гъэм хэкум зэрырахуар, унагъуэхэр зэрызэпаудар — инджылыз консулхэм зэратхам тету.",
-        "type": "Щӏэныгъэ тхыгъэ"
+        "type": "Щӏэныгъэ тхыгъэ",
+        "title": "Иммиграция и расселение абхазов в Османской империи по британским документам, 1864–1867"
       },
       "ady": {
         "description": "Адыгэ хэкум рафыжьыгъэхэм ылъыкӀуагъэр: Абхъаз пщым ипащэныгъэ зэрэтырахыгъэр, 1867-рэ илъэсым хэкум зэрарафыжьыгъэхэр, унагъохэр зэрэзэпагъэкӀыгъэхэр — британ консулхэм зэратхыгъэм тетэу.",
-        "type": "ШӀэныгъэ тхыгъэ"
+        "type": "ШӀэныгъэ тхыгъэ",
+        "title": "Иммиграция и расселение абхазов в Османской империи по британским документам, 1864–1867"
       }
     }
   },
@@ -1170,27 +1247,33 @@
     "editions": {
       "tr": {
         "description": "Clark Üniversitesi Strassler Holokost ve Soykırım Araştırmaları Merkezi'nden, Çerkes soykırımının tanınması siyaseti üzerine bir bildiri.",
-        "type": "Bildiri"
+        "type": "Bildiri",
+        "title": "Çerkes Soykırımı Mücadelesi: Tarihsel Tanınma ile Güncel Gerçeklikler Arasında"
       },
       "ru": {
         "description": "Доклад Центра изучения Холокоста и геноцида им. Страсслера (Университет Кларка) о политике признания геноцида черкесов.",
-        "type": "Доклад"
+        "type": "Доклад",
+        "title": "Борьба вокруг геноцида черкесов: между историческим признанием и текущими реалиями"
       },
       "de": {
         "description": "Beitrag des Strassler Center for Holocaust and Genocide Studies der Clark University zur Politik der Anerkennung des Völkermords an den Tscherkessen.",
-        "type": "Konferenzbeitrag"
+        "type": "Konferenzbeitrag",
+        "title": "Der Streit um den Genozid an den Tscherkessen: Zwischen historischer Anerkennung und gegenwärtigen Realitäten"
       },
       "ar": {
         "description": "ورقة صادرة عن مركز ستراسلر لدراسات الهولوكوست والإبادة الجماعية في جامعة كلارك حول سياسات الاعتراف بالإبادة الجماعية للشركس.",
-        "type": "ورقة مؤتمر"
+        "type": "ورقة مؤتمر",
+        "title": "النضال حول الإبادة الجماعية للشركس: بين الاعتراف التاريخي والواقع الراهن"
       },
       "kbd": {
         "description": "Кларк университетым и Холокостымрэ геноцидхэмрэ я Страсслер центрым къыбгъэдэкӏа доклад, адыгэ геноцидыр къэлъытэным и политикэм теухуауэ.",
-        "type": "Доклад"
+        "type": "Доклад",
+        "title": "Борьба вокруг геноцида черкесов: между историческим признанием и текущими реалиями"
       },
       "ady": {
         "description": "Кларк университетым иХолокостымрэ геноцидхэмрэ язэгъэшӀэн иСтрасслер гупчэ къыбгъэдэкӀыгъэ доклад, адыгэ геноцидыр алъытэным иполитикэ ехьылӀагъэу.",
-        "type": "Доклад"
+        "type": "Доклад",
+        "title": "Борьба вокруг геноцида черкесов: между историческим признанием и текущими реалиями"
       }
     }
   },
@@ -1208,27 +1291,33 @@
     "editions": {
       "tr": {
         "description": "Brüksel'de Avrupa Parlamentosu'ndaki Çerkes Günü'nde sunulan bildiri: Kuzeybatı Kafkasya'daki Rus sömürge politikası ve etnik temizlik ile Avrupa'nın bundaki sorumluluk payı.",
-        "type": "Bildiri"
+        "type": "Bildiri",
+        "title": "Rusya’nın Kuzeybatı Kafkasya’yı Son Boyunduruk Altına Alışı: Sömürgeci Vahşet ve Avrupa’nın Sorumluluğu"
       },
       "ru": {
         "description": "Доклад, представленный на Дне черкесов в Европейском парламенте (Брюссель), о российской колониальной политике и этнических чистках на Северо-Западном Кавказе и о доле ответственности Европы.",
-        "type": "Доклад"
+        "type": "Доклад",
+        "title": "Окончательное покорение Россией Северо-Западного Кавказа: колониальные зверства и ответственность Европы"
       },
       "de": {
         "description": "Vortrag beim Tscherkessischen Tag im Europäischen Parlament in Brüssel über die russische Kolonialpolitik und ethnische Säuberungen im Nordwestkaukasus sowie über Europas Mitverantwortung.",
-        "type": "Konferenzbeitrag"
+        "type": "Konferenzbeitrag",
+        "title": "Die endgültige Unterwerfung des Nordwestkaukasus durch Russland: Koloniale Gräueltaten und europäische Verantwortung"
       },
       "ar": {
         "description": "ورقة قُدّمت في اليوم الشركسي بالبرلمان الأوروبي في بروكسل حول السياسة الاستعمارية الروسية والتطهير العرقي في شمال غرب القوقاز ونصيب أوروبا من المسؤولية.",
-        "type": "ورقة مؤتمر"
+        "type": "ورقة مؤتمر",
+        "title": "الإخضاع الروسي النهائي لشمال غرب القوقاز: الفظائع الاستعمارية والمسؤولية الأوروبية"
       },
       "kbd": {
         "description": "Брюссель, Европэ Парламентым щекӏуэкӏа Адыгэ Махуэм къыщаӏа доклад: Ишхъэрэ-Къухьэпӏэ Кавказым Урысейм щригъэкӏуэкӏа колониал политикэмрэ лъэпкъ гъэкъэбзэныгъэмрэ, Европэм абы и жэуап Ӏыхьэу хэлъыр.",
-        "type": "Доклад"
+        "type": "Доклад",
+        "title": "Окончательное покорение Россией Северо-Западного Кавказа: колониальные зверства и ответственность Европы"
       },
       "ady": {
         "description": "Брюссель, Европэ Парламентым щыкӀогъэ Адыгэ Мафэм къыщаӀогъэ доклад: Темыр-КъохьапӀэ Кавказым Урысыем щызэрихьэгъэ колониальнэ политикэр ыкӀи лъэпкъ гъэкъэбзэныгъэр, Европэм ащкӀэ иджэуап Ӏахь.",
-        "type": "Доклад"
+        "type": "Доклад",
+        "title": "Окончательное покорение Россией Северо-Западного Кавказа: колониальные зверства и ответственность Европы"
       }
     }
   },
