@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Two Accounts of One Meeting · May21.org</title>
+  <meta name="description" content="KAFFED's account of the December 2026 Nalchik meeting, compared with the International Circassian Association's own report, which quotes KAFFED's chairman on Russia, Europe and America. In English, Turkish and Russian, with summaries in German, Arabic and Circassian (Kabardian and Adyghe dialects)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Arabic:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* VOICE: sober news report from an activist collective
+       IDEA: the May21.org Library article template, unchanged
+       PICTURE: type-led headline and facts box, as in the series
+       COLOUR and TYPE: house black, off-white, red accent; Bebas Neue + DM Sans
+       LAYOUT: single 760px reading column, language tabs in the header */
+    :root {
+      --black:#0a0a0a; --off-black:#111; --charcoal:#1c1c1c; --dim:#2a2a2a; --mid:#444;
+      --muted:#888; --smoke:#bbb; --white:#f0ede8; --accent:#c8382a; --accent2:#d47c2b;
+      --line:rgba(255,255,255,0.08);
+      --font-display:'Bebas Neue',sans-serif; --font-body:'DM Sans',sans-serif; --font-mono:'DM Mono',monospace;
+      --bg:var(--black); --fg:var(--white); --soft:var(--smoke);
+    }
+    *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--fg); font-family:var(--font-body); font-weight:300; line-height:1.75; }
+    a { color:var(--accent2); }
+    img { display:block; max-width:100%; }
+
+    .top { padding:18px 24px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    .top a { text-decoration:none; color:var(--fg); }
+    .logo { font-family:var(--font-display); font-size:1.5rem; letter-spacing:0.06em; }
+    .logo span { color:var(--accent); }
+    .top-links { display:flex; gap:20px; font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.12em; text-transform:uppercase; }
+    .top-links a { color:var(--muted); }
+    .top-links a:hover { color:var(--accent2); }
+
+    article { max-width:760px; margin:0 auto; padding:64px 24px 96px; }
+    .eyebrow { font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--accent); margin-bottom:16px; }
+    h1 { font-family:var(--font-display); font-weight:400; font-size:clamp(2.6rem,8vw,4.6rem); line-height:0.95; letter-spacing:0.02em; }
+    .dek { margin-top:24px; font-size:1.15rem; color:var(--soft); border-left:2px solid var(--accent); padding-left:18px; }
+    .byline { margin-top:28px; font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--muted); }
+    .divider { width:48px; height:2px; background:var(--accent); margin:40px 0; }
+
+    article h2 { font-family:var(--font-display); font-weight:400; font-size:clamp(1.7rem,4vw,2.3rem); letter-spacing:0.03em; line-height:1.05; margin:56px 0 16px; }
+    article p { margin-bottom:20px; font-size:1.05rem; color:var(--soft); }
+    article p strong { color:var(--fg); font-weight:500; }
+    article ul { margin:0 0 24px 20px; color:var(--soft); }
+    article li { margin-bottom:10px; }
+
+    .facts { background:var(--charcoal); border:1px solid var(--dim); padding:24px 26px; margin:32px 0; font-size:0.95rem; }
+    .facts h3 { font-family:var(--font-mono); font-weight:400; font-size:0.7rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--accent); margin-bottom:12px; }
+    .facts dl { display:grid; grid-template-columns:170px 1fr; gap:8px 16px; color:var(--soft); }
+    .facts dt { font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.06em; color:var(--muted); text-transform:uppercase; padding-top:3px; }
+
+    .refs { margin-top:64px; padding-top:24px; border-top:1px solid var(--line); }
+    .refs h2 { margin-top:0; }
+    .refs ol { margin-left:20px; font-size:0.9rem; color:var(--soft); }
+    .refs li { margin-bottom:10px; }
+
+    footer { padding:32px 24px; border-top:1px solid var(--line); font-family:var(--font-mono); font-size:0.65rem; letter-spacing:0.1em; color:var(--muted); text-align:center; }
+
+    body.reader { --bg:#f7f4ee; --fg:#1a1a1a; --soft:#2b2b2b; --muted:#6b6b6b; --charcoal:#ece7de; --dim:#d9d2c6; --line:rgba(0,0,0,0.1); }
+    body.reader article p, body.reader article li, body.reader .dek { font-family:'Source Serif 4',Georgia,serif; font-size:1.12rem; }
+    body.reader a { color:#9a2a1f; }
+
+    @media (max-width:640px) {
+      article { padding:40px 16px 72px; }
+      .facts dl { grid-template-columns:1fr; gap:2px 0; }
+      .facts dd { margin-bottom:10px; }
+    }
+
+    .top-right { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+    .tabs { display:flex; flex-wrap:wrap; gap:4px; }
+    .tabs button { background:transparent; border:1px solid var(--mid); color:var(--muted); font-family:var(--font-mono); font-size:0.66rem; letter-spacing:0.1em; padding:5px 9px; cursor:pointer; min-height:32px; }
+    .tabs button:hover { border-color:var(--soft); color:var(--fg); }
+    .tabs button:focus-visible { outline:2px solid var(--accent2); outline-offset:2px; }
+    .tabs button[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
+    [dir="rtl"] { font-family:'Noto Sans Arabic',var(--font-body); }
+    [dir="rtl"] .dek { border-left:none; border-right:2px solid var(--accent); padding-left:0; padding-right:18px; }
+    [dir="rtl"] ul { margin:0 20px 24px 0; }
+    [dir="rtl"] .eyebrow, [dir="rtl"] .byline, [dir="rtl"] .facts dt { letter-spacing:0; }
+    [dir="rtl"] h1, [dir="rtl"] h2 { font-family:'Noto Sans Arabic',sans-serif; font-weight:500; letter-spacing:0; line-height:1.3; }
+    [dir="rtl"] h1 { font-size:clamp(2.2rem,6vw,3.4rem); }
+    [dir="rtl"] article p, [dir="rtl"] article li { font-size:1.12rem; line-height:2; }
+    body.reader [dir="rtl"] article p, body.reader [dir="rtl"] p, body.reader [dir="rtl"] li { font-family:'Noto Sans Arabic',sans-serif; }
+    article blockquote { margin:28px 0; padding:4px 0 4px 20px; border-left:2px solid var(--accent2); }
+    article blockquote p { color:var(--fg); margin-bottom:8px; }
+    article blockquote p.ru, body.reader article blockquote p.ru { font-family:var(--font-body); font-size:0.85rem; line-height:1.6; color:var(--muted); }
+    [dir="rtl"] blockquote { border-left:none; border-right:2px solid var(--accent2); padding:4px 20px 4px 0; }
+    article p.status { font-size:0.9rem; color:var(--soft); background:var(--charcoal); border:1px solid var(--accent2); padding:12px 18px; margin:0 0 32px; }
+  </style>
+  <meta property="og:site_name" content="May21.org" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Two Accounts of One Meeting" />
+  <meta property="og:description" content="KAFFED's account of the December 2026 Nalchik meeting, compared with the International Circassian Association's own report, which quotes KAFFED's chairman on Russia, Europe and America. In English, Turkish and Russian, with summaries in German, Arabic and Circassian (Kabardian and Adyghe dialects)." />
+  <meta property="og:url" content="https://may21.org/documents/2026-12-nalchik-two-accounts.html" />
+  <meta property="og:image" content="https://may21.org/img/may21-logo.png" />
+  <meta name="twitter:card" content="summary" />
+</head>
+<body>
+  <header class="top">
+    <a href="../index.html" class="logo">May21<span>.</span>org</a>
+    <div class="top-right">
+      <nav class="tabs" aria-label="Language"><button type="button" data-lang="en" title="English">EN</button><button type="button" data-lang="tr" title="Türkçe">TR</button><button type="button" data-lang="kbd" title="Адыгэбзэ (Къэбэрдей)">КАБ</button><button type="button" data-lang="ru" title="Русский">РУС</button><button type="button" data-lang="de" title="Deutsch">DE</button><button type="button" data-lang="ar" title="العربية">عر</button><button type="button" data-lang="ady" title="Адыгабзэ">АДЫ</button></nav>
+      <nav class="top-links">
+        <a href="../index.html#library" id="lib-link">← Library</a>
+        <a href="?view=reader" id="reader-toggle">Reader view</a>
+      </nav>
+    </div>
+  </header>
+
+  <article>
+<!-- ============================ EN ============================ -->
+    <div class="panel" id="lang-en" lang="en" hidden>
+    <p class="eyebrow">Analysis · Diaspora</p>
+    <h1>Two Accounts of One Meeting</h1>
+    <p class="dek">KAFFED told its members it went to Nalchik to discuss Abkhazia, return and cooperation. The host's own report quotes KAFFED's chairman saying Circassians will not pursue their cause in Europe or America, and that Russia is the party they must work with.</p>
+    <p class="byline">May21.org Collective · 25 December 2026</p>
+
+    <div class="divider"></div>
+
+    <p>On 18–19 December, a delegation from the Federation of Caucasian Associations (KAFFED), the largest Circassian umbrella body in Turkey, attended meetings of the International Circassian Association (ICA; MChA in Russian, DÇB in Turkish) in Nalchik. It was led by <strong>Yaşar Aslankaya</strong>, elected chairman in November by 148 votes to 146.<sup><a href="#r1">1</a></sup><sup> </sup><sup><a href="#r3">3</a></sup></p>
+    <p>Both organisations have published an account. The ICA's appeared on its website on 22 December, in Circassian. KAFFED's appeared on Facebook around 24 December, in Turkish. They describe the same meeting and have very little in common.</p>
+
+    <h2>What KAFFED told its members</h2>
+    <p>KAFFED's post says its delegation attended the ICA's executive board and council of presidents.<sup><a href="#r1">1</a></sup> The talks, it says, covered support for Abkhazia, return to the homeland and cooperation between the peoples there. The ICA is to answer KAFFED's agenda items in writing, and KAFFED's member associations will receive a written report within 30 days.</p>
+    <p>The delegation also met the Adyghe Language Association in Nalchik, heads of associations in the homeland, and Circassians who have returned. KAFFED writes that it wants relations with the homeland built on mutual trust, constant contact and concrete cooperation.</p>
+
+    <h2>What the ICA published</h2>
+    <p>The ICA's report does not mention Abkhazia, return, or a promised written answer.<sup><a href="#r2">2</a></sup> It says one of the points Aslankaya dwelt on was that KAFFED works “firmly bound to Russia”. It then quotes him at length:</p>
+    <blockquote>
+      <p>“The one we must come to terms with and talk to, stand beside and work with, is Russia, because that is the Circassians' ancestral homeland.”</p>
+      <p class="ru">— Yaşar Aslankaya, as quoted by the ICA · <span lang="kbd">Дэ дызэгуыӀуэнуми дызэрыӀутынуми, дызыбгъэдэтын хуейр, Ӏуэху зыдэтщӀэн хуейр Урысейращ, сыт щхьэкӀэ жыпӀэмэ, аращ адыгэм и адэжь хэкур.</span></p>
+    </blockquote>
+    <blockquote>
+      <p>“There is no reason to raise our people's cause in America, in Europe or in other countries; we will not pursue our cause there.”</p>
+      <p class="ru">— Yaşar Aslankaya, as quoted by the ICA · <span lang="kbd">Америкэми, Европэми, нэгъущӀ къэралхеми ди лъепкъ Ӏейху къыщӀыщытӀэтын щыӀекъым, дэ абы ди Ӏейху щыдекӀынукъым.</span></p>
+    </blockquote>
+    <p>Young people who have gone astray on this, the quotation continues, must also be shown the right road. In another passage he says that Circassians in Turkey learn the laws of the Russian Federation and make them a basis for their work and views.</p>
+
+    <h2>How far the quotes can be trusted</h2>
+    <p>These words reach us through the ICA alone. We have seen no recording or transcript, the ICA has an interest in how the meeting is remembered, and the translation from Circassian is ours. In November, KAFFED itself said that Russia's Foreign Ministry had published a framing of the Moscow round table that was not used in the room.<sup><a href="#r4">4</a></sup> The same may have happened here. If so, KAFFED should say so.</p>
+    <p>The position would not be new, however. In June 2019 Radio Svoboda reported that Aslankaya, then a former KAFFED chairman, had opposed a proposed “European Circassian Khase” on the grounds that the ICA already unites Circassians, and that Europe and America were trying to use them for their own interests.<sup><a href="#r5">5</a></sup></p>
+    <p>His own history makes the statement more striking. In September 2016 Russia deported him, when he was both KAFFED's chairman and an ICA vice-president, and barred him from the country until 2020 without giving a reason.<sup><a href="#r6">6</a></sup> KAFFED and the ICA then broke off relations for a time.</p>
+
+    <h2>Seats on the committee</h2>
+    <p>The ICA report says that, alongside Aslankaya, four more people from Turkey will work in its executive committee. It names them as the heads of the Uzunyayla, İnegöl, Adana and İzmir associations: Tuncay “Keref”, Şevket Akej, Münevver Duman and Ramazan “Gunay”.<sup><a href="#r2">2</a></sup></p>
+    <p>KAFFED's post lists Tuncay Gergef, Şevket Akej, Münevver Duman and Ramazan Ersöz as members of the delegation, and they appear to be the same people. It calls Akej, along with Hayri Topbaç, an ICA delegate. It does not say that anyone has taken a seat on the committee.<sup><a href="#r1">1</a></sup></p>
+
+    <h2>“Betrayed their homeland and fled”</h2>
+    <p>The report also returns to the Moscow programme of October, which culminated in a round table at the Russian Foreign Ministry. It describes that round table as devoted to the road travelled since Kabarda joined Russia “of its own will”. Forty-four diaspora organisations publicly rejected that framing in November.<sup><a href="#r7">7</a></sup></p>
+    <p>The ICA's answer to such critics is short. Thoughtful people understood the value of these events, the report says, but others came out against them. It says the meeting discussed how wrong their views are and the harm done by people who say whatever they like on the internet, “especially some who betrayed their homeland and fled”.<sup><a href="#r2">2</a></sup> It names no one.</p>
+    <p>KAFFED's delegation attended the meeting, by both accounts. Two of the associations that criticised the Moscow trip last autumn were KAFFED's own members. KAFFED's post does not say how the ICA spoke of its critics, or whether the delegation objected.</p>
+    <p>Officials were present too, among them <strong>Mukhamed Kodzokov</strong>, head of the administration of Kabardino-Balkaria's leader, and deputy prime minister <strong>Zalim Kashirokov</strong>. Kashirokov said people abroad must be made to understand that Circassians live in Russia respected, at peace and with every opportunity to flourish. Where there is dispute, he said, it is because people do not know the truth. He asked associations abroad to pass this on.</p>
+
+    <h2>What neither account says</h2>
+    <ul>
+      <li><strong>The genocide.</strong> The word appears in neither text. Nor do 1864 or the exile.</li>
+      <li><strong>The 470th anniversary.</strong> The ICA discussed celebrating the 470th anniversary of Kabarda's “voluntary accession” at its July meeting.<sup><a href="#r8">8</a></sup> Its December report says plans for next year were set, but not whether the 2027 anniversary is among them. KAFFED's post does not mention a plan at all.</li>
+      <li><strong>Baku.</strong> Ten days earlier, a conference in Azerbaijan had called on Russia to recognise the Circassian genocide, and the ICA condemned it.<sup><a href="#r9">9</a></sup> Neither account says whether this came up.</li>
+      <li><strong>KAFFED's agenda.</strong> KAFFED says it submitted agenda items. It does not say what they were.</li>
+    </ul>
+
+    <div class="facts"><h3>Side by side</h3><dl>
+      <dt>Meeting</dt><dd>ICA executive committee, Nalchik, 18–19 December 2026 (dates from KAFFED)</dd>
+      <dt>KAFFED reports</dt><dd>Abkhazia, return, cooperation; a written answer from the ICA; a report to members within 30 days</dd>
+      <dt>ICA reports</dt><dd>KAFFED “firmly bound to Russia”; no cause to pursue in Europe or America; critics' views “wrong”</dd>
+      <dt>In neither</dt><dd>Genocide, 1864, the 470th anniversary, Baku</dd>
+    </dl></div>
+
+    <h2>Why this matters</h2>
+    <p>Most Circassians live outside Russia because their ancestors were driven out. The two states that have recognised the genocide, Georgia in 2011 and Ukraine in 2025, did so after Circassians had raised their cause outside Russia. Inside Russia, people have been detained for trying to mourn on 21 May.<sup><a href="#r10">10</a></sup></p>
+    <p>A federation may decide that Moscow is its only partner. That is a political choice of the first order for the diaspora, and its member associations are entitled to hear it from their own chairman, in their own language, before they read it on the ICA's website.</p>
+
+    <h2>Questions for KAFFED</h2>
+    <ul>
+      <li>Did Yaşar Aslankaya say what the ICA quotes him as saying? If not, will KAFFED ask publicly for a correction?</li>
+      <li>If he did, on whose decision does KAFFED no longer pursue the Circassian cause in Europe and America?</li>
+      <li>Which KAFFED members now sit on the ICA's executive committee, and who approved it?</li>
+      <li>Did the delegation object when critics were discussed as people who “betrayed their homeland”?</li>
+      <li>Will KAFFED take part in celebrations of the 470th anniversary in 2027?</li>
+      <li>Will the agenda items, the ICA's reply and the 30-day report be published in full?</li>
+    </ul>
+    <p>We will publish KAFFED's answer, and any correction from the ICA, on this page.</p>
+    </div>
+<!-- ============================ TR ============================ -->
+    <div class="panel" id="lang-tr" lang="tr" hidden>
+    <p class="eyebrow">Analiz · Diaspora</p>
+    <h1>Bir Toplantı, İki Anlatı</h1>
+    <p class="dek">KAFFED üyelerine Nalçik'te Abhazya'yı, dönüşü ve iş birliğini görüştüğünü söyledi. Ev sahibinin kendi haberi ise KAFFED Genel Başkanı'nın, Çerkeslerin davasını Avrupa'da ve Amerika'da sürdürmeyeceklerini, birlikte çalışılması gereken tarafın Rusya olduğunu söylediğini aktarıyor.</p>
+    <p class="byline">May21.org Kolektifi · 25 Aralık 2026</p>
+
+    <div class="divider"></div>
+
+    <p>Türkiye'deki en büyük Çerkes çatı örgütü olan Kafkas Dernekleri Federasyonu'nun (KAFFED) bir heyeti, 18–19 Aralık'ta Nalçik'te Dünya Çerkes Birliği (DÇB) toplantılarına katıldı. Heyete, kasım ayında 146'ya karşı 148 oyla seçilen Genel Başkan <strong>Yaşar Aslankaya</strong> başkanlık etti.<sup><a href="#r1">1</a></sup><sup> </sup><sup><a href="#r3">3</a></sup></p>
+    <p>İki kurum da toplantıyı kendi cephesinden anlattı. DÇB'nin haberi 22 Aralık'ta kendi sitesinde, Çerkesçe yayımlandı. KAFFED'in paylaşımı 24 Aralık civarında Facebook'ta, Türkçe çıktı. Aynı toplantıyı anlatıyorlar, ama ortak noktaları çok az.</p>
+
+    <h2>KAFFED üyelerine ne söyledi</h2>
+    <p>KAFFED'in paylaşımına göre heyet, DÇB'nin Yönetim Kurulu ve Başkanlar Kurulu toplantılarına katıldı.<sup><a href="#r1">1</a></sup> Toplantılarda Abhazya'nın desteklenmesi, anavatana dönüş süreçleri ve anavatandaki halklar arasındaki iş birliği ele alındı. KAFFED'in ilettiği gündem maddelerine DÇB'nin yazılı cevap vermesi kararlaştırıldı. Üye derneklere 30 gün içinde yazılı bir rapor sunulacak.</p>
+    <p>Heyet ayrıca Nalçik'teki Adıge Dili Derneği, anavatandaki dernek ve federasyon başkanları ve anavatana dönmüş soydaşlarla bir araya geldi. KAFFED, anavatanla ilişkileri karşılıklı güvene, sürekli iletişime ve somut iş birliklerine dayalı bir anlayışla geliştirmek istediğini yazıyor.</p>
+
+    <h2>DÇB ne yayımladı</h2>
+    <p>DÇB'nin haberinde Abhazya, dönüş ya da yazılı cevap sözü geçmiyor.<sup><a href="#r2">2</a></sup> Habere göre Aslankaya'nın üzerinde durduğu konulardan biri, KAFFED'in “Rusya'ya sıkı sıkıya bağlı” çalıştığıydı. Ardından sözleri uzunca aktarılıyor:</p>
+    <blockquote>
+      <p>“Anlaşmamız ve konuşmamız gereken, yanında durmamız ve birlikte iş yapmamız gereken Rusya'dır; çünkü Çerkeslerin ata yurdu orasıdır.”</p>
+      <p class="ru">— Yaşar Aslankaya, DÇB'nin aktarımıyla · <span lang="kbd">Дэ дызэгуыӀуэнуми дызэрыӀутынуми, дызыбгъэдэтын хуейр, Ӏуэху зыдэтщӀэн хуейр Урысейращ, сыт щхьэкӀэ жыпӀэмэ, аращ адыгэм и адэжь хэкур.</span></p>
+    </blockquote>
+    <blockquote>
+      <p>“Halkımızın davasını Amerika'da, Avrupa'da ya da başka ülkelerde gündeme getirmemiz için bir neden yok; davamızı orada sürdürmeyeceğiz.”</p>
+      <p class="ru">— Yaşar Aslankaya, DÇB'nin aktarımıyla · <span lang="kbd">Америкэми, Европэми, нэгъущӀ къэралхеми ди лъепкъ Ӏейху къыщӀыщытӀэтын щыӀекъым, дэ абы ди Ӏейху щыдекӀынукъым.</span></p>
+    </blockquote>
+    <p>Alıntı, bu konuda yolunu şaşırmış gençlere de doğru yolun gösterilmesi gerektiği sözleriyle sürüyor. Bir başka bölümde Aslankaya, Türkiye'deki Çerkeslerin Rusya Federasyonu'nun yasalarını öğrendiğini, bunları çalışmalarına ve görüşlerine temel aldığını söylüyor.</p>
+
+    <h2>Alıntılara ne kadar güvenilebilir</h2>
+    <p>Bu sözler bize yalnızca DÇB üzerinden ulaşıyor. Bir kayıt ya da tutanak görmedik. DÇB'nin toplantının nasıl hatırlanacağı konusunda bir çıkarı var ve Çerkesçeden çeviri bize ait. KAFFED kasım ayında, Rusya Dışişleri Bakanlığı'nın Moskova'daki yuvarlak masaya ilişkin haberinde salonda kullanılmamış bir çerçeveye yer verdiğini kendisi söylemişti.<sup><a href="#r4">4</a></sup> Burada da aynısı olmuş olabilir. Öyleyse KAFFED bunu söylemeli.</p>
+    <p>Yine de bu görüş yeni olmazdı. Radyo Svoboda'nın Haziran 2019'daki haberine göre, o dönem KAFFED'in eski başkanı olan Aslankaya, önerilen “Avrupa Çerkes Xasesi”ne karşı çıkmış; DÇB'nin Çerkesleri zaten birleştirdiğini, Avrupa ile Amerika'nın Çerkesleri kendi çıkarları için kullanmaya çalıştığını söylemişti.<sup><a href="#r5">5</a></sup></p>
+    <p>Kendi geçmişi bu sözleri daha da çarpıcı kılıyor. Rusya, Eylül 2016'da, hem KAFFED Genel Başkanı hem DÇB başkan yardımcısıyken onu sınır dışı etmiş ve neden göstermeden 2020'ye kadar ülkeye girişini yasaklamıştı.<sup><a href="#r6">6</a></sup> KAFFED ile DÇB'nin ilişkileri bunun ardından bir süre kopmuştu.</p>
+
+    <h2>Yürütme kurulundaki koltuklar</h2>
+    <p>DÇB'nin haberine göre Aslankaya ile birlikte Türkiye'den dört kişi daha birliğin yürütme kurulunda çalışacak. Haber onları Uzunyayla, İnegöl, Adana ve İzmir derneklerinin başkanları olarak anıyor: Tuncay “Keref”, Şevket Akej, Münevver Duman ve Ramazan “Gunay”.<sup><a href="#r2">2</a></sup></p>
+    <p>KAFFED'in paylaşımında Tuncay Gergef, Şevket Akej, Münevver Duman ve Ramazan Ersöz heyet üyesi olarak geçiyor; aynı kişiler oldukları anlaşılıyor. Paylaşım, Akej'i Hayri Topbaç ile birlikte DÇB delegesi olarak anıyor. Kurulda görev alan birinden ise söz etmiyor.<sup><a href="#r1">1</a></sup></p>
+
+    <h2>“Vatanına ihanet edip kaçanlar”</h2>
+    <p>Haber, ekim ayında Rusya Dışişleri Bakanlığı'ndaki yuvarlak masayla doruğa ulaşan Moskova programına da dönüyor. Yuvarlak masanın, Kabardey'in Rusya'ya “kendi isteğiyle” katılmasından bu yana kat edilen yola ayrıldığını yazıyor. Kırk dört diaspora kuruluşu kasım ayında bu çerçeveyi açıkça reddetmişti.<sup><a href="#r7">7</a></sup></p>
+    <p>DÇB'nin eleştirenlere yanıtı kısa. Habere göre aklı başında insanlar bu etkinliklerin değerini anladı, ama karşı çıkanlar da oldu. Toplantıda bu kişilerin görüşlerinin yanlışlığı ve internette aklına geleni söyleyenlerin, “özellikle de vatanına ihanet edip kaçan bazılarının” verdiği zarar ele alındı.<sup><a href="#r2">2</a></sup> Haber isim vermiyor.</p>
+    <p>İki anlatıma göre de KAFFED heyeti toplantıdaydı. Sonbaharda Moskova ziyaretini eleştiren derneklerin ikisi KAFFED'in kendi üyesiydi. KAFFED'in paylaşımı, DÇB'nin eleştirenlerden nasıl söz ettiğini ve heyetin buna itiraz edip etmediğini yazmıyor.</p>
+    <p>Toplantıda yetkililer de vardı. Aralarında Kabardey-Balkar Cumhurbaşkanlığı İdaresi Başkanı <strong>Muhamed Kodzokov</strong> ile Başbakan Yardımcısı <strong>Zalim Kaşirokov</strong> bulunuyordu. Kaşirokov, yurt dışındakilere Çerkeslerin Rusya'da saygı gördüğünün, barış içinde ve gelişmek için her imkâna sahip olarak yaşadığının anlatılması gerektiğini söyledi. Ona göre bir anlaşmazlık varsa nedeni insanların gerçeği bilmemesi. Yurt dışındaki derneklerden bunu aktarmalarını istedi.</p>
+
+    <h2>İki anlatıda da olmayanlar</h2>
+    <ul>
+      <li><strong>Soykırım.</strong> Bu sözcük iki metinde de geçmiyor. 1864 ve sürgün de geçmiyor.</li>
+      <li><strong>470. yıl.</strong> DÇB, temmuz toplantısında Kabardey'in Rusya'ya “gönüllü katılımının” 470. yılının kutlanmasını ele almıştı.<sup><a href="#r8">8</a></sup> Aralık haberi gelecek yılın planlarının belirlendiğini yazıyor, ama 2027'deki yıldönümünün bunlar arasında olup olmadığını söylemiyor. KAFFED'in paylaşımında bir plandan hiç söz edilmiyor.</li>
+      <li><strong>Bakü.</strong> On gün önce Azerbaycan'da yapılan bir konferans Rusya'yı Çerkes Soykırımı'nı tanımaya çağırmış, DÇB bunu kınamıştı.<sup><a href="#r9">9</a></sup> Konunun açılıp açılmadığını iki metin de söylemiyor.</li>
+      <li><strong>KAFFED'in gündemi.</strong> KAFFED gündem maddeleri ilettiğini söylüyor. Bunların ne olduğunu söylemiyor.</li>
+    </ul>
+
+    <div class="facts"><h3>Yan yana</h3><dl>
+      <dt>Toplantı</dt><dd>DÇB yürütme kurulu, Nalçik, 18–19 Aralık 2026 (tarihler KAFFED'den)</dd>
+      <dt>KAFFED'e göre</dt><dd>Abhazya, dönüş, iş birliği; DÇB'den yazılı cevap; üyelere 30 gün içinde rapor</dd>
+      <dt>DÇB'ye göre</dt><dd>KAFFED “Rusya'ya sıkı sıkıya bağlı”; Avrupa'da ve Amerika'da sürdürülecek dava yok; eleştirenlerin görüşleri “yanlış”</dd>
+      <dt>İkisinde de yok</dt><dd>Soykırım, 1864, 470. yıl, Bakü</dd>
+    </dl></div>
+
+    <h2>Neden önemli</h2>
+    <p>Çerkeslerin çoğu, ataları yurtlarından sürüldüğü için Rusya'nın dışında yaşıyor. Soykırımı tanıyan iki devlet, 2011'de Gürcistan ve 2025'te Ukrayna, bunu Çerkesler davalarını Rusya dışında dile getirdikten sonra yaptı. Rusya'nın içinde ise insanlar 21 Mayıs'ta yas tutmak istedikleri için gözaltına alındı.<sup><a href="#r10">10</a></sup></p>
+    <p>Bir federasyon tek muhatabının Moskova olduğuna karar verebilir. Bu, diaspora için en üst düzeyde siyasi bir tercihtir. Üye derneklerin bunu DÇB'nin sitesinde okumadan önce kendi başkanlarından, kendi dillerinde duymaya hakkı var.</p>
+
+    <h2>KAFFED'e sorular</h2>
+    <ul>
+      <li>Yaşar Aslankaya, DÇB'nin aktardığı sözleri söyledi mi? Söylemediyse KAFFED açıkça düzeltme isteyecek mi?</li>
+      <li>Söylediyse, KAFFED'in Çerkes davasını Avrupa'da ve Amerika'da artık sürdürmemesi kimin kararı?</li>
+      <li>DÇB yürütme kurulunda şu anda hangi KAFFED üyeleri var ve bunu kim onayladı?</li>
+      <li>Eleştirenlerden “vatanına ihanet edenler” diye söz edilirken heyet itiraz etti mi?</li>
+      <li>KAFFED 2027'deki 470. yıl kutlamalarına katılacak mı?</li>
+      <li>Gündem maddeleri, DÇB'nin cevabı ve 30 günlük rapor eksiksiz yayımlanacak mı?</li>
+    </ul>
+    <p>KAFFED'in yanıtını ve DÇB'den gelecek bir düzeltmeyi bu sayfada yayımlayacağız.</p>
+    </div>
+<!-- ============================ KBD ============================ -->
+    <div class="panel" id="lang-kbd" lang="kbd" hidden>
+    <p class="eyebrow">Анализ · Диаспорэ</p>
+    <h1>Зы зэӀущӀэ, хъыбаритӀ</h1>
+    <p class="dek">КАФФЕД-м и хасэхэм яжриӀащ Налшык Абхъазым, хэкум къэгъэзэжыным, зэдэлэжьэным щытепсэлъыхьауэ. ДАХ-м къытридза хъыбарым нэгъуэщӀ итщ: адыгэ Ӏуэхур Европэми Америкэми щрагъэкӀуэкӀынукъым, зыдэлэжьэн хуейр Урысейращ.</p>
+    <p class="byline">May21.org · 2026 гъэм дыгъэгъазэм и 25</p>
+
+    <div class="divider"></div>
+
+    <p class="status">Мыр тхыгъэм и кӀэщӀщ. Тхыгъэ псор инджылызыбзэкӀэ, тыркубзэкӀэ, урысыбзэкӀэ щыӀэщ.</p>
+    <p>Дыгъэгъазэм и 18–19-м КАФФЕД-м и лӀыкӀуэхэр, тхьэмадэщӀэ <strong>Хьэгъундокъуэ Яшар</strong> (Асланкая) я пашэу, Налшык щекӀуэкӀа Дунейпсо Адыгэ Хасэм (ДАХ) и зэӀущӀэхэм хэтащ. КАФФЕД-м зэритхымкӀэ, абы щытепсэлъыхьащ Абхъазым дэӀэпыкъуным, хэкум къэгъэзэжыным, зэдэлэжьэным. ДАХ-м тхыгъэкӀэ жэуап къитынущ, хасэхэм махуэ 30-м къриубыдэу отчёт иратынущ.<sup><a href="#r1">1</a></sup></p>
+    <p>ДАХ-м дыгъэгъазэм и 22-м къытридза хъыбарым ахэр иткъым.<sup><a href="#r2">2</a></sup> Абы итщ КАФФЕД-р Урысейм быдэу епхауэ зэрылажьэр. Яшар жиӀауэ мыпхуэдэу къыщыхь:</p>
+    <blockquote>
+      <p>«Америкэми, Европэми, нэгъущӀ къэралхеми ди лъепкъ Ӏейху къыщӀыщытӀэтын щыӀекъым, дэ абы ди Ӏейху щыдекӀынукъым».</p>
+      <p class="ru">— Хьэгъундокъуэ Яшар, ДАХ-м къызэритымкӀэ</p>
+    </blockquote>
+    <p>Мы псалъэхэр ДАХ-м и закъуэщ къэзытыр, абы и тхылъ е и видео тлъэгъуакъым. Ауэ апхуэдэ еплъыкӀэ 2019 гъэми иӀауэ «Радио Свобода»-м итхащ.<sup><a href="#r5">5</a></sup></p>
+    <p>ДАХ-м итхащ Яшар и гъусэу Тыркум щыщ цӀыхуиплӀ Хасэм и гъэзэщӀакӀуэ гупым хэтыну. КАФФЕД-м ар жиӀакъым. Критикэ зыщӀахэм я еплъыкӀэр «пхэнжу» къалъытащ, «зи хэку епцӀыжу щӀэпхъуэжа зыбжанэ» жаӀэри.</p>
+    <p>ТхыгъитӀми лъэпкъгъэкӀуэдыр къыщыӀуакъым. Къэбэрдейр Урысейм «езым фӀэфӀу» гухьауэ жаӀэурэ 2027 гъэм ягъэлъэпӀэну илъэс 470-ри къыщыӀуакъым. КАФФЕД-м доупщӀ: мы псалъэхэр пэж? Хэт апхуэдэ унафэ зыщӀар? Жэуап къэкӀуэмэ, мы напэкӀуэцӀым тедзэнущ.</p>
+    </div>
+<!-- ============================ RU ============================ -->
+    <div class="panel" id="lang-ru" lang="ru" hidden>
+    <p class="eyebrow">Анализ · Диаспора</p>
+    <h1>Два рассказа об одной встрече</h1>
+    <p class="dek">KAFFED сообщила своим членам, что обсуждала в Нальчике Абхазию, возвращение и сотрудничество. В отчете принимающей стороны председатель KAFFED говорит другое: черкесы не будут вести свое дело в Европе и Америке, а работать нужно с Россией.</p>
+    <p class="byline">Коллектив May21.org · 25 декабря 2026</p>
+
+    <div class="divider"></div>
+
+    <p>18–19 декабря делегация Федерации кавказских обществ Турции (KAFFED), крупнейшего черкесского объединения страны, участвовала в заседаниях Международной черкесской ассоциации (МЧА) в Нальчике. Ее возглавлял <strong>Яшар Асланкая</strong>, избранный председателем в ноябре 148 голосами против 146.<sup><a href="#r1">1</a></sup><sup> </sup><sup><a href="#r3">3</a></sup></p>
+    <p>Обе организации рассказали о встрече. Отчет МЧА вышел на ее сайте 22 декабря на черкесском языке. Сообщение KAFFED появилось в Facebook около 24 декабря на турецком. Речь в них об одной и той же встрече, но общего между ними очень мало.</p>
+
+    <h2>Что KAFFED сообщила своим членам</h2>
+    <p>По словам KAFFED, делегация участвовала в заседаниях правления и совета председателей МЧА.<sup><a href="#r1">1</a></sup> Обсуждались поддержка Абхазии, возвращение на родину и сотрудничество между народами, которые там живут. МЧА должна письменно ответить на пункты повестки, переданные KAFFED. Членские общества в течение 30 дней получат письменный отчет.</p>
+    <p>Делегация встретилась также с обществом адыгского языка в Нальчике, с руководителями обществ на родине и с вернувшимися черкесами. KAFFED пишет, что хочет строить отношения с родиной на взаимном доверии, постоянном общении и конкретном сотрудничестве.</p>
+
+    <h2>Что опубликовала МЧА</h2>
+    <p>В отчете МЧА нет ни Абхазии, ни возвращения, ни обещанного письменного ответа.<sup><a href="#r2">2</a></sup> Там сказано, что Асланкая, среди прочего, остановился на том, что KAFFED работает «в прочной связи с Россией». Далее следует большая цитата:</p>
+    <blockquote>
+      <p>«Тот, с кем мы должны договариваться и говорить, рядом с кем должны стоять и с кем вести дела, — это Россия, потому что это историческая родина адыгов».</p>
+      <p class="ru">— Яшар Асланкая в изложении МЧА · <span lang="kbd">Дэ дызэгуыӀуэнуми дызэрыӀутынуми, дызыбгъэдэтын хуейр, Ӏуэху зыдэтщӀэн хуейр Урысейращ, сыт щхьэкӀэ жыпӀэмэ, аращ адыгэм и адэжь хэкур.</span></p>
+    </blockquote>
+    <blockquote>
+      <p>«Нам незачем поднимать дело нашего народа ни в Америке, ни в Европе, ни в других странах; там мы свое дело вести не будем».</p>
+      <p class="ru">— Яшар Асланкая в изложении МЧА · <span lang="kbd">Америкэми, Европэми, нэгъущӀ къэралхеми ди лъепкъ Ӏейху къыщӀыщытӀэтын щыӀекъым, дэ абы ди Ӏейху щыдекӀынукъым.</span></p>
+    </blockquote>
+    <p>Заблудшей в этом вопросе молодежи, говорится далее, тоже нужно показать верный путь. В другом месте он говорит, что черкесы Турции изучают законы Российской Федерации и кладут их в основу своих дел и взглядов.</p>
+
+    <h2>Насколько можно доверять цитатам</h2>
+    <p>Эти слова известны нам только от МЧА. Ни записи, ни стенограммы мы не видели, МЧА заинтересована в том, какой запомнится эта встреча, а перевод с черкесского наш. В ноябре сама KAFFED заявляла, что МИД России в сообщении о московском круглом столе использовал формулировку, которая в зале не звучала.<sup><a href="#r4">4</a></sup> Возможно, здесь произошло то же самое. Тогда KAFFED должна об этом сказать.</p>
+    <p>Однако новой такая позиция не была бы. В июне 2019 года Радио Свобода сообщало, что Асланкая, к тому времени бывший председатель KAFFED, выступил против создания «Европейского черкесского Хасэ»: черкесов уже объединяет МЧА, а Европа и Америка пытаются использовать их в своих интересах.<sup><a href="#r5">5</a></sup></p>
+    <p>Его собственная история делает эти слова еще заметнее. В сентябре 2016 года, когда он был одновременно председателем KAFFED и вице-президентом МЧА, Россия депортировала его и без объяснения причин запретила въезд до 2020 года.<sup><a href="#r6">6</a></sup> После этого KAFFED и МЧА на время разорвали отношения.</p>
+
+    <h2>Места в исполкоме</h2>
+    <p>По данным МЧА, вместе с Асланкая в ее исполкоме будут работать еще четыре человека из Турции. Отчет называет их председателями обществ Узун-Яйлы, Инегёля, Аданы и Измира: Тунджай «Кереф», Шевкет Акеж, Мюневвер Думан и Рамазан «Гунай».<sup><a href="#r2">2</a></sup></p>
+    <p>В сообщении KAFFED членами делегации названы Тунджай Гергеф, Шевкет Акеж, Мюневвер Думан и Рамазан Эрсёз; судя по всему, это те же люди. Акеж вместе с Хайри Топбачем назван делегатом МЧА. О том, что кто-то вошел в исполком, KAFFED не сообщает.<sup><a href="#r1">1</a></sup></p>
+
+    <h2>«Предали родину и сбежали»</h2>
+    <p>Отчет возвращается и к октябрьской московской программе, центром которой стал круглый стол в МИД России. По словам МЧА, он был посвящен пути, пройденному с тех пор, как Кабарда «по собственной воле» присоединилась к России. В ноябре эту трактовку публично отвергли 44 организации диаспоры.<sup><a href="#r7">7</a></sup></p>
+    <p>Ответ МЧА критикам короток. Разумные люди поняли значение этих событий, говорится в отчете, но были и те, кто выступил против. На заседании, по словам МЧА, обсудили ошибочность их взглядов и вред от тех, кто говорит в интернете что вздумается, «особенно от некоторых, кто предал свою родину и сбежал».<sup><a href="#r2">2</a></sup> Имен отчет не называет.</p>
+    <p>Делегация KAFFED, судя по обоим рассказам, участвовала в заседании. Два общества, критиковавших осенью поездку в Москву, входят в саму KAFFED. В сообщении федерации не сказано, как в МЧА говорили о критиках и возразила ли делегация.</p>
+    <p>Присутствовали и чиновники, среди них руководитель администрации главы Кабардино-Балкарии <strong>Мухамед Кодзоков</strong> и заместитель председателя правительства <strong>Залим Кашироков</strong>. Кашироков сказал, что людям за рубежом нужно объяснять: черкесы живут в России в уважении и мире и имеют все возможности для развития. Если споры и есть, то, по его словам, оттого, что люди не знают правды. Он попросил зарубежные общества доносить это до соотечественников.</p>
+
+    <h2>Чего нет ни в одном из рассказов</h2>
+    <ul>
+      <li><strong>Геноцид.</strong> Этого слова нет ни в одном тексте. Нет и 1864 года, и изгнания.</li>
+      <li><strong>470-летие.</strong> В июле исполком МЧА обсуждал празднование 470-летия «добровольного присоединения» Кабарды к России.<sup><a href="#r8">8</a></sup> В декабрьском отчете сказано, что планы на следующий год определены, но не сказано, входит ли в них юбилей 2027 года. В сообщении KAFFED о плане нет ни слова.</li>
+      <li><strong>Баку.</strong> За десять дней до этого конференция в Азербайджане призвала Россию признать геноцид черкесов, и МЧА ее осудила.<sup><a href="#r9">9</a></sup> Поднималась ли эта тема, не сказано ни в одном из текстов.</li>
+      <li><strong>Повестка KAFFED.</strong> Федерация пишет, что передала свои пункты повестки. Какие именно, она не сообщает.</li>
+    </ul>
+
+    <div class="facts"><h3>Сравнение</h3><dl>
+      <dt>Встреча</dt><dd>Исполком МЧА, Нальчик, 18–19 декабря 2026 (даты по данным KAFFED)</dd>
+      <dt>По словам KAFFED</dt><dd>Абхазия, возвращение, сотрудничество; письменный ответ МЧА; отчет членам за 30 дней</dd>
+      <dt>По словам МЧА</dt><dd>KAFFED «в прочной связи с Россией»; в Европе и Америке дело не вести; взгляды критиков «ошибочны»</dd>
+      <dt>Нет нигде</dt><dd>Геноцид, 1864 год, 470-летие, Баку</dd>
+    </dl></div>
+
+    <h2>Почему это важно</h2>
+    <p>Большинство черкесов живет за пределами России, потому что их предков изгнали. Два государства, признавшие геноцид, — Грузия в 2011 году и Украина в 2025-м — сделали это после того, как черкесы подняли свой вопрос за пределами России. В самой России людей задерживали за попытку почтить память погибших 21 мая.<sup><a href="#r10">10</a></sup></p>
+    <p>Федерация вправе решить, что ее единственный партнер — Москва. Для диаспоры это политический выбор первостепенной важности. Членские общества имеют право услышать о нем от собственного председателя и на своем языке, прежде чем прочтут о нем на сайте МЧА.</p>
+
+    <h2>Вопросы к KAFFED</h2>
+    <ul>
+      <li>Говорил ли Яшар Асланкая то, что приписывает ему МЧА? Если нет, потребует ли KAFFED публичного исправления?</li>
+      <li>Если говорил, то кто решил, что KAFFED больше не ведет черкесское дело в Европе и Америке?</li>
+      <li>Кто из членов KAFFED входит сейчас в исполком МЧА и кто это одобрил?</li>
+      <li>Возразила ли делегация, когда критиков обсуждали как «предавших родину»?</li>
+      <li>Будет ли KAFFED участвовать в праздновании 470-летия в 2027 году?</li>
+      <li>Будут ли полностью опубликованы пункты повестки, ответ МЧА и обещанный отчет?</li>
+    </ul>
+    <p>Ответ KAFFED и любое исправление от МЧА мы опубликуем на этой странице.</p>
+    </div>
+<!-- ============================ DE ============================ -->
+    <div class="panel" id="lang-de" lang="de" hidden>
+    <p class="eyebrow">Analyse · Diaspora</p>
+    <h1>Zwei Berichte über ein Treffen</h1>
+    <p class="dek">KAFFED berichtete ihren Mitgliedern von Gesprächen in Naltschik über Abchasien, Rückkehr und Zusammenarbeit. Der Bericht der Gastgeber zitiert den KAFFED-Vorsitzenden anders: Die Tscherkessen würden ihre Sache nicht in Europa oder Amerika verfolgen, der Partner sei Russland.</p>
+    <p class="byline">May21.org-Kollektiv · 25. Dezember 2026</p>
+
+    <div class="divider"></div>
+
+    <p class="status">Dies ist eine Zusammenfassung. Der vollständige Artikel steht auf Englisch, Türkisch und Russisch.</p>
+    <p>Am 18. und 19. Dezember nahm eine Delegation der Föderation Kaukasischer Vereine (KAFFED) unter ihrem neuen Vorsitzenden <strong>Yaşar Aslankaya</strong> an Sitzungen der Internationalen Tscherkessischen Assoziation (ITA) in Naltschik teil. KAFFED zufolge ging es um Unterstützung für Abchasien, die Rückkehr in die Heimat und Zusammenarbeit. Die ITA solle schriftlich auf die Tagesordnungspunkte von KAFFED antworten, die Mitgliedsvereine sollen binnen 30 Tagen einen Bericht erhalten.<sup><a href="#r1">1</a></sup></p>
+    <p>Im Bericht der ITA vom 22. Dezember, verfasst auf Tscherkessisch, kommt davon nichts vor.<sup><a href="#r2">2</a></sup> Dort heißt es, KAFFED arbeite „fest mit Russland verbunden“. Aslankaya wird so zitiert:</p>
+    <blockquote>
+      <p>„Es gibt keinen Grund, die Sache unseres Volkes in Amerika, in Europa oder in anderen Ländern vorzubringen; wir werden unsere Sache dort nicht verfolgen.“</p>
+      <p class="ru">— Yaşar Aslankaya, zitiert von der ITA</p>
+    </blockquote>
+    <p>Diese Worte kennen wir nur über die ITA; eine Aufnahme oder ein Protokoll haben wir nicht gesehen, und die Übersetzung stammt von uns. Neu wäre die Haltung allerdings nicht: Ähnlich äußerte sich Aslankaya laut Radio Swoboda schon 2019.<sup><a href="#r5">5</a></sup></p>
+    <p>Dem Bericht zufolge arbeiten neben Aslankaya künftig vier weitere Personen aus der Türkei im Exekutivkomitee der ITA mit. KAFFED erwähnt das nicht. Die Sitzung befasste sich laut ITA auch mit den „falschen“ Ansichten von Kritikern, darunter „einige, die ihre Heimat verraten haben und geflohen sind“.</p>
+    <p>Der Völkermord kommt in keinem der beiden Texte vor, ebenso wenig der 470. Jahrestag des angeblich freiwilligen Anschlusses der Kabardei im Jahr 2027. Wir fragen KAFFED, ob die Zitate stimmen, wer diese Linie beschlossen hat und ob die Tagesordnung, die Antwort der ITA und der Bericht vollständig veröffentlicht werden. Antworten und Korrekturen veröffentlichen wir auf dieser Seite.</p>
+    </div>
+<!-- ============================ AR ============================ -->
+    <div class="panel" id="lang-ar" lang="ar" dir="rtl" hidden>
+    <p class="eyebrow">تحليل · الشتات</p>
+    <h1>روايتان للقاء واحد</h1>
+    <p class="dek">أبلغ KAFFED أعضاءه أنه بحث في نالتشيك أبخازيا والعودة والتعاون. أما تقرير الجهة المضيفة فينقل عن رئيس KAFFED أن الشركس لن يتابعوا قضيتهم في أوروبا أو أمريكا، وأن الطرف الذي يجب العمل معه هو روسيا.</p>
+    <p class="byline">تجمّع May21.org · 25 كانون الأول/ديسمبر 2026</p>
+
+    <div class="divider"></div>
+
+    <p class="status">هذا ملخّص. المقالة الكاملة متاحة بالإنجليزية والتركية والروسية.</p>
+    <p>في 18 و19 كانون الأول/ديسمبر شارك وفد من اتحاد الجمعيات القوقازية في تركيا (KAFFED)، برئاسة رئيسه الجديد <strong>يشار أصلانكايا</strong>، في اجتماعات الجمعية الشركسية العالمية في نالتشيك. وبحسب KAFFED تناولت الاجتماعات دعم أبخازيا والعودة إلى الوطن والتعاون. وستردّ الجمعية كتابةً على بنود جدول الأعمال التي قدّمها الاتحاد، وستتلقى الجمعيات الأعضاء تقريرًا خلال 30 يومًا.<sup><a href="#r1">1</a></sup></p>
+    <p>أما تقرير الجمعية الشركسية العالمية، المنشور بالشركسية في 22 كانون الأول/ديسمبر، فلا يذكر شيئًا من ذلك.<sup><a href="#r2">2</a></sup> يقول التقرير إن KAFFED يعمل «مرتبطًا ارتباطًا وثيقًا بروسيا»، وينقل عن أصلانكايا قوله:</p>
+    <blockquote>
+      <p>«لا داعي لأن نطرح قضية شعبنا في أمريكا أو أوروبا أو غيرهما من البلدان؛ لن نتابع قضيتنا هناك».</p>
+      <p class="ru">— يشار أصلانكايا، نقلًا عن الجمعية الشركسية العالمية</p>
+    </blockquote>
+    <p>لم تصلنا هذه الكلمات إلا عبر الجمعية نفسها. لم نطّلع على تسجيل أو محضر، والترجمة لنا. لكن هذا الموقف ليس جديدًا؛ فقد نقلت إذاعة سفوبودا عن أصلانكايا كلامًا مشابهًا عام 2019.<sup><a href="#r5">5</a></sup></p>
+    <p>ويذكر التقرير أن أربعة أشخاص آخرين من تركيا سيعملون إلى جانب أصلانكايا في اللجنة التنفيذية للجمعية، وهو ما لا يذكره KAFFED. كما يقول إن الاجتماع ناقش «خطأ» آراء المنتقدين، ومنهم «بعض مَن خانوا وطنهم وهربوا».</p>
+    <p>لا ترد الإبادة الجماعية في أيٍّ من النصّين، ولا الذكرى الـ470، في عام 2027، لما يُسمّى الانضمام الطوعي لقبردا إلى روسيا. نسأل KAFFED: هل هذه الاقتباسات صحيحة؟ ومَن قرّر هذا النهج؟ وهل سيُنشر جدول الأعمال وردّ الجمعية والتقرير كاملةً؟ سننشر أي ردّ أو تصحيح في هذه الصفحة.</p>
+    </div>
+<!-- ============================ ADY ============================ -->
+    <div class="panel" id="lang-ady" lang="ady" hidden>
+    <p class="eyebrow">Анализ · Диаспорэ</p>
+    <h1>Зы зэӀукӀэ, къэбаритӀу</h1>
+    <p class="dek">КАФФЕД-м ихасэхэм ариӀуагъ Налщык Абхъазым, хэкум къэгъэзэжьыным, зэдэлэжьэным щатегущыӀагъэу. ДАХ-м къыхиутыгъэ къэбарым нэмыкӀ ит: адыгэ Ӏофыр Европэми Америкэми щызэрахьащтэп, зыдэлэжьэнхэ фаер Урысыер ары.</p>
+    <p class="byline">May21.org · 2026 илъэсым тыгъэгъазэм и 25</p>
+
+    <div class="divider"></div>
+
+    <p class="status">Мыр тхыгъэм изэфэхьысыжь кӀэкӀ. Тхыгъэ псаур инджылызыбзэкӀэ, тыркубзэкӀэ, урысыбзэкӀэ щыӀ.</p>
+    <p>Тыгъэгъазэм и 18–19-м КАФФЕД-м илӀыкӀохэр, тхьэмэтакӀэу <strong>Яшар Асланкая</strong> япащэу, Налщык щыкӀогъэ Дунэе Адыгэ Хасэм (ДАХ) изэӀукӀэхэм ахэлэжьагъэх. КАФФЕД-м зэритхыгъэмкӀэ, атегущыӀагъэх Абхъазым ӀэпыӀэгъу фэхъугъэным, хэкум къэгъэзэжьыным, зэдэлэжьэным. ДАХ-м тхыгъэкӀэ джэуап къытыщт, хасэхэм мэфэ 30-м къыкӀоцӀ отчет аратыщт.<sup><a href="#r1">1</a></sup></p>
+    <p>ДАХ-м тыгъэгъазэм и 22-м къыхиутыгъэ къэбарым ахэр итхэп.<sup><a href="#r2">2</a></sup> Ащ ит КАФФЕД-р Урысыем пытэу епхыгъэу зэрэлажьэрэр. Яшар ыӀуагъэу мырэущтэу къыщыхьыгъ:</p>
+    <blockquote>
+      <p>«Америкэми, Европэми, нэгъущӀ къэралхеми ди лъепкъ Ӏейху къыщӀыщытӀэтын щыӀекъым, дэ абы ди Ӏейху щыдекӀынукъым».</p>
+      <p class="ru">— Яшар Асланкая, ДАХ-м къызэритыгъэмкӀэ</p>
+    </blockquote>
+    <p>Мы гущыӀэхэр ДАХ-м изакъу къэзытыгъэр, ащ ивидео е истенограммэ тлъэгъугъэп. Ау ащ фэдэ еплъыкӀэ 2019 илъэсми иӀагъэу «Радио Свобода»-м ытхыгъ.<sup><a href="#r5">5</a></sup></p>
+    <p>ДАХ-м ытхыгъ Яшар игъусэу Тыркуем щыщ нэбгыриплӀ Хасэм игъэцэкӀэкӀо куп хэтыщтэу. КАФФЕД-м ар къыӀуагъэп. Критикэ зышӀыгъэхэм яеплъыкӀэ «мытэрэзэу» алъытагъ, «зихэку епцӀыжьхи кӀэпхъожьыгъэ заулэ» аӀуи.</p>
+    <p>ТхыгъитӀуми лъэпкъгъэкӀодыр къащыӀуагъэп. Къэбэртаер «ежь ишӀоигъоныгъэкӀэ» Урысыем гохьагъэу аӀозэ 2027 илъэсым хагъэунэфыкӀыщт илъэс 470-ри къащыӀуагъэп. КАФФЕД-м теупчӀы: мы гущыӀэхэр шъыпкъа? Хэта ащ фэдэ унашъо зышӀыгъэр? Джэуап къакӀомэ, мы нэкӀубгъом къыщыхэтыутыщт.</p>
+    </div>
+
+    <section class="refs">
+      <h2 id="refs-title">Sources</h2>
+      <ol>
+        <li id="r1">KAFFED, “Nalçik'te Dünya Çerkes Birliği toplantılarına katıldık”, Facebook post, c. 24 Dec 2026 (Turkish). <a href="https://www.facebook.com/fb.kaffed/posts/pfbid0y4RYUSGffkiM9L5deso7BMbKy5wfHCbD9iqoBXMYcRsCWWQNeDxoAkJFKnr2sUATl" target="_blank" rel="noopener">facebook.com/fb.kaffed</a></li>
+        <li id="r2">International Circassian Association, “Хасешхуэм и пщэрылъхэр куэдщ” (“The Great Khase has many tasks”), by Mira Kabart, 22 Dec 2026 (Circassian). <a href="http://intercircass.org/?p=11149" target="_blank" rel="noopener">intercircass.org</a>. Quotations follow the published text; the digit 1, used there for the letter Ӏ, has been replaced.</li>
+        <li id="r3">Jıneps, “KAFFED'in yeni yönetim kurulu seçildi”, 2 Dec 2026 (Turkish). <a href="https://jinepsgazetesi.com/tr/haber-arsivi/kaffedin-yeni-y%C3%B6netim-kurulu-se%C3%A7ildi/" target="_blank" rel="noopener">jinepsgazetesi.com</a></li>
+        <li id="r4">May21.org, <a href="2026-11-kaffed-statement-critique.html">“A Timeline Is Not an Answer”</a>, 5 Nov 2026, on KAFFED's statement about the Moscow round table.</li>
+        <li id="r5">Radio Svoboda, «Черкесы и Европа», 6 June 2019 (Russian). <a href="https://www.svoboda.org/a/cherkesy-i-evropa/29984436.html" target="_blank" rel="noopener">svoboda.org</a></li>
+        <li id="r6">Nazaccent, «Международная черкесская ассоциация решила возобновить контакты с КАФФЕД» (Russian). <a href="https://nazaccent.ru/content/23060-mezhdunarodnaya-cherkesskaya-associaciya-reshila-vozobnovit-kontakty/" target="_blank" rel="noopener">nazaccent.ru</a> · On the break between KAFFED and the ICA: <a href="https://aheku.net/news/diaspora/v-poiskax-nezavisimyix-cherkesskix-organizaczij-na-severnom-kavkaze" target="_blank" rel="noopener">aheku.net</a></li>
+        <li id="r7">May21.org, <a href="2026-11-joint-statement-44.html">“Not in Our Name”</a>, joint statement of 44 diaspora organisations, Nov 2026. See also <a href="2026-11-mfa-round-table.html">our report on the round table</a>.</li>
+        <li id="r8">Elektronnaya Gazeta KBR, report on the ICA executive committee meeting, 7 July 2026 (Russian). <a href="https://elgkbr.ru/node/34824" target="_blank" rel="noopener">elgkbr.ru</a></li>
+        <li id="r9">InfoCherkessia, on the ICA's reaction to the Baku conference, 11 Dec 2026 (Turkish). <a href="https://www.infocherkessia.com/tr/haberler/kurumlarimizdan/dunya-cerkes-birligi-nde-dcb-baku-toplantisi-icin-hayal-kirikligi" target="_blank" rel="noopener">infocherkessia.com</a>. See also May21.org, <a href="2026-12-baku-recognition.html">“A Genocide Named in Baku”</a>.</li>
+        <li id="r10">May21.org, texts of the recognition resolutions of <a href="recognition-2011-georgia.html">Georgia (2011)</a> and <a href="recognition-2025-ukraine.html">Ukraine (2025)</a>. On detentions in Nalchik: <a href="https://newdosh.media/en/news/svo-vytesnaet-pamat-v-nalcike-zaderzali-ucastnikov-traurnogo-sestvia" target="_blank" rel="noopener">newdosh.media</a></li>
+      </ol>
+    </section>
+  </article>
+
+  <footer id="foot">© 2026 May21.org · Quotations from Circassian, Turkish and Russian sources are translated by May21.org.</footer>
+
+  <script>
+    var LANGS = ["en", "tr", "kbd", "ru", "de", "ar", "ady"];
+    var UI = {"en": ["← Library", "Reader view", "Standard view", "Sources", "© 2026 May21.org · Quotations from Circassian, Turkish and Russian sources are translated by May21.org."], "tr": ["← Kütüphane", "Okuma görünümü", "Standart görünüm", "Kaynaklar", "© 2026 May21.org · Çerkesçe ve Rusça kaynaklardan yapılan alıntılar May21.org tarafından çevrilmiştir."], "kbd": ["← Тхылъхэр", "Еджэн", "Хабзэм тету", "Тхылъхэр", "© 2026 May21.org"], "ru": ["← Библиотека", "Режим чтения", "Обычный вид", "Источники", "© 2026 May21.org · Цитаты с черкесского и турецкого переведены May21.org."], "de": ["← Bibliothek", "Leseansicht", "Standardansicht", "Quellen", "© 2026 May21.org · Zitate aus tscherkessischen und türkischen Quellen wurden von May21.org übersetzt."], "ar": ["→ المكتبة", "وضع القراءة", "العرض العادي", "المصادر", "© 2026 May21.org · ترجم موقع May21.org الاقتباسات من المصادر الشركسية والتركية."], "ady": ["← Тхылъхэр", "Еджэн", "Шапхъэм тетэу", "Тхылъхэр", "© 2026 May21.org"]};
+    var TITLE = {"en": "Two Accounts of One Meeting", "tr": "Bir Toplantı, İki Anlatı", "ru": "Два рассказа об одной встрече", "de": "Zwei Berichte über ein Treffen", "ar": "روايتان للقاء واحد", "kbd": "Зы зэӀущӀэ, хъыбаритӀ", "ady": "Зы зэӀукӀэ, къэбаритӀу"};
+    var params = new URLSearchParams(location.search);
+    var reader = params.get('view') === 'reader';
+    if (reader) document.body.classList.add('reader');
+    function link(lang, readerOn) {
+      return location.pathname + '?lang=' + lang + (readerOn ? '&view=reader' : '');
+    }
+    function show(lang) {
+      if (LANGS.indexOf(lang) < 0) lang = 'en';
+      document.querySelectorAll('.panel').forEach(function (p) { p.hidden = p.id !== 'lang-' + lang; });
+      document.querySelectorAll('.tabs button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.lang === lang); });
+      document.documentElement.lang = lang;
+      var u = UI[lang];
+      document.getElementById('lib-link').textContent = u[0];
+      var t = document.getElementById('reader-toggle');
+      t.textContent = reader ? u[2] : u[1];
+      t.href = link(lang, !reader);
+      document.getElementById('refs-title').textContent = u[3];
+      document.getElementById('foot').textContent = u[4];
+      document.title = TITLE[lang] + ' · May21.org';
+      try { history.replaceState(null, '', link(lang, reader) + location.hash); } catch (e) {}
+    }
+    document.querySelectorAll('.tabs button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        show(b.dataset.lang);
+        try { localStorage.setItem('may21_lang', b.dataset.lang); } catch (e) {}
+      });
+    });
+    (function () {
+      var q = params.get('lang');
+      if (q) return show(q);
+      var saved = null;
+      try { saved = localStorage.getItem('may21_lang'); } catch (e) {}
+      if (saved && LANGS.indexOf(saved) >= 0) return show(saved);
+      var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+      for (var i = 0; i < prefs.length; i++) {
+        var c = String(prefs[i]).toLowerCase().split('-')[0];
+        if (LANGS.indexOf(c) >= 0) return show(c);
+      }
+      show('en');
+    })();
+  </script>
+  <script data-goatcounter="https://may21.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="../assets/share.js" defer></script>
+</body>
+</html>

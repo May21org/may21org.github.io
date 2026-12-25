@@ -47,6 +47,59 @@
     "orig_title": "Между публичной риторикой и родительским прагматизмом: экспертный взгляд на будущее родных языков Кабардино-Балкарии"
   },
   {
+    "type": "Analysis",
+    "title": "Two Accounts of One Meeting",
+    "author": "May21.org Collective",
+    "date": "2026-12-25",
+    "lang": "EN · TR · РУС · DE · عر · КАБ · АДЫ",
+    "url": "documents/2026-12-nalchik-two-accounts.html?lang=en",
+    "description": "KAFFED told its members it went to Nalchik to discuss Abkhazia, return and cooperation. The host's own report quotes KAFFED's chairman saying Circassians will not pursue their cause in Europe or America, and that Russia is the party they must work with.",
+    "editions": {
+      "tr": {
+        "type": "Analiz",
+        "title": "Bir Toplantı, İki Anlatı",
+        "description": "KAFFED üyelerine Nalçik'te Abhazya'yı, dönüşü ve iş birliğini görüştüğünü söyledi. Ev sahibinin kendi haberi ise KAFFED Genel Başkanı'nın, Çerkeslerin davasını Avrupa'da ve Amerika'da sürdürmeyeceklerini, birlikte çalışılması gereken tarafın Rusya olduğunu söylediğini aktarıyor.",
+        "url": "documents/2026-12-nalchik-two-accounts.html?lang=tr",
+        "lang": "TR"
+      },
+      "kbd": {
+        "type": "Анализ",
+        "title": "Зы зэӀущӀэ, хъыбаритӀ",
+        "description": "КАФФЕД-м и хасэхэм яжриӀащ Налшык Абхъазым, хэкум къэгъэзэжыным, зэдэлэжьэным щытепсэлъыхьауэ. ДАХ-м къытридза хъыбарым нэгъуэщӀ итщ: адыгэ Ӏуэхур Европэми Америкэми щрагъэкӀуэкӀынукъым, зыдэлэжьэн хуейр Урысейращ.",
+        "url": "documents/2026-12-nalchik-two-accounts.html?lang=kbd",
+        "lang": "КАБ"
+      },
+      "ru": {
+        "type": "Анализ",
+        "title": "Два рассказа об одной встрече",
+        "description": "KAFFED сообщила своим членам, что обсуждала в Нальчике Абхазию, возвращение и сотрудничество. В отчете принимающей стороны председатель KAFFED говорит другое: черкесы не будут вести свое дело в Европе и Америке, а работать нужно с Россией.",
+        "url": "documents/2026-12-nalchik-two-accounts.html?lang=ru",
+        "lang": "РУС"
+      },
+      "de": {
+        "type": "Analyse",
+        "title": "Zwei Berichte über ein Treffen",
+        "description": "KAFFED berichtete ihren Mitgliedern von Gesprächen in Naltschik über Abchasien, Rückkehr und Zusammenarbeit. Der Bericht der Gastgeber zitiert den KAFFED-Vorsitzenden anders: Die Tscherkessen würden ihre Sache nicht in Europa oder Amerika verfolgen, der Partner sei Russland.",
+        "url": "documents/2026-12-nalchik-two-accounts.html?lang=de",
+        "lang": "DE"
+      },
+      "ar": {
+        "type": "تحليل",
+        "title": "روايتان للقاء واحد",
+        "description": "أبلغ KAFFED أعضاءه أنه بحث في نالتشيك أبخازيا والعودة والتعاون. أما تقرير الجهة المضيفة فينقل عن رئيس KAFFED أن الشركس لن يتابعوا قضيتهم في أوروبا أو أمريكا، وأن الطرف الذي يجب العمل معه هو روسيا.",
+        "url": "documents/2026-12-nalchik-two-accounts.html?lang=ar",
+        "lang": "عر"
+      },
+      "ady": {
+        "type": "Анализ",
+        "title": "Зы зэӀукӀэ, къэбаритӀу",
+        "description": "КАФФЕД-м ихасэхэм ариӀуагъ Налщык Абхъазым, хэкум къэгъэзэжьыным, зэдэлэжьэным щатегущыӀагъэу. ДАХ-м къыхиутыгъэ къэбарым нэмыкӀ ит: адыгэ Ӏофыр Европэми Америкэми щызэрахьащтэп, зыдэлэжьэнхэ фаер Урысыер ары.",
+        "url": "documents/2026-12-nalchik-two-accounts.html?lang=ady",
+        "lang": "АДЫ"
+      }
+    }
+  },
+  {
     "type": "Article",
     "title": "Stranded at Novorossiysk, 1864",
     "author": "May21.org Collective",
